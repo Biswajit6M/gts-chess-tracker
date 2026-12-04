@@ -7,8 +7,20 @@
 const fs = require("fs");
 const path = require("path");
 
-const [game, plyArg, cellArg] = process.argv.slice(2);
-if (!game) { console.error("usage: node tools/card-board.js <game> [plies] [cell]"); process.exit(1); }
+//    or: node tools/card-board.js --fen "<FEN>" [cell=60] [highlight squares, e.g. f3,c6] [label]
+//   draws any position (e.g. a key moment or the final position) from a FEN a source reports.
+const argv = process.argv.slice(2);
+if (argv[0] === "--fen") {
+  const [, fen, cellF, hlF, labelF] = argv;
+  const rows = fen.split(" ")[0].split("/");
+  if (rows.length !== 8) throw new Error("bad FEN");
+  const brd = {};
+  rows.forEach((row, ri) => { let f = 0; for (const ch of row) { if (/\d/.test(ch)) f += +ch; else { brd["abcdefgh"[f] + (8 - ri)] = (ch === ch.toUpperCase() ? "w" : "b") + ch.toUpperCase(); f++; } } if (f !== 8) throw new Error("bad FEN rank " + (8 - ri)); });
+  process.stdout.write(render(brd, (hlF || "").split(",").filter(Boolean), +(cellF || 60), labelF || "the key moment") + "\n");
+  process.exit(0);
+}
+const [game, plyArg, cellArg] = argv;
+if (!game) { console.error("usage: node tools/card-board.js <game> [plies] [cell] | --fen <FEN> [cell] [hl] [label]"); process.exit(1); }
 const src = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
 const start = src.indexOf("const OPENINGS = {");
 if (start < 0) throw new Error("OPENINGS not found");
@@ -46,7 +58,12 @@ plies.forEach((p, n) => {
   last = [from, to, san, n];
 });
 
-const cell = +(cellArg || 56), font = cell === 60 ? 46 : Math.round(cell * 0.77);
+const moveNo = last ? Math.floor(last[3] / 2) + 1 + (last[3] % 2 ? "..." : ".") + last[2] : "start";
+process.stdout.write(render(board, last ? [last[0], last[1]] : [], +(cellArg || 56), moveNo) + "\n");
+console.error(`<!-- after: ${moveNo} -->`);
+
+function render(board, hlSquares, cell, label) {
+const font = cell === 60 ? 46 : Math.round(cell * 0.77);
 const glyph = { K: 9818, Q: 9819, R: 9820, B: 9821, N: 9822, P: 9823 };
 const pieceStyle = {
   b: "color: #0B1B3F; text-shadow: 0 0 2px rgba(255,255,255,.7)",
@@ -54,14 +71,13 @@ const pieceStyle = {
 };
 let cells = "";
 for (let r = 7; r >= 0; r--) for (let f = 0; f < 8; f++) {
-  const sq = files[f] + (r + 1);
+  const sq = "abcdefgh"[f] + (r + 1);
   const bg = (f + r) % 2 ? "#3B67B8" : "#F3DDA0";
-  const hl = last && (sq === last[0] || sq === last[1]) ? "; box-shadow: inset 0 0 0 4px #FF5A5A" : "";
+  const hl = hlSquares.includes(sq) ? "; box-shadow: inset 0 0 0 4px #FF5A5A" : "";
   const pc = board[sq];
   const span = pc ? `<span style="font-family: 'Segoe UI Symbol', 'DejaVu Sans', 'Noto Sans Symbols 2', serif; font-size: ${font}px; line-height: 1; ${pieceStyle[pc[0]]}">&#${glyph[pc[1]]};&#65038;</span>` : "";
   cells += `<div style="background: ${bg}; display: flex; align-items: center; justify-content: center${hl}">${span}</div>`;
 }
 const size = cell * 8;
-const moveNo = last ? Math.floor(last[3] / 2) + 1 + (last[3] % 2 ? "..." : ".") + last[2] : "start";
-process.stdout.write(`<div style="width: ${size}px; height: ${size}px; display: grid; grid-template-columns: repeat(8, ${cell}px); grid-template-rows: repeat(8, ${cell}px); border-radius: 12px; overflow: hidden; border: 3px solid rgba(242,193,78,.7); box-shadow: 0 16px 40px rgba(0,0,0,.45); flex: none" role="img" aria-label="Chess position after ${moveNo}">${cells}</div>\n`);
-console.error(`<!-- after: ${moveNo} -->`);
+return `<div style="width: ${size}px; height: ${size}px; display: grid; grid-template-columns: repeat(8, ${cell}px); grid-template-rows: repeat(8, ${cell}px); border-radius: 12px; overflow: hidden; border: 3px solid rgba(242,193,78,.7); box-shadow: 0 16px 40px rgba(0,0,0,.45); flex: none" role="img" aria-label="Chess position after ${label}">${cells}</div>`;
+}
