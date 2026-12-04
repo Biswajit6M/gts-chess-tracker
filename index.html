@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Race to 7½: an interactive tracker for the World Chess Championship 2026, Gukesh vs Sindarov. Score, countdown in your local time, key moments, clock story and opening explainer. Updated after every game.">
+<meta property="og:title" content="The Race to 7½ · Gukesh vs Sindarov · World Chess Championship 2026">
+<meta property="og:description" content="Score, countdown in your local time, key moments, clock story and opening explainer. Updated after every game. By GlobalTechStories.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://race-to-7-half.netlify.app/card.jpg">
+<meta property="og:url" content="https://race-to-7-half.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0E2250">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Race to 7½">
+<title>Race to 7½ · World Chess Championship 2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+<style>
+/* VOICE: sports broadcast scoreboard, premium. IDEA: a live match board. PICTURE: score + countdown, race lanes, game squares.
+   COLOUR: royal blue field, metallic gold, Gukesh gold, Sindarov sky blue. TYPE: Inter heavy. LAYOUT: one column of glass cards. */
+:root{color-scheme:dark;--g:#F2C14E;--s:#5DB8FF;--gold:#F2C14E;--ink:#0B1B3F;--draw:#8FA3CC}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;color:#fff;overflow-x:clip;
+  background:radial-gradient(40% 18% at 0% 32%,rgba(242,193,78,.22),transparent 70%),radial-gradient(45% 20% at 100% 55%,rgba(93,184,255,.28),transparent 70%),radial-gradient(40% 16% at 10% 82%,rgba(93,184,255,.18),transparent 70%),radial-gradient(90% 35% at 50% 0%,rgba(242,193,78,.16),transparent 70%),linear-gradient(180deg,#0E2250 0%,#14336F 45%,#1A4288 100%) fixed;}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(12px,3vw,28px);display:flex;flex-direction:column;gap:20px}
+.card{position:relative;border-radius:16px;padding:20px;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.07) 45%,rgba(255,255,255,.04));-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);border:1px solid rgba(242,193,78,.32);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 12px 32px rgba(3,10,30,.35)}
+h2{display:flex;align-items:center;gap:10px;position:relative;margin:0 0 10px;padding-bottom:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+h2 .b{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:16px;letter-spacing:0;color:var(--ink);background:radial-gradient(circle at 35% 30%,#FFF3C4,#F2C14E 55%,#C38A1C);box-shadow:0 0 0 1px rgba(255,255,255,.35),0 3px 10px rgba(242,193,78,.35)}
+h2::after{content:"";position:absolute;left:38px;bottom:0;width:72px;height:2px;border-radius:2px;background:linear-gradient(90deg,#F2C14E,transparent)}
+.note{font-size:14px;margin:0 0 14px;text-shadow:0 1px 2px rgba(5,15,40,.35)}
+/* hero */
+.hero{padding:clamp(18px,4vw,30px);border:1px solid rgba(242,193,78,.5);backdrop-filter:none;background:linear-gradient(45deg,rgba(242,193,78,.11) 25%,transparent 25% 75%,rgba(242,193,78,.11) 75%) 0 0/64px 64px,linear-gradient(45deg,rgba(242,193,78,.11) 25%,transparent 25% 75%,rgba(242,193,78,.11) 75%) 32px 32px/64px 64px,radial-gradient(70% 80% at 100% 0%,rgba(93,184,255,.38),transparent 60%),radial-gradient(70% 80% at 0% 100%,rgba(242,193,78,.32),transparent 60%),linear-gradient(135deg,#0A1A40,#163C82 55%,#0D2557)}
+.kick{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6DC94;text-align:center}
+.pres{text-align:center;margin-top:12px;font-size:13px;font-weight:700;letter-spacing:.28em;text-transform:uppercase}.pres span{color:var(--gold)}
+.ph{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.chip{display:inline-flex;align-items:center;gap:7px}
+.kick::before{content:"\265B\FE0E  ";color:var(--gold)}
+h1{filter:drop-shadow(0 0 18px rgba(242,193,78,.45)) drop-shadow(0 2px 3px rgba(5,15,40,.5));margin:8px 0 6px;text-align:center;font-weight:800;font-size:clamp(32px,6.4vw,54px);line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h1 span,.gtxt{background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#C38A1C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{text-align:center;margin:0 0 10px;font-size:17px;font-weight:600;font-style:italic;color:#F6DC94}
+.sub{text-align:center;margin:0;font-size:15px;line-height:1.5;color:#DCE6FA}
+.face{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin-top:22px}
+.p{display:flex;flex-direction:column;gap:5px}.p.r{align-items:flex-end;text-align:right}
+.nm{font-size:18px;font-weight:700}.meta{font-size:13px;color:#DCE6FA}
+.chip{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;width:max-content;color:var(--ink)}
+.chip.g{background:linear-gradient(180deg,#FCE7A8,#F2C14E)}.chip.s{background:linear-gradient(180deg,#CFEAFF,#5DB8FF)}
+.score{font-weight:800;font-size:clamp(52px,12vw,100px);line-height:1;display:flex;gap:.16em;align-items:baseline;white-space:nowrap;font-variant-numeric:tabular-nums}
+.score .sep{color:rgba(255,255,255,.5);font-size:.42em}
+.score .s{background:linear-gradient(180deg,#E3F3FF,#5DB8FF 60%,#2F86D6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.line{margin:18px 0 0;text-align:center;color:#DCE6FA;font-size:15px}.line b{color:#F6DC94}
+.next{margin:20px auto 0;max-width:540px;text-align:center;padding:14px 16px;border-radius:14px;background:rgba(5,15,40,.45);border:1px solid rgba(242,193,78,.5)}
+.watch{margin:12px auto 0;max-width:540px;text-align:center}
+.wl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#DCE6FA;margin-bottom:8px}
+.wl.on{color:#fff}.wl.on::before{content:"● ";color:#FF5A5A}
+.wbtn{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.wbtn a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none;color:var(--ink);background:linear-gradient(180deg,#FCE7A8,#F2C14E)}
+.wbtn a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.gs{border:1px solid rgba(242,193,78,.35);border-radius:12px;background:rgba(5,15,40,.35);margin-top:10px;padding:0 14px}
+.gs summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:48px;font-weight:700}
+.gs summary::-webkit-details-marker{display:none}
+.gs summary::after{content:"\25BE";margin-left:auto;color:var(--gold);transition:transform .2s}
+.gs[open] summary::after{transform:rotate(180deg)}
+.gs .res{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--ink);border:1px solid rgba(242,193,78,.5)}
+.gs .new{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:999px;color:var(--ink);background:var(--gold)}
+.gs .body{padding:0 0 14px;font-size:14px}
+.hot{border:1.5px solid rgba(242,193,78,.75);box-shadow:0 0 0 1px rgba(242,193,78,.25),0 0 28px rgba(242,193,78,.28),inset 0 1px 0 rgba(255,255,255,.28),0 12px 32px rgba(3,10,30,.35)}
+.new2{font-size:10px;font-weight:800;letter-spacing:.1em;padding:3px 8px;border-radius:999px;color:var(--ink);background:linear-gradient(180deg,#FFF0B8,#F2C14E);box-shadow:0 0 12px rgba(242,193,78,.6);-webkit-text-fill-color:var(--ink)}
+.tease{font-size:16px;font-weight:700;margin:0 0 6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.hint{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid rgba(242,193,78,.6);color:#F6DC94}
+.jump{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:14px}
+.legend .ld{width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0;box-shadow:0 0 6px currentColor}
+.jl{width:100%;text-align:center;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#F6DC94}
+.jump button{all:unset;cursor:pointer;box-sizing:border-box;display:inline-flex;align-items:center;min-height:46px;padding:9px 20px;border-radius:999px;font-size:15px;font-weight:800;text-decoration:none;color:var(--ink);background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625);box-shadow:0 0 18px rgba(242,193,78,.55),inset 0 1px 0 rgba(255,255,255,.6)}
+.jump button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media(prefers-reduced-motion:no-preference){.new2{animation:np 2.4s ease-in-out infinite}@keyframes np{50%{box-shadow:0 0 20px rgba(242,193,78,.95)}}}
+.wrap[data-focus] > section,.wrap[data-focus] > details{display:none}
+.wrap[data-focus="clocks"] > #clocks,.wrap[data-focus="opening"] > #opening{display:block}
+.fhead{text-align:center;padding:8px 4px 4px}
+.ftitle{font-size:clamp(34px,7vw,54px);font-weight:900;letter-spacing:-.015em;margin-top:8px;filter:drop-shadow(0 0 18px rgba(242,193,78,.45))}
+.ftitle span{color:var(--gold)}
+.fsub{margin:6px 0 0;font-size:16px;color:#DCE6FA}
+.fscore{margin-top:10px;font-size:16px;font-weight:700}.fscore b{font-size:22px;margin:0 8px}
+.fback{all:unset;cursor:pointer;box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:8px 18px;border-radius:999px;font-size:14px;font-weight:800;text-decoration:none;color:var(--ink);background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625)}
+.fback:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tab{all:unset;cursor:pointer;min-height:40px;padding:8px 16px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid rgba(242,193,78,.5);background:rgba(255,255,255,.06)}
+#openTabs .tab,#clockTabs .tab{min-height:0;padding:7px 13px;font-size:14px}
+.tab[aria-selected="true"]{color:var(--ink);background:linear-gradient(180deg,#FCE7A8,#F2C14E)}
+.tab:focus-visible,.cbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.cstep{border-radius:12px;background:rgba(5,15,40,.4);border:1px solid rgba(242,193,78,.35);padding:14px}
+.cstep .when{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6DC94}
+.cstep .what{font-size:15px;margin:4px 0 12px}
+.crow{display:grid;grid-template-columns:92px minmax(0,1fr) 76px;gap:10px;align-items:center;margin:8px 0}
+.crow .nm{font-size:14px;font-weight:700}.crow .tm{font-size:16px;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+.crow .bar{height:16px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden}
+.crow .fill{height:100%;border-radius:8px;transition:width .5s ease}
+.crow .tag{grid-column:2/4;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-top:-4px}
+.cnav{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px}
+.cbtn{all:unset;cursor:pointer;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(242,193,78,.45);font-size:15px}
+.cdots{display:flex;gap:6px}.cdots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25)}.cdots i.on{background:var(--gold)}
+.ox{display:grid;grid-template-columns:340px minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:680px){.ox{grid-template-columns:minmax(0,1fr)}}
+.board8{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:1/1;border-radius:10px;overflow:hidden;border:2px solid rgba(242,193,78,.6);max-width:340px;margin:0 auto;width:100%}
+.board8 div{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;min-width:0;min-height:0;overflow:hidden;font-size:clamp(18px,5.6vw,30px);line-height:1;position:relative;font-family:"Segoe UI Symbol","DejaVu Sans","Noto Sans Symbols 2",serif}
+.board8 .l{background:#F3DDA0}.board8 .d{background:#3B67B8}
+.board8 .hl{box-shadow:inset 0 0 0 3px rgba(255,90,90,.85)}
+.board8 .w{color:#fff;text-shadow:0 0 2px #0B1B3F,0 0 2px #0B1B3F,0 1px 0 #0B1B3F}
+.board8 .k{color:#0B1B3F;text-shadow:0 0 2px rgba(255,255,255,.6)}
+.omv{min-width:110px;text-align:center;font-weight:800;color:#F6DC94}
+.olist{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;justify-content:center}
+.olist button{all:unset;cursor:pointer;font-size:13px;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.06)}
+.olist button.on{background:var(--gold);color:var(--ink);font-weight:800}
+.otext p{font-size:14px;margin:6px 0 0}.ohead{font-size:16px;font-weight:700;min-height:44px;padding:10px 12px;border-radius:10px;background:rgba(5,15,40,.4);border-left:3px solid var(--gold)}
+.ol{list-style:none;padding:0;margin:6px 0 0}.ol li{position:relative;padding-left:22px;margin:6px 0;font-size:14px}.ol li::before{content:"\265F\FE0E";position:absolute;left:0;color:var(--gold)}
+.km{list-style:none;margin:10px 0 0;padding:0;border-left:2px solid rgba(242,193,78,.6)}
+.km li{position:relative;padding:4px 0 8px 18px;font-size:14px}
+.km li::before{content:"";position:absolute;left:-6px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px rgba(242,193,78,.7)}
+.km b{color:#F6DC94;margin-right:6px}
+.kmh{margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6DC94}
+.gs .rep summary{min-height:40px;margin:0;padding-bottom:6px;color:#F6DC94;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.gs .rep summary::after{transform:none}.gs .rep[open] summary::after{transform:rotate(180deg)}
+.gs .rep summary:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:6px}
+.box{margin-top:12px;padding:12px 14px 4px;border-radius:12px;background:rgba(5,15,40,.45);border:1px solid rgba(242,193,78,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}.box>.kmh{margin-top:0}
+.next .lab{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#F6DC94;margin-bottom:6px}
+.next .big{font-size:20px;font-weight:700}
+.next .who{font-size:16px;font-weight:800;letter-spacing:.02em}
+.cd{display:flex;gap:8px;margin-top:10px}
+.cd div{flex:1;border-radius:10px;padding:10px 2px;background:linear-gradient(180deg,#FCE7A8,#F2C14E 55%,#CF9625);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 4px 12px rgba(0,0,0,.25)}
+.cd b{display:block;font-size:30px;font-weight:800;color:var(--ink);line-height:1.1;font-variant-numeric:tabular-nums}
+.cd span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#3A2A05}
+/* charts */
+.fig{position:relative;min-height:172px}.fig svg{display:block;width:100%}
+.fig text{font-family:Inter,sans-serif;fill:#fff;font-size:12px}
+.tip{position:absolute;pointer-events:none;background:#13306B;border:1px solid rgba(242,193,78,.5);border-radius:8px;padding:6px 10px;font-size:13px;white-space:nowrap}
+.paths{display:flex;flex-direction:column;gap:12px;font-size:15px}.path{display:flex;gap:10px}.path b{color:#F6DC94}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;margin-top:6px}
+/* board */
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));border:1px solid rgba(242,193,78,.5);border-radius:12px;overflow:hidden}
+.sq{all:unset;box-sizing:border-box;cursor:pointer;aspect-ratio:1/1;padding:9px;display:flex;flex-direction:column;justify-content:space-between;position:relative;font-size:12px}
+.sq.light{background:linear-gradient(145deg,#FCE7A8,#E8B548);color:var(--ink)}.sq.dark{background:linear-gradient(145deg,#3F72CC,#1C3F86);color:#fff}
+.sq .n{font-size:24px;font-weight:800;line-height:1}.sq .r{font-weight:700;font-size:13px}.sq.done{padding-bottom:34px}
+.sq.opt::before{content:"";position:absolute;inset:5px;border:1.5px dashed currentColor;border-radius:6px;opacity:.4}
+.sq.opt::after{content:"if needed";position:absolute;top:10px;right:10px;font-size:10px;font-weight:700;opacity:.8}
+.sq.next{box-shadow:inset 0 0 0 3px #fff,inset 0 0 18px rgba(255,255,255,.6)}
+.sq.sel{box-shadow:inset 0 0 0 2px rgba(255,255,255,.95)}.sq.sel.light{box-shadow:inset 0 0 0 2px var(--ink)}
+.sq:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.rib{position:absolute;left:0;right:0;bottom:0;padding:5px 8px;background:var(--ink);box-shadow:0 -1px 0 rgba(242,193,78,.55);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.detail{grid-column:1/-1;padding:12px 14px;font-size:15px;background:rgba(5,15,40,.55);border-top:1px solid rgba(242,193,78,.5)}
+.detail .k{color:#F6DC94;font-size:12px;font-weight:600;margin-bottom:2px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:10px;align-items:center}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.legend b{font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.h2h{display:flex;flex-direction:column;gap:14px}.h2h .lab{font-size:13px;margin-bottom:5px}
+.stack{display:flex;height:30px;border-radius:8px;overflow:hidden;font-size:13px;font-weight:800}
+.stack div{display:flex;align-items:center;justify-content:center;color:var(--ink);min-width:26px}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.times span{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid rgba(242,193,78,.5);background:rgba(255,255,255,.06)}
+.times span b{color:#F6DC94}.times .mine{background:linear-gradient(180deg,#FCE7A8,#F2C14E);color:var(--ink);font-weight:700}.times .mine b{color:var(--ink)}
+details.card summary{cursor:pointer;font-weight:700;color:#F6DC94;list-style:none;display:flex;align-items:center;gap:10px}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:"\25BE";margin-left:auto;color:var(--gold)}
+details ul{list-style:none;padding:0;margin:12px 0 0}
+details li{position:relative;padding-left:30px;margin:8px 0}
+details li::before{content:"\265F\FE0E";position:absolute;left:4px;color:var(--gold);font-size:17px;line-height:1.5}
+.follow{text-align:center;padding:12px 14px}.follow h3{margin:0 0 10px;font-size:16px}.follow .sub{font-size:14px;color:#DCE6FA;margin:0 0 14px}
+.frows{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.frow{display:flex;flex-direction:column;align-items:center;gap:7px;padding:2px 6px}
+.frow+.frow{border-left:1px solid rgba(242,193,78,.3)}.fname{text-align:center;font-weight:800;font-size:15px;line-height:1.2}.fname small{display:block;font-weight:600;font-size:12px;color:#DCE6FA;margin-top:2px}
+.fbtns{display:flex;gap:8px;flex:none}.fbtn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;box-shadow:0 4px 14px rgba(3,10,30,.35);font-weight:800;font-size:13px;text-decoration:none;color:#0B1B3F;background:var(--gold);border:0}
+.fbtn.fb{background:#5DB8FF}.fbtn svg{width:19px;height:19px;display:block}
+footer{text-align:center;padding:18px 12px 8px;border-top:1px solid rgba(242,193,78,.35)}
+footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}footer .x{font-size:13px;color:#DCE6FA;margin-top:4px}
+@media(max-width:520px){.face{gap:8px;margin-top:16px}.ph{width:58px;height:58px}.nm{font-size:14px}.p .meta{display:none}.chip{font-size:11px;padding:3px 7px;gap:5px}.chip svg{width:20px;height:14px}.role{display:none}.score{font-size:42px}.cd b{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){.sq.next{animation:pulse 2.2s ease-out infinite}@keyframes pulse{50%{box-shadow:inset 0 0 0 5px #fff,inset 0 0 26px rgba(255,255,255,.8)}}}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <div class="fhead" id="fhead" hidden>
+    <div class="kick">World Chess Championship 2026 · Geneva</div>
+    <div class="ftitle" id="ftitle"></div>
+    <p class="fsub" id="fsub"></p>
+    <div class="fscore"><span style="color:var(--g)">Gukesh</span> <b id="fsc"></b> <span style="color:var(--s)">Sindarov</span></div>
+    <button type="button" class="fback" id="fback">See the full tracker &#8594;</button>
+  </div>
+  <section class="card hero" id="hero">
+    <div class="kick">World Chess Championship 2026 · Geneva · Nov 24 – Dec 12</div>
+    <div class="pres">GlobalTechStories <span>presents</span></div>
+    <h1>The Race to <span>7½</span></h1>
+    <p class="tag">The youngest title match in history</p>
+    <div class="face">
+      <div class="p"><img class="ph" src="data:image/jpeg;base64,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" alt="Gukesh D" style="border-color:#F2C14E"><span class="nm">Gukesh D</span><span class="chip g"><svg width="27" height="18" viewBox="0 0 36 24" role="img" aria-label="India" style="display:block;border-radius:3px;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px #0B1B3F"><rect width="36" height="8" fill="#FF9933"/><rect y="8" width="36" height="8" fill="#fff"/><rect y="16" width="36" height="8" fill="#138808"/><circle cx="18" cy="12" r="3" fill="none" stroke="#000080" stroke-width=".8"/></svg>IND<span class="role"> · Champion</span></span><span class="meta" id="rg">Rated</span></div>
+      <div class="score"><span class="gtxt" id="sg">½</span><span class="sep">–</span><span class="s" id="ss">½</span></div>
+      <div class="p r"><img class="ph" src="data:image/jpeg;base64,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" alt="Javokhir Sindarov" style="border-color:#5DB8FF"><span class="nm">Javokhir Sindarov</span><span class="chip s"><span class="role">Challenger · </span>UZB<svg width="27" height="18" viewBox="0 0 36 24" role="img" aria-label="Uzbekistan" style="display:block;border-radius:3px;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px #0B1B3F"><rect width="36" height="8" fill="#0099B5"/><rect y="8" width="36" height="8" fill="#fff"/><rect y="16" width="36" height="8" fill="#1EB53A"/><rect y="7.9" width="36" height=".7" fill="#CE1126"/><rect y="15.4" width="36" height=".7" fill="#CE1126"/><circle cx="5.6" cy="4" r="2.8" fill="#fff"/><circle cx="6.7" cy="4" r="2.4" fill="#0099B5"/><circle cx="14" cy="1.9" r=".5" fill="#fff"/><circle cx="16" cy="1.9" r=".5" fill="#fff"/><circle cx="18" cy="1.9" r=".5" fill="#fff"/><circle cx="12" cy="4" r=".5" fill="#fff"/><circle cx="14" cy="4" r=".5" fill="#fff"/><circle cx="16" cy="4" r=".5" fill="#fff"/><circle cx="18" cy="4" r=".5" fill="#fff"/><circle cx="10" cy="6.1" r=".5" fill="#fff"/><circle cx="12" cy="6.1" r=".5" fill="#fff"/><circle cx="14" cy="6.1" r=".5" fill="#fff"/><circle cx="16" cy="6.1" r=".5" fill="#fff"/><circle cx="18" cy="6.1" r=".5" fill="#fff"/></svg></span><span class="meta" id="rs">Rated</span></div>
+    </div>
+    <p class="line"><b id="status">All square</b> after <b id="played">1</b> of 14 games · Draws: <span id="draws">1</span></p>
+    <div class="jump"><button type="button" data-door="clocks">⏰ Clock story</button><button type="button" data-door="opening">♞ Opening explainer</button></div>
+    <div class="next"><div class="lab">⏳ Next move in…</div><div id="next"></div></div>
+    <div class="watch" id="watchLive" hidden><div class="wl" id="wlLab">Where to watch the moves live</div>
+      <div class="wbtn"><a href="https://worldchampionship.fide.com" target="_blank" rel="noopener">FIDE official</a><a href="https://lichess.org/broadcast" target="_blank" rel="noopener">Lichess broadcast</a><a href="https://en.chessbase.com/post/world-championship-2026-live" target="_blank" rel="noopener">ChessBase live</a></div></div>
+  </section>
+
+
+
+  <section class="card" id="board"><h2><span class="b">&#9820;&#65038;</span>The match board</h2>
+    <p class="note">One square per game. Tap a played square to open its key points below. The navy ribbon on each played game shows the result.</p>
+    <div class="board" id="boardGrid"></div>
+    <p class="note" style="margin:10px 0 0">Rest days: Nov 27, Dec 1, Dec 5, Dec 9.</p>
+    <div class="legend"><span>Result text:</span><b style="color:var(--g)"><i class="ld" style="background:var(--g)"></i>Gukesh wins</b><b style="color:var(--s)"><i class="ld" style="background:var(--s)"></i>Sindarov wins</b><b><i class="ld" style="background:#fff"></i>Draw</b><span><i style="background:#fff"></i>White frame = next game</span></div>
+    <div class="kmh" style="margin-top:18px">♕ Game by game · key points</div>
+    <p class="note" style="margin:4px 0 0">Latest game first. Tap a game to open or close it.</p>
+    <div id="storiesBody"></div></section>
+
+  <section class="card hot" id="clocks"><h2><span class="b">&#9200;&#65038;</span>Clock story <span class="new2">New</span></h2>
+    <p class="tease">Game 8: Gukesh castles long and falls 20 minutes behind. Step through the clock battle <span class="hint">Interactive · tap ▶</span></p>
+    <p class="note">Classical chess is a race against the clock too: 120 minutes for the first 40 moves. Pick a game and step through the reported clock moments.</p>
+    <div class="tabs" id="clockTabs" role="tablist"></div>
+    <div class="cstep" id="clockStep"></div>
+    <div class="cnav"><button class="cbtn" id="cPrev" aria-label="Previous moment">◀</button><div class="cdots" id="cDots"></div><button class="cbtn" id="cNext" aria-label="Next moment">▶</button></div>
+    <p class="note" style="margin:10px 0 0;font-size:12px;opacity:.8">Clock times as reported during the games (ChessBase India, PTI, ANI, Hindustan Times, UK Pulse, Gazeta.uz, The Hindu, AFP) and from the live broadcast. Bars show time left out of the first 120 minutes.</p>
+  </section>
+
+  <section class="card hot" id="opening"><h2><span class="b">&#9822;&#65038;</span>Opening explainer <span class="new2">New</span></h2>
+    <p class="tease">Game 8: the English with a rare 2.b3, and Gukesh castles long <span class="hint">Interactive · tap ▶</span></p>
+    <p class="note">Pick a game and play through how it began, move by move.</p>
+    <div class="tabs" id="openTabs" role="tablist"></div>
+    <div class="ox">
+      <div class="ob">
+        <div class="board8" id="board8" role="img" aria-label="Chessboard showing the selected game's opening"></div>
+        <div class="cnav"><button class="cbtn" id="oFirst" aria-label="Start">⏮</button><button class="cbtn" id="oPrev" aria-label="Previous move">◀</button><div class="omv" id="oMove"></div><button class="cbtn" id="oNext" aria-label="Next move">▶</button><button class="cbtn" id="oLast" aria-label="End">⏭</button></div>
+        <div class="olist" id="oList"></div>
+      </div>
+      <div class="otext">
+        <div class="ohead" id="oNote"></div>
+        <div id="oInfo"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="paths"><h2><span class="b">&#9819;&#65038;</span>Paths to the crown</h2>
+    <div class="fig" id="raceFig"></div>
+    <div class="paths" id="pathsBody" style="margin-top:14px"></div>
+    <p class="note" style="margin:12px 0 0">Every game won pays $200,000 from the $2.5M fund; the rest is split at the end. At 7–7 the title goes to rapid and blitz tiebreaks on Dec 12.</p></section>
+
+
+
+
+
+
+  <section class="card" id="h2h"><h2><span class="b">&#9876;&#65038;</span>Before Geneva: head to head</h2>
+    <p class="note">Their meetings before this match. Sindarov came in with the better record.</p>
+    <div class="h2h" id="h2hBody"></div>
+    <div class="legend"><span><i style="background:var(--g)"></i>Gukesh wins</span><span><i style="background:var(--draw)"></i>Draws</span><span><i style="background:var(--s)"></i>Sindarov wins</span></div></section>
+
+  <section class="card" id="watch"><h2><span class="b">&#9818;&#65038;</span>When to watch</h2>
+    <div class="times"><span class="mine"><b>Your time</b> <em id="mine" style="font-style:normal"></em></span><span><b>Geneva</b> 15:00</span><span><b>Toronto / New York</b> 09:00</span><span><b>India</b> 19:30</span><span><b>Tashkent</b> 19:00</span></div>
+    <p class="note" style="margin:12px 0 0">Games 9–14 are played only if nobody has reached 7½.</p></section>
+
+  <details class="card" id="rules"><summary><span class="b" style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:var(--ink);background:radial-gradient(circle at 35% 30%,#FFF3C4,#F2C14E 55%,#C38A1C)">&#9823;&#65038;</span>Match rules</summary>
+    <ul>
+      <li>Time control: 120 minutes for 40 moves, then 30 minutes more, with 30 seconds added per move from move 41.</li>
+      <li>No draw offers before Black's 40th move, except by threefold repetition or stalemate.</li>
+      <li>Colours were drawn for game 1 (Sindarov White) and alternate every game.</li>
+      <li>At 7–7: four rapid games (15+10), then two rapid (10+5), then two blitz (3+2), then sudden-death blitz.</li>
+    </ul></details>
+
+  <section class="card follow" id="follow"><h3>♛ Follow for key updates after every game</h3>
+<div class="frows"><div class="frow"><div class="fname">Biswajit Mohanty<small>Creator of this tracker</small></div><div class="fbtns"><a class="fbtn" href="https://www.instagram.com/biswajit_6m/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="fbtn fb" href="https://www.facebook.com/share/1AJt8rj5VA/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6H16l.6-4h-3.1V9c0-.6.4-1 1-1z"/></svg></a></div></div>
+<div class="frow"><div class="fname">GlobalTechStories<small>Tech, AI &amp; space stories</small></div><div class="fbtns"><a class="fbtn" href="https://www.instagram.com/globaltechstories/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="fbtn fb" href="https://www.facebook.com/share/1FKzUkk2oC/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6H16l.6-4h-3.1V9c0-.6.4-1 1-1z"/></svg></a></div></div>
+</div>
+</section>
+  <footer><div class="m"><span style="color:var(--gold)">♛</span> A <b>GlobalTechStories</b> tracker</div><div class="x">Created by Biswajit Mohanty · Built with Claude AI</div>
+  <div class="x" style="font-size:12px;opacity:.8">Results: FIDE, ChessBase, chess.com. Ratings: FIDE November 2026 list.<br>Photos: Yunfan Zhao / lichess.org (Gukesh) · MiroJP (Sindarov) · CC BY-SA 4.0 via Wikimedia Commons</div></footer>
+</div>
+
+<script>
+{
+/*DATA-START — result: "draw" | "gukesh" | "sindarov" | "" (not played). Edit only this block to update results. */
+const RATINGS = {gukesh: 2710, sindarov: 2782};
+const GAMES = [
+  {g:1,  date:"2026-11-24", w:"Sindarov", b:"Gukesh",   result:"draw", moves:38, opening:"Ruy Lopez – Berlin Defence", note:"Gukesh defended in time pressure; drawn by threefold repetition"},
+  {g:2,  date:"2026-11-25", w:"Gukesh",   b:"Sindarov", result:"draw", moves:20, opening:"Queen's Pawn – London System", note:"Sindarov came well prepared; a threefold repetition ended it in under two hours"},
+  {g:3,  date:"2026-11-26", w:"Sindarov", b:"Gukesh",   result:"draw", moves:60, opening:"Ruy Lopez – Berlin, Rio de Janeiro Variation (5...Be7)", note:"A near five-hour fight with the queens kept on; Sindarov survived a time scramble and held as Gukesh pressed with his passed pawns"},
+  {g:4,  date:"2026-11-28", w:"Gukesh",   b:"Sindarov", result:"draw", moves:34, opening:"Petrov's Defence – Modern Attack", note:"Gukesh surprised Sindarov again on move 5, but the challenger stayed calm and found every move; drawn by threefold repetition"},
+  {g:5,  date:"2026-11-29", w:"Sindarov", b:"Gukesh",   result:"sindarov", moves:47, opening:"King's Indian Attack", note:"First decisive game: under steady pressure and short of time, Gukesh blundered with 31...Qd2 and Sindarov converted the rook endgame"},
+  {g:6,  date:"2026-11-30", w:"Gukesh",   b:"Sindarov", result:"sindarov", moves:25, opening:"Sicilian – Hyperaccelerated Dragon", note:"Sindarov's exchange sacrifice 13...Rxf3 took over the game; short of time, Gukesh erred with 23.Qg4 and resigned on move 25"},
+  {g:7,  date:"2026-12-02", w:"Sindarov", b:"Gukesh",   result:"draw", moves:48, opening:"French Defence – Exchange Variation", note:"Gukesh pressed with Black and had Sindarov short of time, but a piece sacrifice wiped out his last pawns; drawn by repetition"},
+  {g:8,  date:"2026-12-03", w:"Gukesh",   b:"Sindarov", result:"draw", moves:41, opening:"English Opening (1.c4 c5 2.b3)", note:"Gukesh tried to stir things up with queenside castling, but fell behind on the clock and the game fizzled into a rook and opposite-coloured bishop ending"},
+  {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
+  {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
+  {g:11, date:"2026-12-07", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
+  {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
+  {g:13, date:"2026-12-10", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
+  {g:14, date:"2026-12-11", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""}
+];
+/*DATA-END*/
+/*MOMENTS-START — key moments per game, from published match reports (own words). */
+const MOMENTS = {
+  1: [
+    {m: "Move 4", t: "Sindarov goes 4.O-O, steering into the famous Berlin endgame."},
+    {m: "Move 13", t: "Sindarov's new idea 13.Ne4 — Gukesh thinks over 15 minutes and falls about 25 minutes behind on the clock."},
+    {m: "Move 17", t: "Gukesh spends almost 37 minutes on 17...Bb4, hitting the rook on d2. He is now around 50 minutes behind."},
+    {m: "Move 21", t: "After 21.g4 Gukesh has only 16 minutes left (vs 47) to reach move 40."},
+    {m: "Move 23", t: "Gukesh grabs a pawn with 23...Nxe5."},
+    {m: "Moves 26–27", t: "Sindarov strikes back: 26.f5 gxf5 27.Nxf5+ Kf6 — the game turns sharp."},
+    {m: "Move 31", t: "Under 6 minutes left, Gukesh finds 31...Bc3."},
+    {m: "Moves 32–38", t: "32.Bxh6+ starts a run of checks; the rook swings between g5 and h5 and the position repeats. Draw by threefold repetition after 38 moves (an early draw claim cost Sindarov a 2-minute clock penalty)."}
+  ],
+  2: [
+    {m: "Move 1", t: "Gukesh changes course with 1.d4 and the London System — a calmer choice after the Game 1 battle."},
+    {m: "Move 7", t: "Sindarov brings his queen to b6, putting early pressure on Gukesh's queenside. Clearly prepared."},
+    {m: "The clock", t: "Gukesh spends his time carefully — at one point about 55 minutes left against Sindarov's 1 hour 26 minutes."},
+    {m: "Move 20", t: "Neither side finds a way to unbalance the game. The position repeats three times: draw in 20 moves, under two hours."}
+  ],
+  3: [
+    {m: "Opening", t: "Gukesh blitzes his first 15 moves in about two minutes — Berlin again, but with 5...Be7 instead of Game 1's 5...Nd6, keeping the queens on."},
+    {m: "Moves 6–8", t: "6.Qe2 Nd6 7.Bxc6 bxc6 8.dxe5 Nf5 — the Rio de Janeiro Variation, with 8...Nf5 instead of the usual 8...Nb7. Black accepts doubled c-pawns for active pieces."},
+    {m: "Move 11", t: "The clock flips: Sindarov 1h 20m vs Gukesh 1h 58m — the first time in the match the challenger is behind on time."},
+    {m: "Move 40", t: "A dramatic time scramble: Sindarov, at one stage nearly 50 minutes behind, makes move 40 with just 6 seconds left — Gukesh has about 5 minutes."},
+    {m: "Moves 41–60", t: "Gukesh pushes his passed pawns while Sindarov defends with an active king. After 60 moves the king moves repeat — draw, still all square."}
+  ],
+  4: [
+    {m: "Opening", t: "Gukesh opens 1.e4 and Sindarov answers with the Petrov's Defence: 1...e5 2.Nf3 Nf6 3.d4 Nxe4 4.dxe5 d5."},
+    {m: "Move 5", t: "5.Be2, seen in only a couple of dozen games before, takes Sindarov out of his preparation. He thinks for about 18 minutes before 5...Nc6."},
+    {m: "Move 6", t: "After 6.O-O, Sindarov's 6...a6 takes Gukesh out of his preparation. The position isn't in the Mega database: brand-new territory."},
+    {m: "Move 9", t: "Gukesh blitzes out 9.Qb1! in seven seconds, threatening Nxd5 and c4 to win back the knight on e4. Sindarov sees it and trades with 9...Nxc3 10.bxc3."},
+    {m: "Move 11", t: "Gukesh spends 25 minutes on 11.a4, but he is still ahead on the clock."},
+    {m: "Move 13", t: "13...f6 frees Black's game. Sindarov activates his pieces and reaches equality."},
+    {m: "Moves 18–20", t: "18.Qb4 gives Gukesh his most pleasant moment and leaves Black with a weak a6-pawn, but 18...Bf5 and 20...Rae8 solve it concretely, and Sindarov wins back time on the clock."},
+    {m: "Moves 22–24", t: "22.Rae1 steers towards a draw. The rooks come off, Sindarov wins a pawn on move 23, and Gukesh wins it straight back with 24.Bxd5+."},
+    {m: "Move 34", t: "Only queens are left, and Gukesh gives checks from c8 and b7 until the position repeats three times. Draw on move 34. Four games, four draws: 2–2."}
+  ],
+  5: [
+    {m: "Opening", t: "Sindarov chooses the King's Indian Attack. Gukesh spends about 10 minutes on his reply to 2.g3."},
+    {m: "Move 10", t: "Sindarov plays 10.Qe2 and Gukesh thinks for about 25 minutes before 10...Rd8. The clock starts to bite."},
+    {m: "Time trouble", t: "Under steady pressure, Gukesh has to make 15 moves in under 15 minutes to reach move 40."},
+    {m: "Move 31", t: "With about 4 minutes left, Gukesh blunders with 31...Qd2, offering a queen trade. Sindarov takes at once: 32.Qxd2, and the rook endgame is lost for Black."},
+    {m: "Moves 32–47", t: "Gukesh reaches move 40 with about 31 seconds to spare, but the position is gone. Sindarov's passed e- and h-pawns decide it: Gukesh resigns after 47 moves. Sindarov leads 3–2."}
+  ],
+  6: [
+    {m: "Opening", t: "A point down, Gukesh opens 1.e4 and Sindarov answers with the sharp Sicilian, Hyperaccelerated Dragon. Gukesh castles queenside, Sindarov kingside."},
+    {m: "Moves 11–12", t: "The thinking starts early: nearly 25 minutes on 11.exf6 for Gukesh, nearly 18 on 12...d5 for Sindarov."},
+    {m: "Move 13", t: "13...Rxf3! Sindarov gives up a rook for a knight to wreck White's kingside. Experts called it possibly the first exchange sacrifice in a World Championship match."},
+    {m: "Moves 14–16", t: "The pawn fork 14...d4 hits bishop and knight. After 15.Ne4 Be6 16.Bf4 Bd5, Black's pieces flood in while Gukesh falls more than half an hour behind on the clock."},
+    {m: "Move 19", t: "Sindarov could have repeated moves for a safe draw, but chose 19...Na5 and played on."},
+    {m: "Moves 21–22", t: "Gukesh rushes 21.Qe2, a move he later regretted. 21...Nac4 plants a knight next to White's king; after 22.Rde1, 22...Rc8 lines up queen and rook on the open c-file."},
+    {m: "Move 23", t: "With about 9 minutes for 17 moves, Gukesh plays 23.Qg4?, pulling his queen away from the defence. 23...Na4! brings the second knight to b2."},
+    {m: "Move 25", t: "24.Re2 Naxb2 25.Bxc4 Qxc4, and Gukesh resigns after just 25 moves. Back-to-back wins: Sindarov leads 4–2."}
+  ],
+  7: [
+    {m: "Opening", t: "Gukesh switches to the French Defence and Sindarov goes for the quiet Exchange Variation, 3.exd5 exd5. Gukesh plays fast: 1:40 vs 1:25 on the clock after move 10."},
+    {m: "Moves 10–14", t: "Both kings castle queenside. Gukesh pushes his h-pawn, 11...h5 and 14...h4, to gain space on the other wing."},
+    {m: "Move 23", t: "Queens come off. Gukesh activates his rooks and presses: for the first time in the match, he's the one pushing and ahead on the clock."},
+    {m: "Moves 31–40", t: "Sindarov is short of time: about 7½ minutes for 9 moves, then about 3 minutes for 5. He makes move 40 with roughly 7 seconds left, and finds a piece sacrifice to wipe out Gukesh's remaining pawns."},
+    {m: "Move 48", t: "With nothing left to play for, the game is drawn by repetition on move 48. Gukesh stops the slide; Sindarov leads 4½–2½ at the halfway mark."}
+  ],
+  8: [
+    {m: "Opening", t: "Gukesh changes direction again: the English Opening with the rare 2.b3, a surprise for Sindarov. He answers 2...b6, then 5...Bxf3, the move that neutralised White’s idea."},
+    {m: "Move 14", t: "Gukesh castles queenside to create imbalances, a choice the computer didn't like and he likely wouldn't make if he weren't two points down. Only 14 moves in about 1 hour 50 minutes, and Gukesh is around 20 minutes behind on the clock."},
+    {m: "Move 15", t: "After 15.Kb1, Sindarov could have kept the queens on with 15...Qa8, a move he later said he had completely overlooked and that would have been very strong. He played 15...Rfd8 instead."},
+    {m: "Move 20", t: "Gukesh's 20.Bf3 was inaccurate and allowed the neat 20...Bd2!, which both players admitted they had missed. Sindarov played 20...e6, and Gukesh escaped with Kc2."},
+    {m: "Ending", t: "The game reaches an opposite-coloured bishop ending with all four rooks on: very hard to win. Sindarov presses with his bishop on a3 and has a half-hour lead on the clock, but Gukesh gives up a pawn to force the rooks off."},
+    {m: "Move 41", t: "Draw after 41 moves. Sindarov leads 5–3 with six games left; he needs 2½ more points for the title."}
+  ]
+};
+/*MOMENTS-END*/
+/*REPORTS-START — post-game report per game: summary + short press-conference quotes. */
+const REPORTS = {
+  8: {sum: "Needing a win, Gukesh surprised Sindarov with the rare 1.c4 c5 2.b3 (the UN Geneva Director-General, Tatiana Valovaya, made his first move). Sindarov's 5...Bxf3 neutralised it, Gukesh's 10.d4 only led to trades, and his risky 14.O-O-O cost time. The players shook hands after 41 moves and about two and a half hours in a rook and opposite-coloured bishop ending. Sindarov leads 5–3 and needs 2½ points from the last six games.", q: [
+    {who: "Gukesh", t: "“This game went not how I wanted, but I'm trying.” And: “It's pretty clear I have to win or try to get something in every game.”"},
+    {who: "Gukesh", t: "On the opening: “I kind of thought this structure was a little bit more pleasant for me”, then, reassessing, “it's maybe just not much.”"},
+    {who: "Sindarov", t: "Said 2.b3 came as a surprise, but it made sense for Gukesh to look for a fresh, complicated position. “I'm very happy that I played ...Bxf3.”"},
+    {who: "GM Nico Georgiadis", t: "“Sindarov was a slight favourite from the beginning and now I think he's a big favourite.”"}
+  ]},
+  7: {sum: "Gukesh switched to the French and, for the first time in the match, was both pressing on the board and ahead on the clock. Sindarov got into time trouble, making move 40 with about 7 seconds left, but defended accurately and gave up a piece to eliminate Gukesh's last pawns. Draw in 48 moves: Sindarov leads 4½–2½ and needs 3 more points from 7 games.", q: [
+    {who: "Sindarov", t: "“I think today my opponent really played well.”"},
+    {who: "Gukesh", t: "Said he created threats but Sindarov found the necessary defence, and that it felt good “to be back playing good chess.”"}
+  ]},
+  6: {sum: "Sindarov surprised Gukesh with the Hyperaccelerated Dragon. Gukesh said 10...f6 was unexpected and he could not recall his preparation, and he spent nearly 25 minutes on 11.exf6. The exchange sacrifice 13...Rxf3 and the fork 14...d4 gave Black a lasting attack, and Sindarov turned down a repetition with 19...Na5. Gukesh admitted rushing 21.Qe2; after 23.Qg4? Na4 the knights broke through on b2 and he resigned on move 25. He blamed his calculation, not the clock. Sindarov leads 4–2 after back-to-back wins. Next: a rest day, then Game 7 on Wednesday with Sindarov playing White.", q: [
+    {who: "Sindarov", t: "“As people know, I love to play these positions.”"},
+    {who: "Sindarov", t: "“All of Uzbekistan is watching.”"},
+    {who: "Gukesh", t: "On 21.Qe2: “I just rushed a little bit there, I think.”"},
+    {who: "Gukesh", t: "“I wasn’t calculating well. I don’t think the clock would have really helped.”"},
+    {who: "Magnus Carlsen", t: "On 13...Rxf3: “When your opponent just takes on f3, it means he knows — maybe not everything, but he knows something here.” Later: “The match could essentially be over today.”"},
+    {who: "Peter Svidler", t: "“It goes into potentially the best games in the world championships.”"},
+    {who: "Anish Giri", t: "“Sindarov is the most Kasparov a player can be in this day and age.”"}
+  ]},
+  5: {sum: "Sindarov switched to 1.Nf3 and a King's Indian Attack, looking for a fight rather than an opening edge. Gukesh spent long thinks early (about 26 minutes on 10...Rd8 and 32 on 13...Nd5) and fell nearly 40 minutes behind. Sindarov said he missed 15.h4, after which the position became equal, so he decided his best chance was to press on the clock. Under 10 minutes, Gukesh played 31...Qd2 quickly, thinking he was fine; after the queen trade the rook endgame was lost, and 39.f5 decided it. Gukesh resigned on move 47. Sindarov leads 3–2.", q: [
+    {who: "Sindarov", t: "“The position was becoming equal, and I was thinking that my only chance to push was on his time.”"},
+    {who: "Sindarov", t: "On 31...Qd2: “After ...Qd2, I was 100% sure it’s winning because I calculated everything there.”"},
+    {who: "Sindarov", t: "“I am happy just to win the game. There are nine more rounds, and I need to play better in the next games also.”"},
+    {who: "Gukesh", t: "“I just thought at that point that I was completely fine.”"},
+    {who: "Gukesh", t: "“Obviously nine games are still there, so it is not, you know, an emergency. We focus on the next game.”"},
+    {who: "Judit Polgar", t: "“What an unnecessary mistake.”"},
+    {who: "Peter Leko", t: "“I’m really in shock because I really feel it will be very difficult for Gukesh to overcome this.”"}
+  ]},
+  4: {sum: "Gukesh brought the sharper ideas with 5.Be2 and 9.Qb1. He felt he got the slightly more comfortable position, especially after 18.Qb4, but Sindarov solved every problem concretely and was never in real danger. Four games in, neither player has made a serious mistake. Next: Game 5 on Sunday, with Sindarov playing White.", q: [
+    {who: "Gukesh", t: "“Qb1 is so beautiful I just had to play it.”"},
+    {who: "Gukesh", t: "“If two strong players both play a good game, a draw is the most likely result.”"},
+    {who: "Gukesh", t: "Compared with Singapore 2024, which had “a lot more up-and-down”: “Here it’s at a very high level, and both of us seem to be going neck-to-neck.”"},
+    {who: "Sindarov", t: "Called 9.Qb1 a “big surprise”, but said spotting the 10.Nxd5 idea took him “two minutes, maybe 30 seconds”."},
+    {who: "Sindarov", t: "On the Petrov: “I played all my life 1.e4 … so it’s not a new position for me.”"},
+    {who: "Sindarov", t: "“Chess is an equal game. If both sides play well, it will always be a draw.” And: “The next ten games will be very interesting.”"},
+    {who: "Judit Polgar", t: "On 9.Qb1: “This is modern chess!”"},
+    {who: "Wesley So", t: "“Perfect defense by Javo today.”"}
+  ]}
+};
+/*REPORTS-END*/
+const H2H = [{f:"Classical", g:0, d:1, s:2}, {f:"Rapid / blitz / exhibition", g:1, d:1, s:2}];
+const C = {g:"#F2C14E", s:"#5DB8FF", draw:"#8FA3CC", ink:"#0B1B3F"};
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pts = (x) => { const w = Math.floor(x); return x % 1 ? (w ? w + "½" : "½") : String(w); };
+const day = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", {weekday: "short", month: "short", day: "numeric", timeZone: "UTC"});
+const startOf = (d) => new Date(d + "T14:00:00Z");
+const TZ = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { return ""; } })();
+const ZN = {"Asia/Kolkata": "IST", "Asia/Calcutta": "IST", "Asia/Tashkent": "UZT", "Asia/Samarkand": "UZT", "Asia/Dubai": "GST", "Asia/Singapore": "SGT", "Asia/Dhaka": "BST", "Asia/Karachi": "PKT", "Asia/Kathmandu": "NPT", "Africa/Lagos": "WAT", "Africa/Nairobi": "EAT", "Africa/Johannesburg": "SAST", "Australia/Sydney": "AEDT"};
+const zone = (dt) => { let n = ""; try { n = new Intl.DateTimeFormat("en-US", {timeZoneName: "short"}).formatToParts(dt).find((p) => p.type === "timeZoneName").value; } catch (e) {} return /GMT|UTC/.test(n) ? (ZN[TZ] || n.replace("GMT", "UTC")) : n; };
+const hm = (dt) => dt.toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit"});
+
+const done = GAMES.filter((r) => r.result);
+const gp = done.reduce((a, r) => a + (r.result === "gukesh" ? 1 : r.result === "draw" ? .5 : 0), 0);
+const sp = done.reduce((a, r) => a + (r.result === "sindarov" ? 1 : r.result === "draw" ? .5 : 0), 0);
+const gw = done.filter((r) => r.result === "gukesh").length, sw = done.filter((r) => r.result === "sindarov").length;
+const draws = done.filter((r) => r.result === "draw").length, remaining = GAMES.length - done.length;
+const champ = gp >= 7.5 ? "g" : sp >= 7.5 ? "s" : "";
+
+$("sg").textContent = pts(gp); $("ss").textContent = pts(sp);
+$("rg").textContent = "Rated " + RATINGS.gukesh; $("rs").textContent = "Rated " + RATINGS.sindarov;
+$("played").textContent = done.length; $("draws").textContent = draws;
+$("status").textContent = champ === "g" ? "Gukesh retains the title" : champ === "s" ? "Sindarov is the new champion" : gp > sp ? "Gukesh leads" : sp > gp ? "Sindarov leads" : "All square";
+{ const t0 = new Date("2026-11-25T14:00:00Z"); $("mine").textContent = hm(t0) + " " + zone(t0); }
+
+/* countdown */
+const nextGame = champ ? null : GAMES.find((r) => !r.result);
+if (!nextGame) { $("next").innerHTML = '<div class="big">All classical games are done.</div>'; }
+else {
+  const st = startOf(nextGame.date);
+  $("next").innerHTML = '<div class="big">Game ' + nextGame.g + ' · ' + esc(day(nextGame.date)) + '</div>' +
+    '<div class="meta"><b class="who" style="color:' + (nextGame.w === "Gukesh" ? C.g : C.s) + '">' + esc(nextGame.w) + '</b> (White) vs <b class="who" style="color:' + (nextGame.b === "Gukesh" ? C.g : C.s) + '">' + esc(nextGame.b) + '</b> (Black)<br>Starts ' +
+    esc(st.toLocaleDateString("en-US", {weekday: "short"}) + " " + hm(st) + " " + zone(st)) + ' · your local time</div>' +
+    '<div class="cd" id="cd"><div><b>00</b><span>days</span></div><div><b>00</b><span>hrs</span></div><div><b>00</b><span>min</span></div><div><b>00</b><span>sec</span></div></div><div class="meta" id="live"></div>';
+  const cells = [...document.querySelectorAll("#cd b")];
+  const tick = () => {
+    const ms = st - Date.now();
+    const lab = $("wlLab"); const on = ms <= 0 && -ms < 7 * 36e5; lab.classList.toggle("on", on); lab.textContent = "Live now — watch the moves"; $("watchLive").hidden = !on;
+    if (ms <= 0) { $("cd").hidden = true; $("live").textContent = -ms < 7 * 36e5 ? "● Live now — or just finished. The result appears here once the board is updated." : "Waiting for the result to be added."; return; }
+    [Math.floor(ms / 864e5), Math.floor(ms / 36e5) % 24, Math.floor(ms / 6e4) % 60, Math.floor(ms / 1e3) % 60].forEach((v, i) => { cells[i].textContent = String(v).padStart(2, "0"); });
+  };
+  tick(); setInterval(tick, 1000);
+}
+
+/* paths */
+$("pathsBody").innerHTML =
+  '<div class="path"><span class="dot" style="background:' + C.g + '"></span><div>Gukesh needs <b>' + pts(Math.max(0, 7.5 - gp)) + '</b> more points from <b>' + remaining + '</b> games left. Prize from wins so far: <b>$' + (gw * 200) + 'K</b></div></div>' +
+  '<div class="path"><span class="dot" style="background:' + C.s + '"></span><div>Sindarov needs <b>' + pts(Math.max(0, 7.5 - sp)) + '</b> more points. Prize from wins so far: <b>$' + (sw * 200) + 'K</b></div></div>';
+
+/* race */
+const raceFig = $("raceFig");
+const drawRace = () => {
+  const W = Math.max(280, raceFig.clientWidth), H = 172, l = 18, rr = 34;
+  const x = (v) => l + v / 7.5 * (W - l - rr);
+  let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" height="' + H + '" role="img" aria-label="Race to 7.5: Gukesh ' + gp + ', Sindarov ' + sp + '">';
+  [["Gukesh", gp, C.g, 46], ["Sindarov", sp, C.s, 116]].forEach(([who, v, c, y]) => {
+    const reach = Math.min(7.5, v + remaining);
+    s += '<rect x="' + x(0) + '" y="' + (y - 9) + '" width="' + (x(7.5) - x(0)) + '" height="18" rx="9" fill="rgba(255,255,255,.10)"/>';
+    s += '<rect x="' + x(v) + '" y="' + (y - 9) + '" width="' + Math.max(0, x(reach) - x(v)) + '" height="18" rx="9" fill="' + c + '" opacity=".18"/>';
+    s += '<rect x="' + x(0) + '" y="' + (y - 9) + '" width="' + Math.max(18, x(v) - x(0) + 9) + '" height="18" rx="9" fill="' + c + '"/>';
+    for (let t = 0; t <= 7.5; t += .5) s += '<circle cx="' + x(t) + '" cy="' + y + '" r="' + (t % 1 ? 1.3 : 2) + '" fill="rgba(11,27,63,.55)"/>';
+    s += '<g transform="translate(' + x(v) + ',' + y + ')"><circle r="16" fill="' + c + '" stroke="#fff" stroke-width="3"/><text text-anchor="middle" dy=".35em" style="fill:' + C.ink + ';font-weight:800">' + pts(v) + '</text></g>';
+    s += '<text x="' + (x(0) - 8) + '" y="' + (y - 24) + '" style="font-weight:700;font-size:13px">' + who + '</text>';
+  });
+  for (let t = 0; t < 7; t++) s += '<text x="' + x(t) + '" y="160" text-anchor="middle">' + t + '</text>';
+  s += '<line x1="' + x(7.5) + '" x2="' + x(7.5) + '" y1="20" y2="138" stroke="' + C.g + '" stroke-width="3" stroke-dasharray="5 3"/>';
+  s += '<text x="' + x(7.5) + '" y="160" text-anchor="middle" style="fill:' + C.g + ';font-weight:800">7½ 👑</text></svg>';
+  raceFig.innerHTML = s;
+};
+
+/* board */
+const grid = $("boardGrid");
+const nextIdx = GAMES.findIndex((r) => !r.result);
+let sel = done.length ? done[done.length - 1].g : 1;
+const drawBoard = () => {
+  grid.innerHTML = GAMES.map((r, i) => {
+    const res = r.result === "draw" ? "Draw ½–½" : r.result === "gukesh" ? "Gukesh wins" : r.result === "sindarov" ? "Sindarov wins" : "";
+    const col = r.result === "gukesh" ? C.g : r.result === "sindarov" ? C.s : "#fff";
+    return '<button class="sq' + (r.g > 8 && !r.result ? ' opt' : '') + (i === nextIdx && !champ ? ' next' : '') + (r.g === sel ? ' sel' : '') + (r.result ? ' done' : '') + '" data-g="' + r.g + '" aria-label="Game ' + r.g + '">' +
+      '<span class="n">' + r.g + '</span><span>' + esc(day(r.date).slice(5)) + '</span><span class="r">' + (!r.result && i === nextIdx && !champ ? 'Next' : '') + '</span><span>♙ ' + esc(r.w) + '</span>' +
+      (res ? '<span class="rib" style="color:' + col + '">' + res + '</span>' : '') + '</button>';
+  }).join('');
+  const cols = Math.max(1, getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length);
+  [...grid.children].forEach((b, i) => { const dk = ((i % cols) + Math.floor(i / cols)) % 2 === 1; b.classList.add(dk ? "dark" : "light"); });
+};
+grid.addEventListener("click", (e) => { const b = e.target.closest(".sq"); if (!b) return; sel = +b.dataset.g; drawBoard();
+  const d = document.getElementById("gs-" + sel);
+  if (d) { document.querySelectorAll("details.gs").forEach((x) => { x.open = x === d; }); d.scrollIntoView({behavior: "smooth", block: "nearest"}); } });
+
+/* game stories */
+$("storiesBody").innerHTML = done.slice().reverse().map((r, i) => {
+  const res = r.result === "draw" ? "Draw ½–½" : (r.result === "gukesh" ? "Gukesh wins" : "Sindarov wins");
+  const col = r.result === "gukesh" ? C.g : r.result === "sindarov" ? C.s : "#fff";
+  const mm = MOMENTS[r.g] || [], rp = REPORTS[r.g];
+  return '<details class="gs" id="gs-' + r.g + '"' + (i === 0 ? ' open' : '') + '><summary>Game ' + r.g + ' · ' + esc(day(r.date)) + ' <span class="res" style="color:' + col + '">' + res + '</span>' + (i === 0 ? ' <span class="new">Latest</span>' : '') + '</summary>' +
+    '<div class="body"><div>' + esc(r.w) + ' (White) vs ' + esc(r.b) + ' (Black)' + (r.moves ? ' · ' + esc(r.moves) + ' moves' : '') + (r.opening ? ' · ' + esc(r.opening) : '') + '</div>' +
+    (r.note ? '<div style="margin-top:4px;color:#DCE6FA">' + esc(r.note) + '.</div>' : '') +
+    (mm.length ? '<div class="box"><div class="kmh">★ Key moments</div><ul class="km">' + mm.map((k) => '<li><b>' + esc(k.m) + '</b>' + esc(k.t) + '</li>').join('') + '</ul></div>' : '') +
+    (rp ? '<details class="box rep"><summary>🎙 Post-game report · tap to read</summary><p style="margin:6px 0 0">' + esc(rp.sum) + '</p><ul class="km">' + rp.q.map((k) => '<li><b>' + esc(k.who) + '</b>' + esc(k.t) + '</li>').join('') + '</ul></details>' : '') + '</div></details>';
+}).join('') || '<p class="note">The first game story appears here after Game 1.</p>';
+
+/* clock story */
+const CLOCKS = {
+  1: {label: "Game 1", w: "Sindarov", b: "Gukesh", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "After move 17", what: "Gukesh spends almost 37 minutes on 17...Bb4 and falls about 50 minutes behind.", g: null, s: null, gap: "Gukesh ~50 min behind"},
+    {when: "After move 21", what: "Gukesh has 16 minutes for 19 more moves; Sindarov has 47.", g: 16, s: 47},
+    {when: "Move 31", what: "Gukesh is under 6 minutes — and still finds 31...Bc3.", g: 5.9, s: null}
+  ]},
+  2: {label: "Game 2", w: "Gukesh", b: "Sindarov", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Middle game", what: "Gukesh thinks carefully: about 55 minutes left against Sindarov's 1h 26m.", g: 55, s: 86},
+    {when: "Move 20", what: "Draw by repetition in under two hours — the clocks never became a factor.", g: null, s: null}
+  ]},
+  3: {label: "Game 3", w: "Sindarov", b: "Gukesh", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "After move 11", what: "Gukesh's preparation flies: 1h 58m left vs Sindarov's 1h 20m — the first time the challenger is behind.", g: 118, s: 80},
+    {when: "Late 30s", what: "Both under 15 minutes in the race to move 40: Gukesh 14, Sindarov 7.", g: 14, s: 7},
+    {when: "Move 40", what: "Sindarov makes move 40 with just 6 seconds left; Gukesh has about 5 minutes.", g: 5, s: 0.1},
+    {when: "After move 40", what: "30 minutes are added for each player, plus 30 seconds per move — the crisis passes and the game is drawn on move 60.", g: null, s: null}
+  ]},
+  4: {label: "Game 4", w: "Gukesh", b: "Sindarov", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Move 5", what: "Gukesh's 5.Be2 takes Sindarov out of his preparation. He spends nearly 18 minutes on 5...Nc6.", g: null, s: null, gap: "Sindarov: ~18 min on one move"},
+    {when: "Move 6", what: "6...a6 turns the tables: now Gukesh is out of his preparation and has to think over the board.", g: null, s: null},
+    {when: "Move 9", what: "Gukesh plays 9.Qb1 in just 7 seconds. Sindarov needs about eight minutes before trading on c3. Gukesh, still in his home preparation, is about 30 minutes ahead on the clock.", g: null, s: null, gap: "Gukesh ~30 min ahead"},
+    {when: "Move 11", what: "Gukesh spends 25 minutes on 11.a4 — but he is still ahead on the clock.", g: null, s: null},
+    {when: "After move 24", what: "The clocks flip: Gukesh has about 10 minutes for his next 15 moves, Sindarov about 23.", g: 10, s: 23},
+    {when: "Move 34", what: "Draw by repetition after 3 hours 35 minutes, before move 40. Gukesh finished with about 6 minutes left.", g: 6.3, s: null, gap: "Drawn before the move-40 time control"}
+  ]},
+  5: {label: "Game 5", w: "Sindarov", b: "Gukesh", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Move 2", what: "Sindarov's 2.g3 makes Gukesh think early: about 10 minutes on one move.", g: null, s: null, gap: "Gukesh: ~10 min on move 2"},
+    {when: "Move 10", what: "After 10.Qe2, Gukesh sinks into a 25-minute think before 10...Rd8.", g: null, s: null, gap: "Gukesh: ~25 min on move 10"},
+    {when: "Move 25", what: "Gukesh needs 15 more moves in under 15 minutes to reach the time control.", g: 15, s: null},
+    {when: "Move 31", what: "Down to about 4 minutes, Gukesh blunders with 31...Qd2. The game turns.", g: 4, s: null},
+    {when: "Move 40", what: "Gukesh makes move 40 with about 31 seconds left, but the rook endgame is lost. He resigns on move 47.", g: 0.52, s: null}
+  ]},
+  6: {label: "Game 6", w: "Gukesh", b: "Sindarov", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Move 11", what: "Gukesh, needing a win, spends nearly 25 minutes on 11.exf6.", g: null, s: null, gap: "Gukesh: ~25 min on one move"},
+    {when: "Move 12", what: "Sindarov replies with 12...d5 after nearly 18 minutes.", g: null, s: null, gap: "Sindarov: ~18 min on one move"},
+    {when: "After move 13", what: "After 13.Be3 Gukesh has 1h 21m left, Sindarov 1h 36m. Then comes the exchange sacrifice 13...Rxf3.", g: 81, s: 96},
+    {when: "Move 15", what: "Gukesh spent more than 21 minutes on 14.Qxf3 and is now more than half an hour behind on the clock.", g: null, s: null, gap: "Gukesh 30+ min behind"},
+    {when: "After move 22", what: "Gukesh has about 19 minutes left to make 18 more moves.", g: 19, s: null},
+    {when: "Move 23", what: "With 9 minutes 4 seconds for 17 moves, Gukesh plays 23.Qg4?, the decisive mistake.", g: 9.07, s: null},
+    {when: "Move 25", what: "Gukesh resigns, well before move 40. Sindarov leads 4–2.", g: null, s: null}
+  ]},
+  7: {label: "Game 7", w: "Sindarov", b: "Gukesh", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Move 7", what: "Gukesh spends about 12 minutes on 6...Ng6; Sindarov answers with a 20-minute think before 7.a3.", g: null, s: null, gap: "Sindarov: ~20 min on one move"},
+    {when: "After move 10", what: "For the first time in the match, Gukesh leads on the clock.", g: 100, s: 85},
+    {when: "Move 31", what: "Now it's Sindarov in trouble: about 7½ minutes for 9 moves.", g: null, s: 7.5},
+    {when: "Move 35", what: "About 3 minutes left for the last 5 moves before the time control.", g: null, s: 3},
+    {when: "Move 40", what: "Sindarov makes move 40 with roughly 7 seconds to spare and gets 30 more minutes. FIDE's predictor puts a draw at 96% after move 41.", g: null, s: 0.12},
+    {when: "Move 48", what: "Draw by repetition. The clock pressure flipped, but the score didn't.", g: null, s: null}
+  ]},
+  8: {label: "Game 8", w: "Gukesh", b: "Sindarov", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Move 2", what: "2.b3 surprises Sindarov: he pauses for about 4 minutes before 2...b6.", g: null, s: null, gap: "Sindarov: ~4 min on move 2"},
+    {when: "Move 14", what: "A slow, deep start: only 14 moves in about 1 hour 50 minutes. Gukesh, who castles queenside here, is about 20 minutes behind.", g: null, s: null, gap: "Gukesh ~20 min behind"},
+    {when: "Ending", what: "In the rook and opposite-coloured bishop ending, Sindarov is about half an hour ahead, but the position is too drawish for it to matter.", g: null, s: null, gap: "Sindarov ~30 min ahead"},
+    {when: "Move 41", what: "Draw just after the time control, after only about two and a half hours of play. Sindarov leads 5–3.", g: null, s: null}
+  ]}
+};
+let cg = Math.max(...Object.keys(CLOCKS).map(Number).filter((k) => GAMES.find((x) => x.g === k && x.result))), ci = 1;
+const fmtMin = (m) => m < 1 ? Math.round(m * 60) + " sec" : m >= 60 ? Math.floor(m / 60) + "h " + String(Math.round(m % 60)).padStart(2, "0") + "m" : Math.round(m) + " min";
+const tagOf = (m) => m >= 60 ? ["Comfortable", "#8FD19E"] : m >= 15 ? ["Under pressure", "#F6DC94"] : m >= 1 ? ["Time trouble", "#FFB36B"] : ["Critical", "#FF6B6B"];
+const drawClocks = () => {
+  $("clockTabs").innerHTML = Object.keys(CLOCKS).map((k) => '<button class="tab" role="tab" data-g="' + k + '" aria-selected="' + (+k === cg) + '">' + esc(CLOCKS[k].label) + '</button>').join('');
+  const G = CLOCKS[cg], st = G.steps[ci];
+  const row = (name, col, m) => {
+    if (m == null) return '<div class="crow"><span class="nm">' + name + '</span><div class="bar"></div><span class="tm" style="color:#C9D6F2">—</span></div>';
+    const [t, c] = tagOf(m);
+    return '<div class="crow"><span class="nm">' + name + '</span><div class="bar"><div class="fill" style="width:' + Math.max(1.5, m / 120 * 100) + '%;background:' + col + '"></div></div><span class="tm" style="color:' + col + '">' + fmtMin(m) + '</span><span class="tag" style="color:' + c + '">' + t + '</span></div>';
+  };
+  $("clockStep").innerHTML = '<div class="when">' + esc(G.label) + ' · ' + esc(st.when) + '</div><div class="what">' + esc(st.what) + '</div>' +
+    row("Gukesh", C.g, st.g) + row("Sindarov", C.s, st.s) + (st.gap ? '<div class="what" style="margin:8px 0 0;color:#F6DC94;font-weight:700">' + esc(st.gap) + '</div>' : '');
+  $("cDots").innerHTML = G.steps.map((_, i) => '<i class="' + (i === ci ? 'on' : '') + '"></i>').join('');
+};
+$("clockTabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) { cg = +b.dataset.g; ci = 0; drawClocks(); } });
+$("cPrev").addEventListener("click", () => { ci = Math.max(0, ci - 1); drawClocks(); });
+$("cNext").addEventListener("click", () => { ci = Math.min(CLOCKS[cg].steps.length - 1, ci + 1); drawClocks(); });
+drawClocks();
+
+/* opening explainer: one entry per game. Plies: [SAN, from, to, note, castleRookMove?] */
+const OPENINGS = {
+  8: {label: "G8 · English", name: "Game 8", plies: [
+    ["c4", "c2", "c4", "Two points down, Gukesh switches to 1.c4, the English Opening."], ["c5", "c7", "c5", "1...c5: the Symmetrical English."],
+    ["b3", "b2", "b3", "2.b3! A rare move, chosen to surprise. Neither player had this line in their games before."], ["b6", "b7", "b6", "2...b6: Sindarov mirrors it."],
+    ["Bb2", "c1", "b2", "3.Bb2."], ["Bb7", "c8", "b7", "3...Bb7: perfect symmetry, both bishops on the long diagonal."],
+    ["Nf3", "g1", "f3", "4.Nf3."], ["Nf6", "g8", "f6", "4...Nf6."],
+    ["g3", "g2", "g3", "5.g3."], ["Bxf3", "b7", "f3", "5...Bxf3: Sindarov breaks the symmetry and damages White's pawns."],
+    ["exf3", "e2", "f3", "6.exf3."], ["Nc6", "b8", "c6", "6...Nc6."],
+    ["Bg2", "f1", "g2", "7.Bg2."], ["g6", "g7", "g6", "7...g6."],
+    ["Na3", "b1", "a3", "8.Na3: the knight heads for c2."], ["Bg7", "f8", "g7", "8...Bg7."],
+    ["Nc2", "a3", "c2", "9.Nc2."], ["O-O", "e8", "g8", "9...O-O.", ["h8", "f8"]],
+    ["d4", "d2", "d4", "10.d4: Gukesh opens the centre instead of castling or playing f4, the computer's choices."], ["cxd4", "c5", "d4", "10...cxd4."],
+    ["Nxd4", "c2", "d4", "11.Nxd4."], ["Nxd4", "c6", "d4", "11...Nxd4."],
+    ["Qxd4", "d1", "d4", "12.Qxd4."], ["d5", "d7", "d5", "12...d5."],
+    ["cxd5", "c4", "d5", "13.cxd5."], ["Qxd5", "d8", "d5", "13...Qxd5."],
+    ["O-O-O", "e1", "c1", "14.O-O-O! Gukesh castles long to unbalance the game. The computer disliked it, and it cost time: he is now about 20 minutes behind.", ["a1", "d1"]], ["Rac8+", "a8", "c8", "14...Rac8+: check down the open c-file.", ],
+    ["Kb1", "c1", "b1", "15.Kb1. Queens come off next move, and the game heads for a rook and opposite-coloured bishop ending: drawn in 41 moves."]
+  ], info: '<div class="kmh">What is the Symmetrical English?</div><p>After <b>1.c4 c5</b>, both sides mirror each other. Gukesh’s <b>2.b3</b> is a rare twist: a quiet, flexible setup meant to take Sindarov out of his preparation. According to FIDE, neither player had ever played this line.</p><div class="kmh">What happened</div><ul class="ol"><li>Sindarov answered with the symmetrical <b>2...b6</b>, then broke the symmetry with <b>5...Bxf3</b>, doubling White’s f-pawns.</li><li>On move 10 Gukesh chose <b>10.d4</b> and a series of central exchanges, rather than castling or f4.</li><li><b>14.O-O-O</b> was his try to create chances, but it cost time: about 20 minutes behind after only 14 moves.</li><li>The queens came off on move 16, and the rook and opposite-coloured bishop ending was drawn on move 41.</li></ul><p class="note" style="margin-top:10px">Sources: Chessiro (moves), ANI, PTI, The Hindu.</p>'},
+  7: {label: "G7 · French", name: "Game 7", plies: [
+    ["e4", "e2", "e4", "Two points up, Sindarov has White and opens 1.e4."], ["e6", "e7", "e6", "1...e6: the French Defence, a new choice from Gukesh in this match."],
+    ["d4", "d2", "d4", "2.d4."], ["d5", "d7", "d5", "2...d5 challenges e4."],
+    ["exd5", "e4", "d5", "3.exd5: the Exchange Variation. Sindarov opens the e-file."], ["exd5", "e6", "d5", "3...exd5: a symmetrical pawn structure."],
+    ["Nf3", "g1", "f3", "4.Nf3."], ["Nc6", "b8", "c6", "4...Nc6."],
+    ["Nc3", "b1", "c3", "5.Nc3."], ["Nge7", "g8", "e7", "5...Nge7: the knight heads for g6."],
+    ["h3", "h2", "h3", "6.h3 keeps pieces off g4."], ["Ng6", "e7", "g6", "6...Ng6 after about 12 minutes."],
+    ["a3", "a2", "a3", "7.a3 after a 20-minute think from Sindarov."], ["Bf5", "c8", "f5", "7...Bf5."],
+    ["Bd3", "f1", "d3", "8.Bd3 challenges the bishop."], ["Qd7", "d8", "d7", "8...Qd7."],
+    ["Qe2+", "d1", "e2", "9.Qe2+ — check down the open e-file."], ["Be7", "f8", "e7", "9...Be7 blocks."],
+    ["Be3", "c1", "e3", "10.Be3."], ["O-O-O", "e8", "c8", "10...O-O-O! Gukesh castles queenside.", ["a8", "d8"]],
+    ["O-O-O", "e1", "c1", "11.O-O-O — and so does Sindarov. Both kings on the same wing: a long, strategic battle ahead.", ["a1", "d1"]]
+  ], info: '<div class="kmh">What is the French Exchange?</div><p>After <b>1.e4 e6 2.d4 d5</b>, White swaps pawns at once with <b>3.exd5 exd5</b>. The pawns become symmetrical and the e-file opens. It has a reputation as a quiet, safe choice: a sensible pick for a player who is already two points up.</p><div class="kmh">Why it matters</div><ul class="ol"><li>Gukesh, two points down, chose the <b>French</b> with Black and played much faster than in his last two games.</li><li>Sindarov spent about <b>20 minutes</b> on 7.a3; after move 10 Gukesh was ahead on the clock, about <b>1:40 vs 1:25</b>.</li><li>Both players castled <b>queenside</b> on moves 10 and 11.</li></ul><div class="kmh">How it ended</div><p>Gukesh pressed after the queens came off on move 23, and Sindarov fell short of time (about 7 seconds at move 40). A piece sacrifice wiped out Gukesh’s last pawns, and the game was <b>drawn by repetition on move 48</b>. Sindarov leads <b>4½–2½</b>.</p><p class="note" style="margin-top:10px">Sources: ChessBase India, Chessiro, Gazeta.uz, PTI.</p>'},
+  6: {label: "G6 · Sicilian", name: "Game 6", plies: [
+    ["e4", "e2", "e4", "Gukesh, a point down, has White and goes 1.e4."], ["c5", "c7", "c5", "1...c5! The Sicilian Defence: Sindarov plays for a fight, not a Petrov."],
+    ["Nf3", "g1", "f3", "2.Nf3."], ["g6", "g7", "g6", "2...g6 — the Hyperaccelerated Dragon: the bishop is heading for g7 at once."],
+    ["d4", "d2", "d4", "3.d4 opens the centre."], ["cxd4", "c5", "d4", "3...cxd4."],
+    ["Qxd4", "d1", "d4", "4.Qxd4! Gukesh takes back with the queen, avoiding the main lines."], ["Nf6", "g8", "f6", "4...Nf6."],
+    ["e5", "e4", "e5", "5.e5 kicks the knight."], ["Nc6", "b8", "c6", "5...Nc6 hits the queen."],
+    ["Qa4", "d4", "a4", "6.Qa4: the queen steps aside."], ["Nd5", "f6", "d5", "6...Nd5: the knight jumps to the centre."],
+    ["Bd2", "c1", "d2", "7.Bd2."], ["Bg7", "f8", "g7", "7...Bg7: the Dragon bishop arrives."],
+    ["Nc3", "b1", "c3", "8.Nc3 challenges the knight on d5."], ["Nb6", "d5", "b6", "8...Nb6 hits the queen again."],
+    ["Qf4", "a4", "f4", "9.Qf4 swings the queen to the kingside."], ["O-O", "e8", "g8", "9...O-O.", ["h8", "f8"]],
+    ["O-O-O", "e1", "c1", "10.O-O-O! Opposite-side castling: the kings are on different wings, so both sides can attack.", ["a1", "d1"]], ["f6", "f7", "f6", "10...f6 hits the e5 pawn."],
+    ["exf6", "e5", "f6", "11.exf6 — Gukesh thinks for nearly 25 minutes here."], ["Rxf6", "f8", "f6", "11...Rxf6: the rook recaptures and attacks the queen."],
+    ["Qg3", "f4", "g3", "12.Qg3 (about 4½ minutes)."], ["d5", "d7", "d5", "12...d5 after nearly 18 minutes: Sindarov grabs the centre."],
+    ["Be3", "d2", "e3", "13.Be3 (just over 5 minutes) targets the knight on b6, the defender of d5."], ["Rxf3", "f6", "f3", "13...Rxf3!! The exchange sacrifice: a rook for a knight, to wreck White's kingside pawns. Possibly the first in World Championship history."]
+  ], info: '<div class="kmh">What is the Hyperaccelerated Dragon?</div><p>After <b>1.e4 c5 2.Nf3</b>, Black plays <b>2...g6</b> straight away to put the bishop on g7, skipping the usual ...d6. It\'s a sharper, more ambitious choice than the solid Petrov Sindarov used in Game 4.</p><div class="kmh">Why it matters</div><ul class="ol"><li>A point down, Gukesh needs a win. Sindarov answers 1.e4 with the <b>Sicilian</b>: he isn\'t just playing for a draw.</li><li><b>4.Qxd4</b> and <b>10.O-O-O</b>: Gukesh castles queenside, Sindarov kingside. With the kings on opposite wings, both sides can throw pawns at the other king.</li><li>The thinking has started: <b>25 minutes</b> on 11.exf6 for Gukesh, <b>18 minutes</b> on 12...d5 for Sindarov.</li></ul><div class="kmh">How it ended</div><p>Sindarov struck with the exchange sacrifice <b>13...Rxf3</b>, then <b>14...d4</b>. Gukesh drifted into time trouble, erred with <b>23.Qg4</b> and resigned on <b>move 25</b>. Sindarov leads <b>4–2</b>.</p><p class="note" style="margin-top:10px">Sources: Chessiro (moves to 13), IANS, AIR News, Nation Press.</p>'},
+  5: {label: "G5 · KIA", name: "Game 5", plies: [
+    ["Nf3", "g1", "f3", "Sindarov has White and switches from 1.e4 to 1.Nf3: no Berlin this time."], ["d5", "d7", "d5", "1...d5 takes the centre."],
+    ["g3", "g2", "g3", "2.g3 prepares to put the bishop on the long diagonal."], ["Nf6", "g8", "f6", "2...Nf6."],
+    ["Bg2", "f1", "g2", "3.Bg2: the bishop aims down the long diagonal."], ["c5", "c7", "c5", "3...c5 grabs more space."],
+    ["O-O", "e1", "g1", "4.O-O: White castles early.", ["h1", "f1"]], ["g6", "g7", "g6", "4...g6: Gukesh mirrors the setup with his own fianchetto."],
+    ["d3", "d2", "d3", "5.d3: the King’s Indian Attack setup."], ["Bg7", "f8", "g7", "5...Bg7."],
+    ["Nbd2", "b1", "d2", "6.Nbd2 supports the e4 push."], ["O-O", "e8", "g8", "6...O-O: both kings are safe.", ["h8", "f8"]],
+    ["e4", "e2", "e4", "7.e4: White strikes in the centre."], ["Nc6", "b8", "c6", "7...Nc6."],
+    ["c3", "c2", "c3", "8.c3 keeps the d4 square under control."], ["dxe4", "d5", "e4", "8...dxe4 opens the d-file."],
+    ["dxe4", "d3", "e4", "9.dxe4 recaptures."], ["Qc7", "d8", "c7", "9...Qc7 steps off the open file."],
+    ["Qe2", "d1", "e2", "10.Qe2. Gukesh is already about 16 minutes behind on the clock."], ["Rd8", "f8", "d8", "10...Rd8 after a 25-minute think: the rook takes the open d-file, but the clock is starting to bite."]
+  ], info: '<div class="kmh">The King’s Indian Attack</div><p>Sindarov swapped 1.e4 for <b>1.Nf3</b> and a <b>King’s Indian Attack</b> setup (g3, Bg2, O-O, d3, Nbd2, e4). Gukesh answered with ...d5, ...c5 and his own fianchetto with ...g6 and ...Bg7. That makes a quiet but rich position where both sides keep pieces on.</p><div class="kmh">Why it matters</div><ul class="ol"><li>Both of Sindarov’s earlier White games were Berlins. This time he avoids Gukesh’s preparation from move 1.</li><li>After <b>8...dxe4 9.dxe4</b> the d-file is open, but the queens are still on the board.</li><li>By move 10, Gukesh had spent about 16 minutes more than Sindarov, then thought another 25 minutes on <b>10...Rd8</b>.</li></ul><div class="kmh">How it ended</div><p>The time spent early came back to bite. With about 4 minutes left, Gukesh blundered with <b>31...Qd2</b>; after <b>32.Qxd2</b> the rook endgame was lost, and he resigned after <b>47 moves</b>. Sindarov leads <b>3–2</b>.</p><p class="note" style="margin-top:10px">Sources: NDTV Sports live blog (moves to 10), ChessBase India, ANI, Hindustan Times.</p>'},
+  4: {label: "G4 · Petrov", name: "Game 4", plies: [
+    ["e4", "e2", "e4", "Gukesh has White and goes 1.e4 this time (Game 2 was a London System)."], ["e5", "e7", "e5", "1...e5."],
+    ["Nf3", "g1", "f3", "2.Nf3 attacks the e5 pawn."], ["Nf6", "g8", "f6", "2...Nf6! The Petrov's Defence: Black counterattacks e4 instead of defending e5."],
+    ["d4", "d2", "d4", "3.d4 — the Modern Attack: White strikes in the centre at once."], ["Nxe4", "f6", "e4", "3...Nxe4 takes the pawn."],
+    ["dxe5", "d4", "e5", "4.dxe5 takes back on e5."], ["d5", "d7", "d5", "4...d5 props up the knight on e4."],
+    ["Be2", "f1", "e2", "5.Be2 — the first surprise. It took Sindarov out of his preparation; he thought for about 18 minutes."], ["Nc6", "b8", "c6", "5...Nc6 after the long think."],
+    ["O-O", "e1", "g1", "6.O-O — Gukesh castles immediately.", ["h1", "f1"]], ["a6", "a7", "a6", "6...a6 — now Gukesh is out of his preparation. This position isn't in the Mega database: brand-new territory."]
+  ], info: '<div class="kmh">What is the Petrov?</div><p>After <b>1.e4 e5 2.Nf3</b>, Black doesn\'t defend the e5 pawn: <b>2...Nf6</b> attacks e4 instead. It\'s one of the most solid defences at the top level. With <b>3.d4</b>, the <b>Modern Attack</b>, White opens the centre straight away.</p><div class="kmh">The opening battle</div><ul class="ol"><li><b>5.Be2</b> took Sindarov out of his preparation, and he spent about <b>18 minutes</b> on his reply.</li><li>Gukesh castled immediately, then <b>6...a6</b> took <b>Gukesh</b> out of his preparation.</li><li>After 6...a6 the position isn\'t in the Mega database: both players are on their own from move 6.</li></ul><div class="kmh">How it ended</div><p>Sindarov stayed calm in the new position and found every necessary move. The game was <b>drawn by threefold repetition on move 34</b>, so the match is level at <b>2–2</b>.</p><p class="note" style="margin-top:10px">Sources: ChessBase India, Chess.com.</p>'},
+  3: {label: "G3 · Berlin Rio", name: "Game 3", plies: [
+    ["e4", "e2", "e4", "The Ruy Lopez begins: Sindarov opens 1.e4, as in Game 1."], ["e5", "e7", "e5", "Gukesh answers 1...e5."],
+    ["Nf3", "g1", "f3", "2.Nf3 attacks the e5 pawn."], ["Nc6", "b8", "c6", "2...Nc6 defends it."],
+    ["Bb5", "f1", "b5", "3.Bb5 — the Ruy Lopez (Spanish)."], ["Nf6", "g8", "f6", "3...Nf6 — the Berlin Defence, Gukesh's choice again."],
+    ["O-O", "e1", "g1", "4.O-O: White castles, allowing the knight to take on e4.", ["h1", "f1"]], ["Nxe4", "f6", "e4", "4...Nxe4 grabs the pawn — standard Berlin."],
+    ["d4", "d2", "d4", "5.d4 hits back in the centre."], ["Be7", "f8", "e7", "5...Be7! The Rio de Janeiro Variation — not Game 1's 5...Nd6."],
+    ["Qe2", "d1", "e2", "6.Qe2 pins the knight on e4 against the king."], ["Nd6", "e4", "d6", "6...Nd6 — now the knight retreats."],
+    ["Bxc6", "b5", "c6", "7.Bxc6 gives up the bishop for the knight."], ["bxc6", "b7", "c6", "7...bxc6 — Black gets doubled c-pawns but open lines."],
+    ["dxe5", "d4", "e5", "8.dxe5 attacks the knight on d6."], ["Nf5", "d6", "f5", "8...Nf5 — Gukesh's choice, rather than the usual 8...Nb7. Queens are still on: a real fight ahead."]
+  ], info: '<div class="kmh">What is the Rio?</div><p>In the Berlin, after <b>4.O-O Nxe4 5.d4</b>, Black usually retreats the knight with <b>5...Nd6</b> and the queens come off soon — that\'s what happened in Game 1. The <b>Rio de Janeiro Variation</b> is <b>5...Be7</b> instead: Black develops first, and after <b>6.Qe2 Nd6 7.Bxc6 bxc6 8.dxe5</b> the queens stay on the board.</p><div class="kmh">Why it mattered in Game 3</div><ul class="ol"><li>Gukesh rattled off his first 15 moves in about two minutes — clearly deep preparation.</li><li>He then chose <b>8...Nf5</b>, a less common path than the usual <b>8...Nb7</b>.</li><li>Sindarov had to find answers over the board and fell nearly 50 minutes behind on the clock.</li><li>Black accepted doubled c-pawns in exchange for active pieces — a trade-off that kept the game rich for five hours.</li></ul>'}
+};
+let og = 8, PLIES = OPENINGS[og].plies;
+const START = {
+  a8: "bR", b8: "bN", c8: "bB", d8: "bQ", e8: "bK", f8: "bB", g8: "bN", h8: "bR",
+  a1: "wR", b1: "wN", c1: "wB", d1: "wQ", e1: "wK", f1: "wB", g1: "wN", h1: "wR"
+};
+"abcdefgh".split("").forEach((f) => { START[f + "7"] = "bP"; START[f + "2"] = "wP"; });
+const GLYPH = {K: "\u265A", Q: "\u265B", R: "\u265C", B: "\u265D", N: "\u265E", P: "\u265F"};
+let op = PLIES.length;
+const drawOpenTabs = () => { $("openTabs").innerHTML = Object.keys(OPENINGS).sort((x, y) => y - x).map((k) => '<button class="tab" role="tab" data-g="' + k + '" aria-selected="' + (+k === og) + '">' + esc(OPENINGS[k].label) + "</button>").join(""); $("oInfo").innerHTML = OPENINGS[og].info; };
+const posAt = (n) => { const p = Object.assign({}, START); for (let i = 0; i < n; i++) { const [, f, t, , extra] = PLIES[i]; p[t] = p[f]; delete p[f]; if (extra) { p[extra[1]] = p[extra[0]]; delete p[extra[0]]; } } return p; };
+const drawBoard8 = () => {
+  const p = posAt(op), last = op ? PLIES[op - 1] : null; let h = "";
+  for (let r = 8; r >= 1; r--) for (let c = 0; c < 8; c++) {
+    const sq = "abcdefgh"[c] + r, pc = p[sq], light = (r + c) % 2 === 1;
+    const hl = last && (sq === last[1] || sq === last[2]) ? " hl" : "";
+    h += '<div class="' + (light ? "l" : "d") + hl + '">' + (pc ? '<span class="' + (pc[0] === "w" ? "w" : "k") + '">' + GLYPH[pc[1]] + "\uFE0E</span>" : "") + "</div>";
+  }
+  $("board8").innerHTML = h;
+  $("oMove").textContent = op ? (Math.ceil(op / 2) + (op % 2 ? ". " : "... ") + PLIES[op - 1][0]) : "Start";
+  $("oNote").textContent = op ? PLIES[op - 1][3] : "The starting position. Tap ▶ to step through " + OPENINGS[og].name + "'s opening.";
+  $("oList").innerHTML = PLIES.map((m, i) => '<button data-i="' + (i + 1) + '" class="' + (i + 1 === op ? "on" : "") + '">' + (i % 2 ? "" : (i / 2 + 1) + ".") + esc(m[0]) + "</button>").join("");
+};
+$("oFirst").addEventListener("click", () => { op = 0; drawBoard8(); });
+$("oPrev").addEventListener("click", () => { op = Math.max(0, op - 1); drawBoard8(); });
+$("oNext").addEventListener("click", () => { op = Math.min(PLIES.length, op + 1); drawBoard8(); });
+$("oLast").addEventListener("click", () => { op = PLIES.length; drawBoard8(); });
+$("oList").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { op = +b.dataset.i; drawBoard8(); } });
+$("openTabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) { og = +b.dataset.g; PLIES = OPENINGS[og].plies; op = PLIES.length; drawOpenTabs(); drawBoard8(); } });
+drawOpenTabs();
+drawBoard8();
+
+/* three doors: #clocks and #opening open as focused views */
+const DOORS = {
+  clocks: ["⏰ Clock <span>Story</span>", "Every second of the World Championship clock battle, game by game."],
+  opening: ["♞ Opening <span>Lab</span>", "The openings of the match, move by move — play them yourself."]
+};
+const setDoor = (h) => {
+  const w = $("wrap"), f = $("fhead");
+  if (DOORS[h]) {
+    w.dataset.focus = h; f.hidden = false;
+    $("ftitle").innerHTML = DOORS[h][0]; $("fsub").textContent = DOORS[h][1];
+    $("fsc").textContent = pts(gp) + " – " + pts(sp);
+  } else { delete w.dataset.focus; f.hidden = true; }
+  window.scrollTo(0, 0); setTimeout(() => window.scrollTo(0, 0), 60);
+};
+/* links from outside (…#clocks / …#opening) open a door; inside the page we never change the address */
+const fromHash = () => { const h = (location.hash || "").slice(1); if (DOORS[h]) setDoor(h); };
+window.addEventListener("hashchange", fromHash);
+document.querySelectorAll("[data-door]").forEach((b) => b.addEventListener("click", () => setDoor(b.dataset.door)));
+$("fback").addEventListener("click", () => setDoor(null));
+fromHash();
+
+/* head to head */
+$("h2hBody").innerHTML = H2H.map((r) => '<div><div class="lab">' + esc(r.f) + ' · ' + (r.g + r.d + r.s) + ' games</div><div class="stack">' +
+  [[r.g, C.g], [r.d, C.draw], [r.s, C.s]].filter(([v]) => v).map(([v, c]) => '<div style="flex:' + v + ';background:' + c + '">' + v + '</div>').join('') + '</div></div>').join('');
+
+const drawAll = () => { drawRace(); drawBoard(); };
+let lastW = 0;
+const ro = new ResizeObserver(() => { const w = raceFig.clientWidth; if (w !== lastW) { lastW = w; drawAll(); } }); ro.observe(raceFig);
+}
+</script>
+<script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); }); }</script>
+</body>
+</html>
