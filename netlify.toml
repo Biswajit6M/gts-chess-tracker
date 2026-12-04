@@ -1,0 +1,4 @@
+# Free plan: each production deploy costs 15 Netlify credits (300/month).
+# Skip the deploy when a commit only touches cards/ (Instagram images, served from GitHub instead) or tools/.
+[build]
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)cards' ':(exclude)tools'"
