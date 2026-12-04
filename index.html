@@ -227,7 +227,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
   </section>
 
   <section class="card hot" id="opening"><h2><span class="b">&#9822;&#65038;</span>Opening explainer <span class="new2">New</span></h2>
-    <p class="tease">Game 8: the English with a rare 2.b3, and Gukesh castles long <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 9 live: Gukesh goes for the Modern, Sindarov answers with h4 and g4 <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Pick a game and play through how it began, move by move.</p>
     <div class="tabs" id="openTabs" role="tablist"></div>
     <div class="ox">
@@ -292,7 +292,7 @@ const GAMES = [
   {g:6,  date:"2026-11-30", w:"Gukesh",   b:"Sindarov", result:"sindarov", moves:25, opening:"Sicilian – Hyperaccelerated Dragon", note:"Sindarov's exchange sacrifice 13...Rxf3 took over the game; short of time, Gukesh erred with 23.Qg4 and resigned on move 25"},
   {g:7,  date:"2026-12-02", w:"Sindarov", b:"Gukesh",   result:"draw", moves:48, opening:"French Defence – Exchange Variation", note:"Gukesh pressed with Black and had Sindarov short of time, but a piece sacrifice wiped out his last pawns; drawn by repetition"},
   {g:8,  date:"2026-12-03", w:"Gukesh",   b:"Sindarov", result:"draw", moves:41, opening:"English Opening (1.c4 c5 2.b3)", note:"Gukesh tried to stir things up with queenside castling, but fell behind on the clock and the game fizzled into a rook and opposite-coloured bishop ending"},
-  {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
+  {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"Modern Defence", note:""},
   {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
   {g:11, date:"2026-12-07", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
   {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
@@ -599,6 +599,17 @@ drawClocks();
 
 /* opening explainer: one entry per game. Plies: [SAN, from, to, note, castleRookMove?] */
 const OPENINGS = {
+  9: {label: "G9 · Modern ● Live", name: "Game 9", plies: [
+    ["e4", "e2", "e4", "Sindarov, two points up, has White and opens 1.e4 again."], ["g6", "g7", "g6", "1...g6! The Modern Defence: a new opening from Gukesh in this match."],
+    ["d4", "d2", "d4", "2.d4 takes the full centre."], ["d6", "d7", "d6", "2...d6."],
+    ["Nc3", "b1", "c3", "3.Nc3."], ["a6", "a7", "a6", "3...a6: Black prepares ...b5 on the queenside before deciding where the pieces go."],
+    ["Be3", "c1", "e3", "4.Be3."], ["Bg7", "f8", "g7", "4...Bg7: the bishop on the long diagonal."],
+    ["Qd2", "d1", "d2", "5.Qd2: the Be3 + Qd2 setup, eyeing Bh6 to swap off Black's best bishop."], ["b5", "b7", "b5", "5...b5: Gukesh grabs space on the queenside."],
+    ["f3", "f2", "f3", "6.f3 supports e4 and prepares g4."], ["Nd7", "b8", "d7", "6...Nd7."],
+    ["h4", "h2", "h4", "7.h4!? Sindarov goes for the kingside after a think of over four minutes."], ["h6", "h7", "h6", "7...h6 stops h5 from coming with full force."],
+    ["g4", "g2", "g4", "8.g4: more space on the kingside, again after over four minutes."], ["Bb7", "c8", "b7", "8...Bb7 after about three minutes: both black bishops now aim at the centre."],
+    ["Nge2", "g1", "e2", "9.Nge2 after nearly six minutes: the knight goes to e2, keeping the f-pawn free. Game in progress."]
+  ], info: '<div class="kmh">What is the Modern Defence?</div><p>After <b>1.e4 g6</b>, Black lets White build a big pawn centre and plans to attack it later with the bishop on g7 and pawn breaks. With <b>3...a6</b> and <b>...b5</b> Gukesh chose a flexible, unbalanced version that keeps lots of pieces on the board: a fighting choice for a player who must win.</p><div class="kmh">Why it matters</div><ul class="ol"><li>Two points down with five games left after today, Gukesh switched to the <b>Modern</b>, a new opening for him in this match.</li><li>Sindarov answered aggressively with <b>Be3, Qd2, f3, h4 and g4</b>, grabbing space on the kingside.</li><li>Sindarov is the one thinking: over four minutes each on <b>7.h4</b> and <b>8.g4</b>, and nearly six on <b>9.Nge2</b>. Gukesh took about three minutes on <b>8...Bb7</b>.</li></ul><p class="note">Game 9 is in progress. Source: Chessiro live page (gukesh-vs-sindarov).</p>'},
   8: {label: "G8 · English", name: "Game 8", plies: [
     ["c4", "c2", "c4", "Two points down, Gukesh switches to 1.c4, the English Opening."], ["c5", "c7", "c5", "1...c5: the Symmetrical English."],
     ["b3", "b2", "b3", "2.b3! A rare move, chosen to surprise. Neither player had this line in their games before."], ["b6", "b7", "b6", "2...b6: Sindarov mirrors it."],
@@ -675,7 +686,7 @@ const OPENINGS = {
     ["dxe5", "d4", "e5", "8.dxe5 attacks the knight on d6."], ["Nf5", "d6", "f5", "8...Nf5 — Gukesh's choice, rather than the usual 8...Nb7. Queens are still on: a real fight ahead."]
   ], info: '<div class="kmh">What is the Rio?</div><p>In the Berlin, after <b>4.O-O Nxe4 5.d4</b>, Black usually retreats the knight with <b>5...Nd6</b> and the queens come off soon — that\'s what happened in Game 1. The <b>Rio de Janeiro Variation</b> is <b>5...Be7</b> instead: Black develops first, and after <b>6.Qe2 Nd6 7.Bxc6 bxc6 8.dxe5</b> the queens stay on the board.</p><div class="kmh">Why it mattered in Game 3</div><ul class="ol"><li>Gukesh rattled off his first 15 moves in about two minutes — clearly deep preparation.</li><li>He then chose <b>8...Nf5</b>, a less common path than the usual <b>8...Nb7</b>.</li><li>Sindarov had to find answers over the board and fell nearly 50 minutes behind on the clock.</li><li>Black accepted doubled c-pawns in exchange for active pieces — a trade-off that kept the game rich for five hours.</li></ul>'}
 };
-let og = 8, PLIES = OPENINGS[og].plies;
+let og = 9, PLIES = OPENINGS[og].plies;
 const START = {
   a8: "bR", b8: "bN", c8: "bB", d8: "bQ", e8: "bK", f8: "bB", g8: "bN", h8: "bR",
   a1: "wR", b1: "wN", c1: "wB", d1: "wQ", e1: "wK", f1: "wB", g1: "wN", h1: "wR"
