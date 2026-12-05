@@ -218,7 +218,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
     <div id="storiesBody"></div></section>
 
   <section class="card hot" id="clocks"><h2><span class="b">&#9200;&#65038;</span>Clock story <span class="new2">New</span></h2>
-    <p class="tease">Game 8: Gukesh castles long and falls 20 minutes behind. Step through the clock battle <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 9: 26- and 22-minute thinks early, then a wild time scramble. Step through the clock battle <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Classical chess is a race against the clock too: 120 minutes for the first 40 moves. Pick a game and step through the reported clock moments.</p>
     <div class="tabs" id="clockTabs" role="tablist"></div>
     <div class="cstep" id="clockStep"></div>
@@ -227,7 +227,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
   </section>
 
   <section class="card hot" id="opening"><h2><span class="b">&#9822;&#65038;</span>Opening explainer <span class="new2">New</span></h2>
-    <p class="tease">Game 9 live: Gukesh goes for the Modern, Sindarov answers with h4 and g4 <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 9: Gukesh’s Modern Defence meets Sindarov’s h4–g4 attack <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Pick a game and play through how it began, move by move.</p>
     <div class="tabs" id="openTabs" role="tablist"></div>
     <div class="ox">
@@ -292,7 +292,7 @@ const GAMES = [
   {g:6,  date:"2026-11-30", w:"Gukesh",   b:"Sindarov", result:"sindarov", moves:25, opening:"Sicilian – Hyperaccelerated Dragon", note:"Sindarov's exchange sacrifice 13...Rxf3 took over the game; short of time, Gukesh erred with 23.Qg4 and resigned on move 25"},
   {g:7,  date:"2026-12-02", w:"Sindarov", b:"Gukesh",   result:"draw", moves:48, opening:"French Defence – Exchange Variation", note:"Gukesh pressed with Black and had Sindarov short of time, but a piece sacrifice wiped out his last pawns; drawn by repetition"},
   {g:8,  date:"2026-12-03", w:"Gukesh",   b:"Sindarov", result:"draw", moves:41, opening:"English Opening (1.c4 c5 2.b3)", note:"Gukesh tried to stir things up with queenside castling, but fell behind on the clock and the game fizzled into a rook and opposite-coloured bishop ending"},
-  {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"Modern Defence", note:""},
+  {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"draw", moves:41, opening:"Modern Defence", note:"Gukesh’s first Modern Defence of the match led to a wild game: Sindarov was on top after 20...Kd7, but in the time scramble 32.e5 let Gukesh escape; drawn at move 41"},
   {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
   {g:11, date:"2026-12-07", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
   {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
@@ -367,11 +367,25 @@ const MOMENTS = {
     {m: "Move 20", t: "Gukesh's 20.Bf3 was inaccurate and allowed the neat 20...Bd2!, which both players admitted they had missed. Sindarov played 20...e6, and Gukesh escaped with Kc2."},
     {m: "Ending", t: "The game reaches an opposite-coloured bishop ending with all four rooks on: very hard to win. Sindarov presses with his bishop on a3 and has a half-hour lead on the clock, but Gukesh gives up a pawn to force the rooks off."},
     {m: "Move 41", t: "Draw after 41 moves. Sindarov leads 5–3 with six games left; he needs 2½ more points for the title."}
+  ],
+  9: [
+    {m: "Opening", t: "Two points down, Gukesh plays the Modern Defence (1...g6) for the first time in the match. Sindarov answers aggressively with h4 and g4."},
+    {m: "Moves 10–11", t: "The clocks start burning: Gukesh spends about 26 minutes on 10...Ngf6, Sindarov 22 minutes on 11.Rh3."},
+    {m: "Moves 13–15", t: "Sindarov castles queenside and Gukesh hits back at once with 13...b4. After 15.Na2 White's knight is passive and Gukesh has chances against the king."},
+    {m: "Move 20", t: "Sindarov finds the quiet 20.Rc1, a move Peter Leko felt Gukesh had missed. Gukesh's 20...Kd7 is an inaccuracy, and the game swings Sindarov's way."},
+    {m: "Move 32", t: "In a wild time scramble Sindarov's 32.e5 throws away his winning chances and Gukesh escapes. By move 39 Sindarov has about a minute and a half left."},
+    {m: "Move 41", t: "Draw after 41 moves, once the time control is reached. Sindarov leads 5½–3½ with five games left; Gukesh needs to win back two points."}
   ]
 };
 /*MOMENTS-END*/
 /*REPORTS-START — post-game report per game: summary + short press-conference quotes. */
 const REPORTS = {
+  9: {sum: "Needing to win, Gukesh chose the sharp Modern Defence for the first time in the match, and Sindarov answered with h4, g4 and queenside castling. Both spent big chunks of time early (about 26 minutes on 10...Ngf6 and 22 on 11.Rh3). After 20...Kd7 Sindarov was on top, but in a wild time scramble his 32.e5 let Gukesh escape, and the game was drawn after 41 moves. Sindarov leads 5½–3½ with five games left.", q: [
+    {who: "Gukesh", t: "“It was a lot of fun this game! This line in general is sharp.”"},
+    {who: "Gukesh", t: "“In the time scramble I'm pretty sure I was lost at some points.”"},
+    {who: "Sindarov", t: "“I did so many mistakes; I'm not proud of this game, but the position was super-hard.”"},
+    {who: "GM Peter Leko", t: "“I have a feeling that Gukesh missed this quiet, little move 20.Rc1, which can make a big difference.”"}
+  ]},
   8: {sum: "Needing a win, Gukesh surprised Sindarov with the rare 1.c4 c5 2.b3 (the UN Geneva Director-General, Tatiana Valovaya, made his first move). Sindarov's 5...Bxf3 neutralised it, Gukesh's 10.d4 only led to trades, and his risky 14.O-O-O cost time. The players shook hands after 41 moves and about two and a half hours in a rook and opposite-coloured bishop ending. Sindarov leads 5–3 and needs 2½ points from the last six games.", q: [
     {who: "Gukesh", t: "“This game went not how I wanted, but I'm trying.” And: “It's pretty clear I have to win or try to get something in every game.”"},
     {who: "Gukesh", t: "On the opening: “I kind of thought this structure was a little bit more pleasant for me”, then, reassessing, “it's maybe just not much.”"},
@@ -575,6 +589,14 @@ const CLOCKS = {
     {when: "Move 14", what: "A slow, deep start: only 14 moves in about 1 hour 50 minutes. Gukesh, who castles queenside here, is about 20 minutes behind.", g: null, s: null, gap: "Gukesh ~20 min behind"},
     {when: "Ending", what: "In the rook and opposite-coloured bishop ending, Sindarov is about half an hour ahead, but the position is too drawish for it to matter.", g: null, s: null, gap: "Sindarov ~30 min ahead"},
     {when: "Move 41", what: "Draw just after the time control, after only about two and a half hours of play. Sindarov leads 5–3.", g: null, s: null}
+  ]},
+  9: {label: "Game 9", w: "Sindarov", b: "Gukesh", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Move 10", what: "Gukesh spends about 26 minutes on 10...Ngf6.", g: null, s: null, gap: "Gukesh: ~26 min on one move"},
+    {when: "Move 11", what: "Sindarov answers with a 22-minute think on 11.Rh3.", g: null, s: null, gap: "Sindarov: ~22 min on one move"},
+    {when: "Move 20", what: "Gukesh spends over 5 minutes on 20...Kd7, the inaccuracy that hands Sindarov the edge.", g: null, s: null, gap: "Gukesh: 5+ min on 20...Kd7"},
+    {when: "Move 39", what: "Deep in the time scramble, Sindarov plays 39.Be3 with about a minute and a half left.", g: null, s: 1.5},
+    {when: "Move 41", what: "The time control is reached (30 minutes are added) and the players agree a draw after 41 moves. Sindarov leads 5½–3½.", g: null, s: null}
   ]}
 };
 let cg = Math.max(...Object.keys(CLOCKS).map(Number).filter((k) => GAMES.find((x) => x.g === k && x.result))), ci = 1;
@@ -599,7 +621,7 @@ drawClocks();
 
 /* opening explainer: one entry per game. Plies: [SAN, from, to, note, castleRookMove?] */
 const OPENINGS = {
-  9: {label: "G9 · Modern ● Live", name: "Game 9", plies: [
+  9: {label: "G9 · Modern", name: "Game 9", plies: [
     ["e4", "e2", "e4", "Sindarov, two points up, has White and opens 1.e4 again."], ["g6", "g7", "g6", "1...g6! The Modern Defence: a new opening from Gukesh in this match."],
     ["d4", "d2", "d4", "2.d4 takes the full centre."], ["d6", "d7", "d6", "2...d6."],
     ["Nc3", "b1", "c3", "3.Nc3."], ["a6", "a7", "a6", "3...a6: Black prepares ...b5 on the queenside before deciding where the pieces go."],
@@ -608,8 +630,14 @@ const OPENINGS = {
     ["f3", "f2", "f3", "6.f3 supports e4 and prepares g4."], ["Nd7", "b8", "d7", "6...Nd7."],
     ["h4", "h2", "h4", "7.h4!? Sindarov goes for the kingside after a think of over four minutes."], ["h6", "h7", "h6", "7...h6 stops h5 from coming with full force."],
     ["g4", "g2", "g4", "8.g4: more space on the kingside, again after over four minutes."], ["Bb7", "c8", "b7", "8...Bb7 after about three minutes: both black bishops now aim at the centre."],
-    ["Nge2", "g1", "e2", "9.Nge2 after nearly six minutes: the knight goes to e2, keeping the f-pawn free. Game in progress."]
-  ], info: '<div class="kmh">What is the Modern Defence?</div><p>After <b>1.e4 g6</b>, Black lets White build a big pawn centre and plans to attack it later with the bishop on g7 and pawn breaks. With <b>3...a6</b> and <b>...b5</b> Gukesh chose a flexible, unbalanced version that keeps lots of pieces on the board: a fighting choice for a player who must win.</p><div class="kmh">Why it matters</div><ul class="ol"><li>Two points down with five games left after today, Gukesh switched to the <b>Modern</b>, a new opening for him in this match.</li><li>Sindarov answered aggressively with <b>Be3, Qd2, f3, h4 and g4</b>, grabbing space on the kingside.</li><li>Sindarov is the one thinking: over four minutes each on <b>7.h4</b> and <b>8.g4</b>, and nearly six on <b>9.Nge2</b>. Gukesh took about three minutes on <b>8...Bb7</b>.</li></ul><p class="note">Game 9 is in progress. Source: Chessiro live page (gukesh-vs-sindarov).</p>'},
+    ["Nge2", "g1", "e2", "9.Nge2 after nearly six minutes: the knight goes to e2, keeping the f-pawn free."], ["c5", "c7", "c5", "9...c5 hits the centre."],
+    ["a3", "a2", "a3", "10.a3 stops ...b4 for now."], ["Ngf6", "g8", "f6", "10...Ngf6 after about 26 minutes: the clocks start burning."],
+    ["Rh3", "h1", "h3", "11.Rh3!? after a 22-minute think: the rook lifts along the third rank."], ["Nb6", "d7", "b6", "11...Nb6."],
+    ["Ng3", "e2", "g3", "12.Ng3."], ["Qc7", "d8", "c7", "12...Qc7."],
+    ["O-O-O", "e1", "c1", "13.O-O-O: Sindarov castles queenside, toward Black's pawns.", ["a1", "d1"]], ["b4", "b5", "b4", "13...b4! Gukesh attacks at once."],
+    ["axb4", "a3", "b4", "14.axb4."], ["cxb4", "c5", "b4", "14...cxb4."],
+    ["Na2", "c3", "a2", "15.Na2: the knight has to retreat to a passive square."], ["a5", "a6", "a5", "15...a5: Gukesh keeps pushing on White's king. The game swung both ways and was drawn after 41 moves."]
+  ], info: '<div class="kmh">What is the Modern Defence?</div><p>After <b>1.e4 g6</b>, Black lets White build a big pawn centre and plans to attack it later with the bishop on g7 and pawn breaks. With <b>3...a6</b> and <b>...b5</b> Gukesh chose a flexible, unbalanced version that keeps lots of pieces on the board: a fighting choice for a player who must win.</p><div class="kmh">Why it matters</div><ul class="ol"><li>Two points down with six games left, Gukesh switched to the <b>Modern</b>, a new opening for him in this match.</li><li>Sindarov answered aggressively with <b>Be3, Qd2, f3, h4 and g4</b>, grabbing space on the kingside.</li><li>Early on Sindarov was the one thinking: over four minutes each on <b>7.h4</b> and <b>8.g4</b>, and nearly six on <b>9.Nge2</b>. Gukesh took about three minutes on <b>8...Bb7</b>.</li></ul><div class="kmh">How it ended</div><p>Gukesh got real chances against White&rsquo;s king after <b>15.Na2</b>, but <b>20...Kd7</b> let Sindarov take over. In a wild time scramble Sindarov&rsquo;s <b>32.e5</b> threw away his winning chances, and the game was drawn after <b>41 moves</b>. Sindarov leads 5&frac12;&ndash;3&frac12;.</p><p class="note">Sources: Chessiro (moves), Public TV, ETV Bharat.</p>'},
   8: {label: "G8 · English", name: "Game 8", plies: [
     ["c4", "c2", "c4", "Two points down, Gukesh switches to 1.c4, the English Opening."], ["c5", "c7", "c5", "1...c5: the Symmetrical English."],
     ["b3", "b2", "b3", "2.b3! A rare move, chosen to surprise. Neither player had this line in their games before."], ["b6", "b7", "b6", "2...b6: Sindarov mirrors it."],
