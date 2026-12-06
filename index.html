@@ -227,7 +227,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
   </section>
 
   <section class="card hot" id="opening"><h2><span class="b">&#9822;&#65038;</span>Opening explainer <span class="new2">New</span></h2>
-    <p class="tease">Game 9: Gukesh’s Modern Defence meets Sindarov’s h4–g4 attack <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 10 live: Gukesh castles queenside and launches h4 against the Petrov <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Pick a game and play through how it began, move by move.</p>
     <div class="tabs" id="openTabs" role="tablist"></div>
     <div class="ox">
@@ -293,7 +293,7 @@ const GAMES = [
   {g:7,  date:"2026-12-02", w:"Sindarov", b:"Gukesh",   result:"draw", moves:48, opening:"French Defence – Exchange Variation", note:"Gukesh pressed with Black and had Sindarov short of time, but a piece sacrifice wiped out his last pawns; drawn by repetition"},
   {g:8,  date:"2026-12-03", w:"Gukesh",   b:"Sindarov", result:"draw", moves:41, opening:"English Opening (1.c4 c5 2.b3)", note:"Gukesh tried to stir things up with queenside castling, but fell behind on the clock and the game fizzled into a rook and opposite-coloured bishop ending"},
   {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"draw", moves:41, opening:"Modern Defence", note:"Gukesh’s first Modern Defence of the match led to a wild game: Sindarov was on top after 20...Kd7, but in the time scramble 32.e5 let Gukesh escape; drawn at move 41"},
-  {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
+  {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"Petrov's Defence – Nimzowitsch Attack", note:""},
   {g:11, date:"2026-12-07", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
   {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
   {g:13, date:"2026-12-10", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
@@ -621,6 +621,18 @@ drawClocks();
 
 /* opening explainer: one entry per game. Plies: [SAN, from, to, note, castleRookMove?] */
 const OPENINGS = {
+  10: {label: "G10 · Petrov ● Live", name: "Game 10", plies: [
+    ["e4", "e2", "e4", "Gukesh, two points down, has White and opens 1.e4."], ["e5", "e7", "e5", "1...e5."],
+    ["Nf3", "g1", "f3", "2.Nf3 attacks e5."], ["Nf6", "g8", "f6", "2...Nf6: the Petrov again, as in Game 4. Black counter-attacks e4."],
+    ["Nxe5", "f3", "e5", "3.Nxe5: in Game 4 Gukesh chose 3.d4."], ["d6", "d7", "d6", "3...d6 kicks the knight first."],
+    ["Nf3", "e5", "f3", "4.Nf3."], ["Nxe4", "f6", "e4", "4...Nxe4: material is level again."],
+    ["Nc3", "b1", "c3", "5.Nc3: the Nimzowitsch Attack, offering to swap knights."], ["Nxc3", "e4", "c3", "5...Nxc3."],
+    ["dxc3", "d2", "c3", "6.dxc3: doubled pawns, but quick development and open lines for White."], ["Be7", "f8", "e7", "6...Be7."],
+    ["Be3", "c1", "e3", "7.Be3."], ["Nc6", "b8", "c6", "7...Nc6."],
+    ["Qe2", "d1", "e2", "8.Qe2 clears the way to castle queenside."], ["O-O", "e8", "g8", "8...O-O after a think of over four minutes.", ["h8", "f8"]],
+    ["O-O-O", "e1", "c1", "9.O-O-O: opposite-side castling, the sharpest set-up.", ["a1", "d1"]], ["Rb8", "a8", "b8", "9...Rb8 after over five minutes: Black gets ready for ...b5."],
+    ["h4", "h2", "h4", "10.h4! after a think of over 23 minutes: Gukesh starts a pawn storm at Black's king."]
+  ], info: '<div class="kmh">What is the Petrov Nimzowitsch Attack?</div><p>In the Petrov (<b>1.e4 e5 2.Nf3 Nf6</b>) Black copies White and attacks e4 straight back. It is famous as a solid drawing weapon. After <b>3.Nxe5 d6 4.Nf3 Nxe4</b>, the move <b>5.Nc3</b> is the Nimzowitsch Attack: White swaps knights, accepts doubled c-pawns after <b>6.dxc3</b>, and gets fast development with the plan of castling queenside and attacking.</p><div class="kmh">Why it matters</div><ul class="ol"><li>Two points down with five games left, Gukesh needs wins. Against the solid Petrov he chose a line that leads to <b>opposite-side castling</b>.</li><li>Unlike Game 4 (<b>3.d4</b>), Gukesh went <b>3.Nxe5</b> and <b>5.Nc3</b>, then <b>Be3, Qe2 and O-O-O</b>.</li><li>Sindarov thought over four minutes on <b>8...O-O</b> and over five on <b>9...Rb8</b>. Gukesh then spent <b>over 23 minutes</b> on <b>10.h4</b>, the start of a kingside pawn storm.</li></ul><p class="note">Game 10 is in progress. Sources: Chessiro (moves and thinking times).</p>'},
   9: {label: "G9 · Modern", name: "Game 9", plies: [
     ["e4", "e2", "e4", "Sindarov, two points up, has White and opens 1.e4 again."], ["g6", "g7", "g6", "1...g6! The Modern Defence: a new opening from Gukesh in this match."],
     ["d4", "d2", "d4", "2.d4 takes the full centre."], ["d6", "d7", "d6", "2...d6."],
@@ -714,7 +726,7 @@ const OPENINGS = {
     ["dxe5", "d4", "e5", "8.dxe5 attacks the knight on d6."], ["Nf5", "d6", "f5", "8...Nf5 — Gukesh's choice, rather than the usual 8...Nb7. Queens are still on: a real fight ahead."]
   ], info: '<div class="kmh">What is the Rio?</div><p>In the Berlin, after <b>4.O-O Nxe4 5.d4</b>, Black usually retreats the knight with <b>5...Nd6</b> and the queens come off soon — that\'s what happened in Game 1. The <b>Rio de Janeiro Variation</b> is <b>5...Be7</b> instead: Black develops first, and after <b>6.Qe2 Nd6 7.Bxc6 bxc6 8.dxe5</b> the queens stay on the board.</p><div class="kmh">Why it mattered in Game 3</div><ul class="ol"><li>Gukesh rattled off his first 15 moves in about two minutes — clearly deep preparation.</li><li>He then chose <b>8...Nf5</b>, a less common path than the usual <b>8...Nb7</b>.</li><li>Sindarov had to find answers over the board and fell nearly 50 minutes behind on the clock.</li><li>Black accepted doubled c-pawns in exchange for active pieces — a trade-off that kept the game rich for five hours.</li></ul>'}
 };
-let og = 9, PLIES = OPENINGS[og].plies;
+let og = 10, PLIES = OPENINGS[og].plies;
 const START = {
   a8: "bR", b8: "bN", c8: "bB", d8: "bQ", e8: "bK", f8: "bB", g8: "bN", h8: "bR",
   a1: "wR", b1: "wN", c1: "wB", d1: "wQ", e1: "wK", f1: "wB", g1: "wN", h1: "wR"
