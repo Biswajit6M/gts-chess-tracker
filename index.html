@@ -227,7 +227,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
   </section>
 
   <section class="card hot" id="opening"><h2><span class="b">&#9822;&#65038;</span>Opening explainer <span class="new2">New</span></h2>
-    <p class="tease">Game 11: Sindarov returns to 1.Nf3, Gukesh answers 3...c6 for the first time ever and wins in 68 moves <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 12 live: Gukesh goes back to his Game 10 Petrov attack, Sindarov changes with 6...Nc6 <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Pick a game and play through how it began, move by move.</p>
     <div class="tabs" id="openTabs" role="tablist"></div>
     <div class="ox">
@@ -295,7 +295,7 @@ const GAMES = [
   {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"draw", moves:41, opening:"Modern Defence", note:"Gukesh’s first Modern Defence of the match led to a wild game: Sindarov was on top after 20...Kd7, but in the time scramble 32.e5 let Gukesh escape; drawn at move 41"},
   {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"draw", moves:43, opening:"Petrov's Defence – Nimzowitsch Attack", note:"Gukesh’s best game of the match: 10.h4, the exchange sacrifice 17.Ng5 and 19.Nxh7 broke open Black’s king, but 25.f4 (25.a4 was the key move) let Sindarov’s queen in; drawn in a time scramble at move 43"},
   {g:11, date:"2026-12-07", w:"Sindarov", b:"Gukesh",   result:"gukesh", moves:68, opening:"Réti / King's Indian Attack (3...c6)", note:"Gukesh’s first win of the match, with Black: he won a pawn with 32...bxc5, survived time trouble before move 40, and after 54.Rc4 Rd5 his a-pawn and king decided the rook endgame; Sindarov resigned after 68...Kf4"},
-  {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""},
+  {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"Petrov's Defence – Nimzowitsch Attack (6...Nc6)", note:""},
   {g:13, date:"2026-12-10", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
   {g:14, date:"2026-12-11", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""}
 ];
@@ -661,6 +661,18 @@ drawClocks();
 
 /* opening explainer: one entry per game. Plies: [SAN, from, to, note, castleRookMove?] */
 const OPENINGS = {
+  12: {label: "G12 · Petrov ● Live", name: "Game 12", plies: [
+    ["e4", "e2", "e4", "Gukesh, one point down with three games left, has White and opens 1.e4."], ["e5", "e7", "e5", "1...e5."],
+    ["Nf3", "g1", "f3", "2.Nf3 attacks e5."], ["Nf6", "g8", "f6", "2...Nf6: the Petrov again, as in Games 4 and 10."],
+    ["Nxe5", "f3", "e5", "3.Nxe5, as in Game 10."], ["d6", "d7", "d6", "3...d6 kicks the knight first."],
+    ["Nf3", "e5", "f3", "4.Nf3."], ["Nxe4", "f6", "e4", "4...Nxe4: material is level again."],
+    ["Nc3", "b1", "c3", "5.Nc3: the Nimzowitsch Attack again, offering to swap knights."], ["Nxc3", "e4", "c3", "5...Nxc3."],
+    ["dxc3", "d2", "c3", "6.dxc3: doubled pawns, but open lines and quick development for White."], ["Nc6", "b8", "c6", "6...Nc6: Sindarov changes from Game 10, where he played 6...Be7."],
+    ["Be3", "c1", "e3", "7.Be3, as in Game 10."], ["Bf5", "c8", "f5", "7...Bf5: the bishop comes out to f5."],
+    ["Qd5", "d1", "d5", "8.Qd5: in Game 10 Gukesh played 8.Qe2. The queen jumps to the centre and still clears the way to castle queenside."], ["Qd7", "d8", "d7", "8...Qd7."],
+    ["O-O-O", "e1", "c1", "9.O-O-O: Gukesh castles queenside again.", ["a1", "d1"]], ["Be7", "f8", "e7", "9...Be7 clears the way for Black to castle."],
+    ["h4", "h2", "h4", "10.h4: the same kingside pawn push as in Game 10, gaining space."], ["a6", "a7", "a6", "10...a6 takes the b5 square away from White’s pieces."]
+  ], info: '<div class="kmh">What is the Petrov Nimzowitsch Attack?</div><p>In the Petrov (<b>1.e4 e5 2.Nf3 Nf6</b>) Black copies White and attacks e4 straight back. It is known as a solid drawing weapon. After <b>3.Nxe5 d6 4.Nf3 Nxe4</b>, the move <b>5.Nc3</b> is the Nimzowitsch Attack: White swaps knights, accepts doubled c-pawns after <b>6.dxc3</b>, and gets fast development with the plan of castling queenside.</p><div class="kmh">Why it matters</div><ul class="ol"><li>One point down (<b>5–6</b>) with three games left, Gukesh has White and goes back to the line from <b>Game 10</b>, his best game of the match.</li><li>Sindarov changed first: <b>6...Nc6</b> and <b>7...Bf5</b> instead of Game 10’s 6...Be7.</li><li>Gukesh answered with <b>8.Qd5</b> (8.Qe2 in Game 10), castled queenside with <b>9.O-O-O</b> and pushed <b>10.h4</b> again. Sindarov replied <b>10...a6</b> and has not castled yet.</li></ul><p class="note" style="margin-top:10px">Game 12 is in progress. Sources: Chessiro (moves).</p>'},
   11: {label: "G11 · Réti/KIA", name: "Game 11", plies: [
     ["Nf3", "g1", "f3", "Sindarov, two points up, has White and goes back to 1.Nf3, as in his Game 5 win."], ["d5", "d7", "d5", "1...d5 takes the centre."],
     ["g3", "g2", "g3", "2.g3 prepares the fianchetto."], ["Nf6", "g8", "f6", "2...Nf6."],
@@ -787,7 +799,7 @@ const OPENINGS = {
     ["dxe5", "d4", "e5", "8.dxe5 attacks the knight on d6."], ["Nf5", "d6", "f5", "8...Nf5 — Gukesh's choice, rather than the usual 8...Nb7. Queens are still on: a real fight ahead."]
   ], info: '<div class="kmh">What is the Rio?</div><p>In the Berlin, after <b>4.O-O Nxe4 5.d4</b>, Black usually retreats the knight with <b>5...Nd6</b> and the queens come off soon — that\'s what happened in Game 1. The <b>Rio de Janeiro Variation</b> is <b>5...Be7</b> instead: Black develops first, and after <b>6.Qe2 Nd6 7.Bxc6 bxc6 8.dxe5</b> the queens stay on the board.</p><div class="kmh">Why it mattered in Game 3</div><ul class="ol"><li>Gukesh rattled off his first 15 moves in about two minutes — clearly deep preparation.</li><li>He then chose <b>8...Nf5</b>, a less common path than the usual <b>8...Nb7</b>.</li><li>Sindarov had to find answers over the board and fell nearly 50 minutes behind on the clock.</li><li>Black accepted doubled c-pawns in exchange for active pieces — a trade-off that kept the game rich for five hours.</li></ul>'}
 };
-let og = 11, PLIES = OPENINGS[og].plies;
+let og = 12, PLIES = OPENINGS[og].plies;
 const START = {
   a8: "bR", b8: "bN", c8: "bB", d8: "bQ", e8: "bK", f8: "bB", g8: "bN", h8: "bR",
   a1: "wR", b1: "wN", c1: "wB", d1: "wQ", e1: "wK", f1: "wB", g1: "wN", h1: "wR"
