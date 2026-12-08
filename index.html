@@ -218,7 +218,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
     <div id="storiesBody"></div></section>
 
   <section class="card hot" id="clocks"><h2><span class="b">&#9200;&#65038;</span>Clock story <span class="new2">New</span></h2>
-    <p class="tease">Game 11: Gukesh wins a pawn but has 9 minutes for 7 moves, then grinds out a five-hour win. Step through the clock battle <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 12: Gukesh’s 20-minute think on move 11, about 16 minutes left by move 29, and a queen sacrifice ends it. Step through the clock battle <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Classical chess is a race against the clock too: 120 minutes for the first 40 moves. Pick a game and step through the reported clock moments.</p>
     <div class="tabs" id="clockTabs" role="tablist"></div>
     <div class="cstep" id="clockStep"></div>
@@ -227,7 +227,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
   </section>
 
   <section class="card hot" id="opening"><h2><span class="b">&#9822;&#65038;</span>Opening explainer <span class="new2">New</span></h2>
-    <p class="tease">Game 12 live: Gukesh goes back to his Game 10 Petrov attack, Sindarov changes with 6...Nc6 <span class="hint">Interactive · tap ▶</span></p>
+    <p class="tease">Game 12: Gukesh’s Petrov attack with the new 8.Qd5, and how Sindarov’s 6...Nc6 led to a queen-sacrifice win <span class="hint">Interactive · tap ▶</span></p>
     <p class="note">Pick a game and play through how it began, move by move.</p>
     <div class="tabs" id="openTabs" role="tablist"></div>
     <div class="ox">
@@ -295,7 +295,7 @@ const GAMES = [
   {g:9,  date:"2026-12-04", w:"Sindarov", b:"Gukesh",   result:"draw", moves:41, opening:"Modern Defence", note:"Gukesh’s first Modern Defence of the match led to a wild game: Sindarov was on top after 20...Kd7, but in the time scramble 32.e5 let Gukesh escape; drawn at move 41"},
   {g:10, date:"2026-12-06", w:"Gukesh",   b:"Sindarov", result:"draw", moves:43, opening:"Petrov's Defence – Nimzowitsch Attack", note:"Gukesh’s best game of the match: 10.h4, the exchange sacrifice 17.Ng5 and 19.Nxh7 broke open Black’s king, but 25.f4 (25.a4 was the key move) let Sindarov’s queen in; drawn in a time scramble at move 43"},
   {g:11, date:"2026-12-07", w:"Sindarov", b:"Gukesh",   result:"gukesh", moves:68, opening:"Réti / King's Indian Attack (3...c6)", note:"Gukesh’s first win of the match, with Black: he won a pawn with 32...bxc5, survived time trouble before move 40, and after 54.Rc4 Rd5 his a-pawn and king decided the rook endgame; Sindarov resigned after 68...Kf4"},
-  {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"Petrov's Defence – Nimzowitsch Attack (6...Nc6)", note:""},
+  {g:12, date:"2026-12-08", w:"Gukesh",   b:"Sindarov", result:"sindarov", moves:33, opening:"Petrov's Defence – Nimzowitsch Attack (6...Nc6)", note:"On his 21st birthday Sindarov punished Gukesh’s king walk 25.Kc1 and 26.Kd2, and the queen sacrifice 33...Qe2+ ended it; Sindarov leads 7–5 and needs only a draw"},
   {g:13, date:"2026-12-10", w:"Sindarov", b:"Gukesh",   result:"", moves:"", opening:"", note:""},
   {g:14, date:"2026-12-11", w:"Gukesh",   b:"Sindarov", result:"", moves:"", opening:"", note:""}
 ];
@@ -391,11 +391,25 @@ const MOMENTS = {
     {m: "Move 41", t: "After the time control Sindarov plays 41.Rh2 and the queens come off. He later called choosing Rh2 over Qe4 a big mistake."},
     {m: "Move 54", t: "Sindarov's 54.Rc4 proved costly: after 54...Rd5 and 55...Rxa5 Gukesh had a dangerous passed a-pawn."},
     {m: "Move 68", t: "Gukesh's king marched in, took e4 and g4, and Sindarov resigned after 68...Kf4, after more than five hours. Sindarov now leads 6–5 with three games left."}
+  ],
+  12: [
+    {m: "Opening", t: "The Petrov again. Sindarov changes first with 6...Nc6 and 7...Bf5; Gukesh answers with the new 8.Qd5, castles queenside and pushes 10.h4, as in Game 10."},
+    {m: "Moves 10–11", t: "The long thinks start: about 12 minutes for Sindarov on 10...a6, then about 20 minutes for Gukesh on 11.Kb1."},
+    {m: "Move 13", t: "Sindarov castles queenside too, 13...O-O-O. Both kings now sit on the same wing and the position is level."},
+    {m: "Moves 23–26", t: "Gukesh drifts: 23.Reg1 and 24.Rh3, then the king walk 25.Kc1 and 26.Kd2. Hikaru Nakamura called 25.Kc1 a mistake; an equal game turns bad in four moves."},
+    {m: "Move 27", t: "27...Bf4+ drives the white king back to c2, and Sindarov piles his rooks onto the e-file."},
+    {m: "Move 33", t: "Short of time, Gukesh plays 33.Bf2, and Sindarov answers with the queen sacrifice 33...Qe2+. Gukesh resigns. Sindarov leads 7–5 and needs just a draw from the last two games."}
   ]
 };
 /*MOMENTS-END*/
 /*REPORTS-START — post-game report per game: summary + short press-conference quotes. */
 const REPORTS = {
+  12: {sum: "On Sindarov's 21st birthday, Gukesh had White and went back to his Game 10 Petrov attack. Sindarov changed with 6...Nc6 and 7...Bf5; Gukesh's new 8.Qd5, 9.O-O-O and 10.h4 brought a level middlegame with both kings castled queenside. Then Gukesh drifted: after 23.Reg1 and 24.Rh3, his king walk 25.Kc1 and 26.Kd2 turned an equal game into a bad one. Sindarov's 27...Bf4+ pushed the king back, his rooks took over the e-file, and with Gukesh short of time the queen sacrifice 33...Qe2+ ended the game after 33 moves. Sindarov leads 7–5: a draw in either of the last two games makes him champion, and Gukesh must win both to force tiebreaks.", q: [
+    {who: "Gukesh", t: "“I completely lost a sense of danger.”"},
+    {who: "Sindarov", t: "“Today is the best day of my life.”"},
+    {who: "Sindarov", t: "“I was very upset after yesterday's loss.”"},
+    {who: "GM Peter Leko", t: "Gukesh would need “the biggest miracle” to stop Sindarov now."}
+  ]},
   11: {sum: "In a must-win game with Black, Gukesh met Sindarov's King's Indian Attack with 3...c6, his first time ever with that move, and pushed his kingside pawns early. He won a pawn with 32...bxc5 but was short of time before move 40. After the time control Sindarov's 41.Rh2 let the queens come off, and in the rook endgame his 54.Rc4 proved costly: Gukesh won the a5 pawn, his a-pawn ran and his king collected White's pawns. Sindarov resigned after 68 moves and more than five hours. It is Gukesh's first win of the match and Sindarov's first loss; Sindarov leads 6–5 with three games left.", q: [
     {who: "Gukesh", t: "“It feels good to finally break him.”"},
     {who: "Gukesh", t: "“Three more games, still a lot of work to do.”"},
@@ -637,6 +651,12 @@ const CLOCKS = {
     {when: "Move 33", what: "Gukesh has won a pawn but has only about 9 minutes for 7 moves; Sindarov has almost half an hour.", g: 9, s: 29, gap: "Gukesh in time trouble"},
     {when: "Move 40", what: "Both reach the time control and get 30 more minutes. Sindarov then plays 41.Rh2 and the queens come off.", g: null, s: null},
     {when: "Move 68", what: "After more than five hours Sindarov resigns. The broadcast shows Gukesh 3:16 and Sindarov 1:58 left at the end.", g: 3.27, s: 1.97}
+  ]},
+  12: {label: "Game 12", w: "Gukesh", b: "Sindarov", steps: [
+    {when: "Start", what: "Both players begin with 120 minutes for 40 moves.", g: 120, s: 120},
+    {when: "Moves 10–11", what: "Sindarov thinks about 12 minutes on 10...a6; Gukesh answers with a 20-minute think on 11.Kb1.", g: null, s: null, gap: "Gukesh 20-minute think"},
+    {when: "Move 29", what: "After 25.Kc1 and 26.Kd2 Gukesh's position has turned bad, and he has only about 16 minutes left for 11 moves.", g: 16, s: null, gap: "Gukesh short of time"},
+    {when: "Move 33", what: "Sindarov plays the queen sacrifice 33...Qe2+ and Gukesh resigns. Move times show about 7:45 left for Gukesh and 31:24 for Sindarov.", g: 7.75, s: 31.4}
   ]}
 };
 let cg = Math.max(...Object.keys(CLOCKS).map(Number).filter((k) => GAMES.find((x) => x.g === k && x.result))), ci = 1;
@@ -661,7 +681,7 @@ drawClocks();
 
 /* opening explainer: one entry per game. Plies: [SAN, from, to, note, castleRookMove?] */
 const OPENINGS = {
-  12: {label: "G12 · Petrov ● Live", name: "Game 12", plies: [
+  12: {label: "G12 · Petrov", name: "Game 12", plies: [
     ["e4", "e2", "e4", "Gukesh, one point down with three games left, has White and opens 1.e4."], ["e5", "e7", "e5", "1...e5."],
     ["Nf3", "g1", "f3", "2.Nf3 attacks e5."], ["Nf6", "g8", "f6", "2...Nf6: the Petrov again, as in Games 4 and 10."],
     ["Nxe5", "f3", "e5", "3.Nxe5, as in Game 10."], ["d6", "d7", "d6", "3...d6 kicks the knight first."],
@@ -671,8 +691,13 @@ const OPENINGS = {
     ["Be3", "c1", "e3", "7.Be3, as in Game 10."], ["Bf5", "c8", "f5", "7...Bf5: the bishop comes out to f5."],
     ["Qd5", "d1", "d5", "8.Qd5: in Game 10 Gukesh played 8.Qe2. The queen jumps to the centre and still clears the way to castle queenside."], ["Qd7", "d8", "d7", "8...Qd7."],
     ["O-O-O", "e1", "c1", "9.O-O-O: Gukesh castles queenside again.", ["a1", "d1"]], ["Be7", "f8", "e7", "9...Be7 clears the way for Black to castle."],
-    ["h4", "h2", "h4", "10.h4: the same kingside pawn push as in Game 10, gaining space."], ["a6", "a7", "a6", "10...a6 takes the b5 square away from White’s pieces."]
-  ], info: '<div class="kmh">What is the Petrov Nimzowitsch Attack?</div><p>In the Petrov (<b>1.e4 e5 2.Nf3 Nf6</b>) Black copies White and attacks e4 straight back. It is known as a solid drawing weapon. After <b>3.Nxe5 d6 4.Nf3 Nxe4</b>, the move <b>5.Nc3</b> is the Nimzowitsch Attack: White swaps knights, accepts doubled c-pawns after <b>6.dxc3</b>, and gets fast development with the plan of castling queenside.</p><div class="kmh">Why it matters</div><ul class="ol"><li>One point down (<b>5–6</b>) with three games left, Gukesh has White and goes back to the line from <b>Game 10</b>, his best game of the match.</li><li>Sindarov changed first: <b>6...Nc6</b> and <b>7...Bf5</b> instead of Game 10’s 6...Be7.</li><li>Gukesh answered with <b>8.Qd5</b> (8.Qe2 in Game 10), castled queenside with <b>9.O-O-O</b> and pushed <b>10.h4</b> again. Sindarov replied <b>10...a6</b> and has not castled yet.</li></ul><p class="note" style="margin-top:10px">Game 12 is in progress. Sources: Chessiro (moves).</p>'},
+    ["h4", "h2", "h4", "10.h4: the same kingside pawn push as in Game 10, gaining space."], ["a6", "a7", "a6", "10...a6 takes the b5 square away from White’s pieces, after a think of about 12 minutes."],
+    ["Kb1", "c1", "b1", "11.Kb1 after about 20 minutes: the king steps off the c-file."], ["h6", "h7", "h6", "11...h6."],
+    ["Re1", "d1", "e1", "12.Re1: the rook leaves the d-file for the e-file."], ["Be6", "f5", "e6", "12...Be6: the bishop drops back."],
+    ["Qd2", "d5", "d2", "13.Qd2: the queen retreats."], ["O-O-O", "e8", "c8", "13...O-O-O: Sindarov castles queenside too, next to Gukesh’s king.", ["a8", "d8"]],
+    ["Nd4", "f3", "d4", "14.Nd4 offers a knight trade."], ["Nxd4", "c6", "d4", "14...Nxd4."],
+    ["Bxd4", "e3", "d4", "15.Bxd4: a level middlegame with both kings on the queenside."]
+  ], info: '<div class="kmh">What is the Petrov Nimzowitsch Attack?</div><p>In the Petrov (<b>1.e4 e5 2.Nf3 Nf6</b>) Black copies White and attacks e4 straight back. It is known as a solid drawing weapon. After <b>3.Nxe5 d6 4.Nf3 Nxe4</b>, the move <b>5.Nc3</b> is the Nimzowitsch Attack: White swaps knights, accepts doubled c-pawns after <b>6.dxc3</b>, and gets fast development with the plan of castling queenside.</p><div class="kmh">Why it matters</div><ul class="ol"><li>One point down (<b>5–6</b>) with three games left, Gukesh has White and goes back to the line from <b>Game 10</b>, his best game of the match.</li><li>Sindarov changed first: <b>6...Nc6</b> and <b>7...Bf5</b> instead of Game 10’s 6...Be7.</li><li>Gukesh answered with <b>8.Qd5</b> (8.Qe2 in Game 10), castled queenside with <b>9.O-O-O</b> and pushed <b>10.h4</b> again. Sindarov replied <b>10...a6</b> and castled queenside on move 13.</li></ul><div class="kmh">How it ended</div><p>The middlegame was level until Gukesh drifted: <b>23.Reg1</b>, <b>24.Rh3</b>, then the king walk <b>25.Kc1</b> and <b>26.Kd2</b>. Sindarov’s <b>27...Bf4+</b> pushed the king back and his rooks took the e-file. Short of time, Gukesh played <b>33.Bf2</b>, and the queen sacrifice <b>33...Qe2+</b> ended it: Gukesh resigned after <b>33 moves</b>. Sindarov leads <b>7–5</b> and needs one draw.</p><p class="note" style="margin-top:10px">Sources: Chessiro and ChessEnrich (moves), The Week in Chess, The Tribune, NationPress, India Today.</p>'},
   11: {label: "G11 · Réti/KIA", name: "Game 11", plies: [
     ["Nf3", "g1", "f3", "Sindarov, two points up, has White and goes back to 1.Nf3, as in his Game 5 win."], ["d5", "d7", "d5", "1...d5 takes the centre."],
     ["g3", "g2", "g3", "2.g3 prepares the fianchetto."], ["Nf6", "g8", "f6", "2...Nf6."],
