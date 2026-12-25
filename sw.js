@@ -1,5 +1,5 @@
 // Race to 7½ service worker. Bump CACHE after each update so installed apps refresh.
-const CACHE = "race-v6";
+const CACHE = "race-v7";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
