@@ -187,6 +187,8 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
 .wrap[data-ev="ist"] > :not(.evnav):not(#ist):not(#follow):not(footer){display:none!important}
 .wrap:not([data-ev="ist"]) > #ist{display:none}
 #ist{display:flex;flex-direction:column;gap:20px}
+#secTabs{flex-wrap:nowrap}#secTabs .tab{flex:1 1 0;text-align:center;justify-content:center;display:inline-flex;align-items:center;gap:4px;padding:8px 10px}
+@media(max-width:600px){#secTabs{gap:6px}#secTabs .tab{flex-direction:column;gap:0;padding:6px 4px;font-size:12px;line-height:1.2;min-height:0}}
 .ikick{text-align:center;line-height:1.35}
 .ikick .kmain{font-size:clamp(15px,2.6vw,19px);font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(242,193,78,.35))}
 .ikick .kmain::before{content:"\265B\FE0E  ";color:var(--gold);-webkit-text-fill-color:var(--gold)}
@@ -1097,7 +1099,7 @@ const drawNext = () => {
 /* ---- leaderboard, race, story of the day (follow the selected title) ---- */
 const drawSec = () => {
   const s = sec(cur), info = SECS.find((x) => x.k === cur);
-  $("secTabs").innerHTML = SECS.map((x) => '<button class="tab" role="tab" data-k="' + x.k + '" aria-selected="' + (x.k === cur) + '">' + esc(x.t) + "</button>").join("");
+  $("secTabs").innerHTML = SECS.map((x) => '<button class="tab" role="tab" data-k="' + x.k + '" aria-selected="' + (x.k === cur) + '">' + x.t.split(" · ").map((w, i) => '<span class="w' + i + '">' + esc(w) + "</span>").join(" ") + "</button>").join("");
   document.querySelectorAll("#secTabs .tab").forEach((b) => b.addEventListener("click", () => { cur = b.dataset.k; drawSec(); }));
   const on = started(s);
   const rows = on ? s.top : SEEDS[cur];
