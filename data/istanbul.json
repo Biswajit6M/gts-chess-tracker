@@ -1,0 +1,92 @@
+{
+ "event": "FIDE World Rapid & Blitz Championships 2026",
+ "city": "Istanbul",
+ "source": "Lichess broadcast of the official boards (all boards)",
+ "sourceUrl": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026/fdDPRAhf",
+ "official": "https://chess-results.com/tnr1562607.aspx",
+ "sections": {
+  "rapid-open": {
+   "label": "Rapid · Open",
+   "rounds": 13,
+   "complete": 0,
+   "inPlay": null,
+   "players": 0,
+   "top": [],
+   "indians": [],
+   "race": {
+    "left": 13,
+    "lead": 0,
+    "fourth": 0,
+    "inRace": [],
+    "inRaceCount": 0,
+    "inTop4": 0
+   },
+   "day": null,
+   "upset": null,
+   "opening": null
+  },
+  "rapid-women": {
+   "label": "Rapid · Women",
+   "rounds": 11,
+   "complete": 0,
+   "inPlay": null,
+   "players": 0,
+   "top": [],
+   "indians": [],
+   "race": {
+    "left": 11,
+    "lead": 0,
+    "fourth": 0,
+    "inRace": [],
+    "inRaceCount": 0,
+    "inTop4": 0
+   },
+   "day": null,
+   "upset": null,
+   "opening": null
+  },
+  "blitz-open": {
+   "label": "Blitz · Open",
+   "rounds": 19,
+   "complete": 0,
+   "inPlay": null,
+   "players": 0,
+   "top": [],
+   "indians": [],
+   "race": {
+    "left": 19,
+    "lead": 0,
+    "fourth": 0,
+    "inRace": [],
+    "inRaceCount": 0,
+    "inTop4": 0
+   },
+   "day": null,
+   "upset": null,
+   "opening": null,
+   "knockout": []
+  },
+  "blitz-women": {
+   "label": "Blitz · Women",
+   "rounds": 15,
+   "complete": 0,
+   "inPlay": null,
+   "players": 0,
+   "top": [],
+   "indians": [],
+   "race": {
+    "left": 15,
+    "lead": 0,
+    "fourth": 0,
+    "inRace": [],
+    "inRaceCount": 0,
+    "inTop4": 0
+   },
+   "day": null,
+   "upset": null,
+   "opening": null,
+   "knockout": []
+  }
+ },
+ "updated": "2026-12-25T07:05:52.721Z"
+}
