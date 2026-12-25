@@ -1,4 +1,11 @@
-# Free plan: each production deploy costs 15 Netlify credits (300/month).
-# Skip the deploy when a commit only touches cards/ (Instagram images, served from GitHub instead) or tools/.
+# The chess tracker moved to https://sports.globaltechstories.org/chess/ (Cloudflare Pages, India Sports Tracker repo).
+# This Netlify site only sends old links there, permanently. Istanbul results still come from this repo's
+# "data" branch (GitHub Actions), which Netlify never deploys.
 [build]
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)cards' ':(exclude)tools'"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)cards' ':(exclude)tools' ':(exclude)scripts' ':(exclude).github' ':(exclude)README.md'"
+
+[[redirects]]
+  from = "/*"
+  to = "https://sports.globaltechstories.org/chess/:splat"
+  status = 301
+  force = true
