@@ -158,7 +158,7 @@ function build(s, games, players) {
   const opTop = Object.entries(ops).sort((a, b) => b[1] - a[1])[0];
   return {
     label: s.label, rounds: s.rounds, complete, inPlay: maxRound > complete ? maxRound : null, players: rows.length,
-    top, indians: ind, race: { left, lead, fourth, inRace: inRace.slice(0, 12), inRaceCount: inRace.length, inTop4 },
+    top, indians: ind, race: { left, lead, fourth, leaders: rows.filter((r) => r.pts === lead).length, inRace: inRace.slice(0, 12), inRaceCount: inRace.length, inTop4 },
     day: lastDay, upset: upset ? gameCard(upset.g, upset.gap) : null,
     opening: opTop ? { name: opTop[0], games: opTop[1], of: dayGames.length } : null
   };

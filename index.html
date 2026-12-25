@@ -1052,7 +1052,8 @@ const leaderText = (k) => {
   const done = s.complete >= s.rounds;
   if (s.knockout && done) return ["Semi-finals", top.slice(0, 4).map((r) => r.name.split(",")[0]).join(", ")];
   if (done && !s.knockout) return joint.length === 1 ? ["World champion", top[0].name] : ["Playoff for gold", joint.map((r) => r.name.split(",")[0]).join(" vs ")];
-  return joint.length === 1 ? ["Leader · " + pts(top[0].pts) + " pts", top[0].name] : ["Joint lead · " + pts(top[0].pts) + " pts", joint.length + " players"];
+  const nLead = (s.race && s.race.leaders) || joint.length;
+  return nLead === 1 ? ["Leader · " + pts(top[0].pts) + " pts", top[0].name] : ["Joint lead · " + pts(top[0].pts) + " pts", nLead <= 3 ? joint.map((r) => r.name.split(",")[0]).join(", ") : nLead + " players"];
 };
 const drawCrowns = () => {
   $("crowns").innerHTML = SECS.map((x) => { const [lab, who] = leaderText(x.k); const s = sec(x.k);
@@ -1111,7 +1112,8 @@ const drawSec = () => {
   } else {
     const r = s.race;
     rb = s.complete >= s.rounds ? '<p class="tease">All ' + s.rounds + " rounds are played. " + esc(leaderText(cur)[0]) + ": " + esc(leaderText(cur)[1]) + ".</p>"
-      : '<p class="tease">' + r.inRaceCount + (r.inRaceCount === 1 ? " player" : " players") + " can still catch the leader, with " + r.left + " rounds left.</p>" +
+      : '<p class="tease">' + (r.inRaceCount > 20 ? "Wide open: " + r.inRaceCount + " players are still within reach of the leader, with " + r.left + " rounds left."
+          : r.inRaceCount + (r.inRaceCount === 1 ? " player" : " players") + " can still catch the leader, with " + r.left + " rounds left.") + "</p>" +
         '<p class="note">Each round is worth one point, so anyone within ' + r.left + " points of the leader (" + pts(r.lead) + " pts) is still in the race.</p>" + chips(r.inRace, r.inRaceCount);
   }
   $("raceBody").innerHTML = rb;
