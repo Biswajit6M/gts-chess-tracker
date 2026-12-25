@@ -1,0 +1,52 @@
+# Refreshes the Istanbul tab's results (FIDE World Rapid & Blitz 2026) from the Lichess broadcast.
+# Writes data/istanbul.json to the "data" branch only, so it never triggers a Netlify deploy.
+# Schedule (UTC): every 15 minutes during play (Istanbul 14:00 = 11:00 UTC) and once more each evening, Dec 26-30.
+name: Istanbul results
+on:
+  schedule:
+    - cron: "*/15 11-18 26-30 12 *"
+    - cron: "30 20 26-31 12 *"
+  workflow_dispatch:
+  push:
+    branches: [istanbul]
+    paths: ["scripts/istanbul-data.mjs", ".github/workflows/istanbul-data.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: istanbul-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: src
+      - name: Check out the data branch
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" data >/dev/null; then
+            git clone --depth 1 --branch data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out
+          else
+            mkdir out && cd out && git init -b data && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Self-test on a finished broadcast
+        if: github.event_name == 'push'
+        continue-on-error: true
+        env:
+          ISTANBUL_TEST: "top"
+        run: node src/scripts/istanbul-data.mjs /dev/null
+      - name: Build results file
+        run: mkdir -p out/data && node src/scripts/istanbul-data.mjs out/data/istanbul.json
+      - name: Save if changed
+        working-directory: out
+        run: |
+          git config user.name "gts-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/istanbul.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Istanbul results $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin data
