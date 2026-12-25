@@ -1,0 +1,1035 @@
+{
+ "event": "DEMO DATA",
+ "city": "Istanbul",
+ "source": "demo",
+ "sourceUrl": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026/fdDPRAhf",
+ "official": "https://chess-results.com/tnr1562607.aspx",
+ "updated": "2026-12-26T15:40:00Z",
+ "sections": {
+  "rapid-open": {
+   "label": "Rapid \u00b7 Open",
+   "rounds": 13,
+   "complete": 4,
+   "inPlay": 5,
+   "players": 220,
+   "top": [
+    {
+     "name": "Demo, Player 8",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2744,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 19",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2656,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 20",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2648,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 40",
+     "title": "IM",
+     "fed": "NOR",
+     "rating": 2488,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 43",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2464,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 47",
+     "title": "IM",
+     "fed": "NOR",
+     "rating": 2432,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 52",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2392,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 56",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2360,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 57",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2352,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 58",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 2344,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    }
+   ],
+   "indians": [
+    {
+     "name": "Demo, Player 15",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2688,
+     "fideId": null,
+     "pts": 3.0,
+     "games": 4,
+     "w": 3,
+     "d": 0,
+     "l": 1,
+     "rank": 52
+    },
+    {
+     "name": "Demo, Player 3",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2784,
+     "fideId": null,
+     "pts": 2.5,
+     "games": 4,
+     "w": 2,
+     "d": 1,
+     "l": 1,
+     "rank": 71
+    },
+    {
+     "name": "Demo, Player 6",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2760,
+     "fideId": null,
+     "pts": 2.0,
+     "games": 4,
+     "w": 2,
+     "d": 0,
+     "l": 2,
+     "rank": 106
+    },
+    {
+     "name": "Demo, Player 10",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": null,
+     "pts": 1.5,
+     "games": 4,
+     "w": 1,
+     "d": 1,
+     "l": 2,
+     "rank": 136
+    }
+   ],
+   "race": {
+    "left": 9,
+    "lead": 4,
+    "fourth": 4,
+    "inRace": [
+     {
+      "name": "Demo, Player 8",
+      "pts": 4,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 19",
+      "pts": 4,
+      "fed": "UZB"
+     },
+     {
+      "name": "Demo, Player 20",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 40",
+      "pts": 4,
+      "fed": "NOR"
+     },
+     {
+      "name": "Demo, Player 43",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 47",
+      "pts": 4,
+      "fed": "NOR"
+     },
+     {
+      "name": "Demo, Player 52",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 56",
+      "pts": 4,
+      "fed": "UZB"
+     },
+     {
+      "name": "Demo, Player 57",
+      "pts": 4,
+      "fed": "FID"
+     },
+     {
+      "name": "Demo, Player 58",
+      "pts": 4,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 80",
+      "pts": 4,
+      "fed": "FID"
+     },
+     {
+      "name": "Demo, Player 84",
+      "pts": 4,
+      "fed": "FID"
+     }
+    ],
+    "inRaceCount": 220,
+    "inTop4": 220
+   },
+   "day": "2026-12-26",
+   "upset": {
+    "round": 3,
+    "white": "Demo, Player 1",
+    "black": "Demo, Player 40",
+    "whiteElo": 2800,
+    "blackElo": 2488,
+    "result": "0-1",
+    "gap": 312,
+    "opening": "Sicilian Defense",
+    "eco": "B90",
+    "moves": 41,
+    "url": "https://lichess.org/broadcast",
+    "clock": [
+     [
+      1,
+      905,
+      904
+     ],
+     [
+      5,
+      850,
+      800
+     ],
+     [
+      10,
+      700,
+      620
+     ],
+     [
+      20,
+      410,
+      300
+     ],
+     [
+      30,
+      120,
+      190
+     ],
+     [
+      41,
+      15,
+      88
+     ]
+    ]
+   },
+   "opening": {
+    "name": "Sicilian Defense",
+    "games": 21,
+    "of": 110
+   }
+  },
+  "rapid-women": {
+   "label": "Rapid \u00b7 Women",
+   "rounds": 11,
+   "complete": 4,
+   "inPlay": 5,
+   "players": 150,
+   "top": [
+    {
+     "name": "Demo, Player 2",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2792,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 8",
+     "title": "GM",
+     "fed": "UZB",
+     "rating": 2744,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 12",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2712,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 15",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2688,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 31",
+     "title": "IM",
+     "fed": "NOR",
+     "rating": 2560,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 35",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2528,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 42",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2472,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 48",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2424,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 52",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2392,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 59",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 2336,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    }
+   ],
+   "indians": [
+    {
+     "name": "Demo, Player 15",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2688,
+     "fideId": null,
+     "pts": 4,
+     "games": 4,
+     "w": 4,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 3",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2784,
+     "fideId": null,
+     "pts": 3.5,
+     "games": 4,
+     "w": 3,
+     "d": 1,
+     "l": 0,
+     "rank": 21
+    },
+    {
+     "name": "Demo, Player 6",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2760,
+     "fideId": null,
+     "pts": 3.5,
+     "games": 4,
+     "w": 3,
+     "d": 1,
+     "l": 0,
+     "rank": 21
+    },
+    {
+     "name": "Demo, Player 10",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": null,
+     "pts": 0,
+     "games": 4,
+     "w": 0,
+     "d": 0,
+     "l": 4,
+     "rank": 138
+    }
+   ],
+   "race": {
+    "left": 7,
+    "lead": 4,
+    "fourth": 4,
+    "inRace": [
+     {
+      "name": "Demo, Player 2",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 8",
+      "pts": 4,
+      "fed": "UZB"
+     },
+     {
+      "name": "Demo, Player 12",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 15",
+      "pts": 4,
+      "fed": "IND"
+     },
+     {
+      "name": "Demo, Player 31",
+      "pts": 4,
+      "fed": "NOR"
+     },
+     {
+      "name": "Demo, Player 35",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 42",
+      "pts": 4,
+      "fed": "FID"
+     },
+     {
+      "name": "Demo, Player 48",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 52",
+      "pts": 4,
+      "fed": "UZB"
+     },
+     {
+      "name": "Demo, Player 59",
+      "pts": 4,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 67",
+      "pts": 4,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 70",
+      "pts": 4,
+      "fed": "UZB"
+     }
+    ],
+    "inRaceCount": 150,
+    "inTop4": 150
+   },
+   "day": "2026-12-26",
+   "upset": {
+    "round": 3,
+    "white": "Demo, Player 1",
+    "black": "Demo, Player 40",
+    "whiteElo": 2800,
+    "blackElo": 2488,
+    "result": "0-1",
+    "gap": 312,
+    "opening": "Sicilian Defense",
+    "eco": "B90",
+    "moves": 41,
+    "url": "https://lichess.org/broadcast",
+    "clock": [
+     [
+      1,
+      905,
+      904
+     ],
+     [
+      5,
+      850,
+      800
+     ],
+     [
+      10,
+      700,
+      620
+     ],
+     [
+      20,
+      410,
+      300
+     ],
+     [
+      30,
+      120,
+      190
+     ],
+     [
+      41,
+      15,
+      88
+     ]
+    ]
+   },
+   "opening": {
+    "name": "Sicilian Defense",
+    "games": 21,
+    "of": 110
+   }
+  },
+  "blitz-open": {
+   "label": "Blitz \u00b7 Open",
+   "rounds": 19,
+   "complete": 19,
+   "inPlay": null,
+   "players": 210,
+   "top": [
+    {
+     "name": "Demo, Player 31",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 2560,
+     "fideId": null,
+     "pts": 13.0,
+     "games": 19,
+     "w": 13,
+     "d": 0,
+     "l": 6,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 36",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 2520,
+     "fideId": null,
+     "pts": 13.0,
+     "games": 19,
+     "w": 13,
+     "d": 0,
+     "l": 6,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 42",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2472,
+     "fideId": null,
+     "pts": 13.0,
+     "games": 19,
+     "w": 13,
+     "d": 0,
+     "l": 6,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 75",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 2208,
+     "fideId": null,
+     "pts": 13.0,
+     "games": 19,
+     "w": 13,
+     "d": 0,
+     "l": 6,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 122",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 1832,
+     "fideId": null,
+     "pts": 13.0,
+     "games": 19,
+     "w": 13,
+     "d": 0,
+     "l": 6,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 148",
+     "title": "IM",
+     "fed": "NOR",
+     "rating": 1624,
+     "fideId": null,
+     "pts": 13.0,
+     "games": 19,
+     "w": 13,
+     "d": 0,
+     "l": 6,
+     "rank": 1
+    },
+    {
+     "name": "Demo, Player 27",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2592,
+     "fideId": null,
+     "pts": 12.5,
+     "games": 19,
+     "w": 12,
+     "d": 1,
+     "l": 6,
+     "rank": 7
+    },
+    {
+     "name": "Demo, Player 94",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2056,
+     "fideId": null,
+     "pts": 12.5,
+     "games": 19,
+     "w": 12,
+     "d": 1,
+     "l": 6,
+     "rank": 7
+    },
+    {
+     "name": "Demo, Player 100",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2008,
+     "fideId": null,
+     "pts": 12.5,
+     "games": 19,
+     "w": 12,
+     "d": 1,
+     "l": 6,
+     "rank": 7
+    },
+    {
+     "name": "Demo, Player 102",
+     "title": "IM",
+     "fed": "NOR",
+     "rating": 1992,
+     "fideId": null,
+     "pts": 12.5,
+     "games": 19,
+     "w": 12,
+     "d": 1,
+     "l": 6,
+     "rank": 7
+    }
+   ],
+   "indians": [
+    {
+     "name": "Demo, Player 15",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2688,
+     "fideId": null,
+     "pts": 11.0,
+     "games": 19,
+     "w": 11,
+     "d": 0,
+     "l": 8,
+     "rank": 50
+    },
+    {
+     "name": "Demo, Player 6",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2760,
+     "fideId": null,
+     "pts": 10.5,
+     "games": 19,
+     "w": 10,
+     "d": 1,
+     "l": 8,
+     "rank": 81
+    },
+    {
+     "name": "Demo, Player 10",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": null,
+     "pts": 10.0,
+     "games": 19,
+     "w": 10,
+     "d": 0,
+     "l": 9,
+     "rank": 123
+    },
+    {
+     "name": "Demo, Player 3",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2784,
+     "fideId": null,
+     "pts": 9.0,
+     "games": 19,
+     "w": 9,
+     "d": 0,
+     "l": 10,
+     "rank": 174
+    }
+   ],
+   "race": {
+    "left": 0,
+    "lead": 13.0,
+    "fourth": 13.0,
+    "inRace": [
+     {
+      "name": "Demo, Player 31",
+      "pts": 13.0,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 36",
+      "pts": 13.0,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 42",
+      "pts": 13.0,
+      "fed": "FID"
+     },
+     {
+      "name": "Demo, Player 75",
+      "pts": 13.0,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 122",
+      "pts": 13.0,
+      "fed": "USA"
+     },
+     {
+      "name": "Demo, Player 148",
+      "pts": 13.0,
+      "fed": "NOR"
+     }
+    ],
+    "inRaceCount": 6,
+    "inTop4": 6
+   },
+   "day": "2026-12-26",
+   "upset": {
+    "round": 3,
+    "white": "Demo, Player 1",
+    "black": "Demo, Player 40",
+    "whiteElo": 2800,
+    "blackElo": 2488,
+    "result": "0-1",
+    "gap": 312,
+    "opening": "Sicilian Defense",
+    "eco": "B90",
+    "moves": 41,
+    "url": "https://lichess.org/broadcast",
+    "clock": [
+     [
+      1,
+      905,
+      904
+     ],
+     [
+      5,
+      850,
+      800
+     ],
+     [
+      10,
+      700,
+      620
+     ],
+     [
+      20,
+      410,
+      300
+     ],
+     [
+      30,
+      120,
+      190
+     ],
+     [
+      41,
+      15,
+      88
+     ]
+    ]
+   },
+   "opening": {
+    "name": "Sicilian Defense",
+    "games": 21,
+    "of": 110
+   },
+   "knockout": [
+    {
+     "stage": "Semi-final",
+     "a": "Demo, Player 1",
+     "b": "Demo, Player 4",
+     "pa": 2.5,
+     "pb": 1.5,
+     "games": 4,
+     "live": false,
+     "first": 1
+    },
+    {
+     "stage": "Semi-final",
+     "a": "Demo, Player 2",
+     "b": "Demo, Player 3",
+     "pa": 1,
+     "pb": 1,
+     "games": 2,
+     "live": true,
+     "first": 1
+    }
+   ]
+  },
+  "blitz-women": {
+   "label": "Blitz \u00b7 Women",
+   "rounds": 15,
+   "complete": 0,
+   "inPlay": null,
+   "players": 0,
+   "top": [],
+   "indians": [],
+   "race": {
+    "left": 15,
+    "lead": 0,
+    "fourth": 0,
+    "inRace": [
+     {
+      "name": "Demo, Player 1",
+      "pts": 0,
+      "fed": "NOR"
+     },
+     {
+      "name": "Demo, Player 2",
+      "pts": 0,
+      "fed": "NOR"
+     },
+     {
+      "name": "Demo, Player 3",
+      "pts": 0,
+      "fed": "IND"
+     },
+     {
+      "name": "Demo, Player 4",
+      "pts": 0,
+      "fed": "CHN"
+     },
+     {
+      "name": "Demo, Player 5",
+      "pts": 0,
+      "fed": "NOR"
+     }
+    ],
+    "inRaceCount": 5,
+    "inTop4": 5
+   },
+   "day": "2026-12-26",
+   "upset": {
+    "round": 3,
+    "white": "Demo, Player 1",
+    "black": "Demo, Player 40",
+    "whiteElo": 2800,
+    "blackElo": 2488,
+    "result": "0-1",
+    "gap": 312,
+    "opening": "Sicilian Defense",
+    "eco": "B90",
+    "moves": 41,
+    "url": "https://lichess.org/broadcast",
+    "clock": [
+     [
+      1,
+      905,
+      904
+     ],
+     [
+      5,
+      850,
+      800
+     ],
+     [
+      10,
+      700,
+      620
+     ],
+     [
+      20,
+      410,
+      300
+     ],
+     [
+      30,
+      120,
+      190
+     ],
+     [
+      41,
+      15,
+      88
+     ]
+    ]
+   },
+   "opening": {
+    "name": "Sicilian Defense",
+    "games": 21,
+    "of": 110
+   }
+  }
+ }
+}
