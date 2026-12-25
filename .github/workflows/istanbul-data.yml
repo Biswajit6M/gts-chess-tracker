@@ -37,7 +37,7 @@ jobs:
         if: github.event_name == 'push'
         continue-on-error: true
         env:
-          ISTANBUL_TEST: "pYWxUzLr"
+          ISTANBUL_TEST: "top"
         run: node src/scripts/istanbul-data.mjs /dev/null
       - name: Build results file
         run: mkdir -p out/data && node src/scripts/istanbul-data.mjs out/data/istanbul.json

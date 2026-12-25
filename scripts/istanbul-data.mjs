@@ -176,7 +176,13 @@ function knockout(games) {
 
 // ---------- self-test on a finished event (run with ISTANBUL_TEST=<lichess tour id>) ----------
 if (process.env.ISTANBUL_TEST) {
-  const t = { id: process.env.ISTANBUL_TEST, name: "test tour" };
+  let t = { id: process.env.ISTANBUL_TEST, name: "test tour" };
+  if (t.id === "top") { // pick a recently finished broadcast from Lichess's own list
+    const top = await get("top");
+    const past = ((top.past && top.past.currentPageResults) || []).map((x) => x.tour || x);
+    console.log("Past:", past.slice(0, 8).map((x) => x.id + " " + x.name).join(" | "));
+    t = past.find((x) => /rapid|blitz/i.test(x.name)) || past[0];
+  }
   const games = parsePgn(await get(t.id + ".pgn", "pgn")), players = await getPlayers(t.id);
   console.log("Test tour", t.id, t.name, "games", games.length, "players", players.length, "sample player", JSON.stringify(players[0] || {}));
   console.log("Sample tags", JSON.stringify(games[0] && games[0].tags), "clk", games[0] && games[0].clk.length);
