@@ -191,7 +191,7 @@
       "#gts-decor .hl{left:0}#gts-decor .hr{right:0;transform:scaleX(-1)}" +
       "@keyframes gts-tw{0%,100%{opacity:1}50%{opacity:.35;box-shadow:0 0 2px 0 currentColor}}" +
       "@media(max-width:700px){#gts-decor .side{width:18px;background-size:18px auto}#gts-decor .l{left:-6px}#gts-decor .r{right:-6px}" +
-      "#gts-decor .holly{width:42px;height:42px;background-size:42px}}" +
+      "#gts-decor .holly{display:none}}" +
       "@media(prefers-reduced-motion:reduce){#gts-decor .bulb{animation:none}}" +
       "@media print{#gts-decor{display:none!important}}";
     var st2 = document.createElement("style");
