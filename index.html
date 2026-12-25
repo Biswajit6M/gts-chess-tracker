@@ -187,7 +187,16 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
 .wrap[data-ev="ist"] > :not(.evnav):not(#ist):not(#follow):not(footer){display:none!important}
 .wrap:not([data-ev="ist"]) > #ist{display:none}
 #ist{display:flex;flex-direction:column;gap:20px}
-.crowns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+.ikick{text-align:center;line-height:1.35}
+.ikick .kmain{font-size:clamp(15px,2.6vw,19px);font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(242,193,78,.35))}
+.ikick .kmain::before{content:"\265B\FE0E  ";color:var(--gold);-webkit-text-fill-color:var(--gold)}
+.ikick .kplace{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6DC94}
+.ikick .kplace::before{content:" · "}
+@media(max-width:600px){.ikick .kplace{display:block;margin-top:4px}.ikick .kplace::before{content:""}}
+.clab{text-align:center;margin-top:18px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#F6DC94}
+.crowns .fed{font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.12);margin-left:6px;white-space:nowrap}
+.indg .sd{color:var(--gold);font-weight:800;margin-left:4px}
+.crowns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
 @media(max-width:680px){.crowns{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .crown{all:unset;cursor:pointer;box-sizing:border-box;border-radius:12px;padding:10px 12px;background:rgba(5,15,40,.4);border:1px solid rgba(242,193,78,.35);display:flex;flex-direction:column;gap:2px}
 .crown:focus-visible{outline:3px solid #fff;outline-offset:2px}
@@ -232,11 +241,11 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
 
   <div id="ist">
   <section class="card hero" id="istHero">
-    <div class="kick">FIDE World Rapid &amp; Blitz 2026 · Istanbul · Dec 26 – 30</div>
+    <div class="ikick"><span class="kmain">FIDE World Rapid &amp; Blitz 2026</span><span class="kplace">Istanbul · Dec 26 – 30</span></div>
     <div class="pres">GlobalTechStories <span>presents</span></div>
     <h1>Four Crowns in <span>Istanbul</span></h1>
     <p class="tag">Rapid and blitz world titles, open and women's</p>
-    <p class="sub">Magnus Carlsen defends both open titles. Aleksandra Goryachkina (rapid) and Bibisara Assaubayeva (blitz) defend the women's crowns.</p>
+    <div class="clab" id="crLab">Defending champions</div>
     <div class="crowns" id="crowns"></div>
     <div class="next"><div class="lab" id="istNextLab">⏳ Play starts in…</div><div id="istNext"></div></div>
     <div class="watch" id="istWatch" hidden><div class="wl on">Live now — watch the moves</div>
@@ -249,23 +258,17 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
     <p class="stat" id="lbStat"></p>
     <table class="lb" id="lbTable"></table>
     <div class="ko" id="koBox" hidden></div>
-    <p class="note" style="margin:12px 0 0;font-size:12px;opacity:.85">Players on equal points share a rank here. The official order uses tiebreaks: see <a href="https://chess-results.com/tnr1562607.aspx" target="_blank" rel="noopener" style="color:#F6DC94">FIDE standings on chess-results</a>. <span style="background:rgba(242,193,78,.25);padding:0 5px;border-radius:4px">Gold rows</span> are Indian players.</p>
-  </section>
-
-  <section class="card hot" id="istRace"><h2><span class="b">&#9812;&#65038;</span>Who can still win <span class="seclab" id="raceLab"></span></h2>
-    <div id="raceBody"></div>
+    <p class="stat" id="raceLine" style="margin:12px 0 0"></p>
+    <p class="note" style="margin:10px 0 0;font-size:12px;opacity:.85">Equal points share a rank. Official tiebreaks: <a href="https://chess-results.com/tnr1562607.aspx" target="_blank" rel="noopener" style="color:#F6DC94">FIDE standings</a>. Gold rows are Indian players.</p>
   </section>
 
   <section class="card" id="istInd"><h2><span class="b">&#127470;&#127475;</span>Indians to watch</h2>
-    <p class="note">The top Indian players in each title race, with their points so far.</p>
+    <p class="note">Seed in brackets.</p>
     <div class="indg" id="indBody"></div>
   </section>
 
-  <section class="card" id="istDay"><h2><span class="b">&#9200;&#65038;</span>Story of the day <span class="seclab" id="dayLab"></span></h2>
-    <div class="hl2">
-      <div class="cstep"><div class="when">⚡ Upset of the day</div><div id="upsetBody"></div></div>
-      <div class="cstep"><div class="when">♞ Opening of the day</div><div id="openBody"></div></div>
-    </div>
+  <section class="card hot" id="istDay"><h2><span class="b">&#9200;&#65038;</span>Story of the day <span class="seclab" id="dayLab"></span></h2>
+    <div class="cstep"><div class="when">⚡ Upset of the day · clock story</div><div id="upsetBody"></div></div>
   </section>
 
   <section class="card" id="istSched"><h2><span class="b">&#9818;&#65038;</span>When to watch</h2>
@@ -994,10 +997,10 @@ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({"&": 
 const pts = (v) => { const w = Math.floor(v), h = v - w >= .5; return (w || !h ? w : "") + (h ? "½" : ""); };
 const DATA_URL = "https://raw.githubusercontent.com/Biswajit6M/gts-chess-tracker/" + (/[?&]src=demo\b/.test(location.search) ? "data-demo" : "data") + "/data/istanbul.json"; /* ?src=demo shows fake layout-test data */
 const SECS = [
-  {k: "rapid-open", t: "Rapid · Open", short: "Open rapid", base: 900, champ: "Magnus Carlsen"},
-  {k: "rapid-women", t: "Rapid · Women", short: "Women's rapid", base: 900, champ: "Aleksandra Goryachkina"},
-  {k: "blitz-open", t: "Blitz · Open", short: "Open blitz", base: 180, champ: "Magnus Carlsen"},
-  {k: "blitz-women", t: "Blitz · Women", short: "Women's blitz", base: 180, champ: "Bibisara Assaubayeva"}
+  {k: "rapid-open", t: "Rapid · Open", short: "Open rapid", base: 900, champ: "Magnus Carlsen", cf: "NOR"},
+  {k: "rapid-women", t: "Rapid · Women", short: "Women's rapid", base: 900, champ: "Aleksandra Goryachkina", cf: "FID"},
+  {k: "blitz-open", t: "Blitz · Open", short: "Open blitz", base: 180, champ: "Magnus Carlsen", cf: "NOR"},
+  {k: "blitz-women", t: "Blitz · Women", short: "Women's blitz", base: 180, champ: "Bibisara Assaubayeva", cf: "KAZ"}
 ];
 /* Top seeds and Indian entries from the official starting lists (chess-results, Dec 24), shown until round 1 is played. */
 const S = (s) => s.split(";").map((x) => { const [title, name, fed, rating] = x.split("|"); return {title, name, fed, rating: +rating}; });
@@ -1027,7 +1030,13 @@ const dlabel = (d) => d.toLocaleDateString([], {weekday: "short", month: "short"
 let D = null, cur = Date.now() > Date.parse("2026-12-28T17:45:00Z") ? "blitz-open" : "rapid-open";
 const sec = (k) => (D && D.sections && D.sections[k]) || null;
 const started = (s) => s && s.complete > 0;
-const fedTag = (f) => f ? '<span class="fed">' + (f === "IND" ? "🇮🇳 " : "") + esc(f) + "</span>" : "";
+const ISO = {NOR:"NO",KAZ:"KZ",IND:"IN",USA:"US",CHN:"CN",UZB:"UZ",FRA:"FR",POL:"PL",SRB:"RS",UKR:"UA",SUI:"CH",GRE:"GR",GEO:"GE",BUL:"BG",NED:"NL",IRI:"IR",ARM:"AM",GER:"DE",ESP:"ES",TUR:"TR",AZE:"AZ",HUN:"HU",VIE:"VN",ROU:"RO",CZE:"CZ",ISR:"IL",ITA:"IT",CAN:"CA",BRA:"BR",ARG:"AR",PER:"PE",MGL:"MN",EGY:"EG",ROM:"RO",SWE:"SE",DEN:"DK",NZL:"NZ",AUS:"AU",PHI:"PH",INA:"ID",BAN:"BD",SGP:"SG",KGZ:"KG",LTU:"LT",LAT:"LV",EST:"EE",SLO:"SI",CRO:"HR",AUT:"AT",BEL:"BE",POR:"PT",IRL:"IE",QAT:"QA",UAE:"AE",KOR:"KR",JPN:"JP",MEX:"MX",CUB:"CU",COL:"CO",CHI:"CL"};
+const flag = (f) => ISO[f] ? String.fromCodePoint(...[...ISO[f]].map((c) => 127397 + c.charCodeAt(0))) + " " : "";
+const fedTag = (f) => f ? '<span class="fed">' + flag(f) + esc(f) + "</span>" : "";
+const SEEDNO = {"rapid-open": {"Erigaisi, Arjun": 2, "Praggnanandhaa, R": 4, "Nihal, Sarin": 6, "Aravindh, Chithambaram Vr.": 35, "Sadhwani, Raunak": 45, "Pranav, V": 47},
+  "rapid-women": {"Dronavalli, Harika": 4, "Koneru, Humpy": 7, "Vaishali, Rameshbabu": 18, "Vantika, Agrawal": 40, "Savitha, Shri B": 46},
+  "blitz-open": {"Erigaisi, Arjun": 2, "Nihal, Sarin": 9, "Praggnanandhaa, R": 19, "Sadhwani, Raunak": 21, "Pranesh, M": 55},
+  "blitz-women": {"Koneru, Humpy": 16, "Vaishali, Rameshbabu": 23, "Dronavalli, Harika": 25, "Vantika, Agrawal": 33}};
 
 /* ---- event switch (Istanbul / Geneva) ---- */
 const wrap = $("wrap");
@@ -1043,21 +1052,23 @@ window.addEventListener("hashchange", evFromHash);
 evFromHash();
 
 /* ---- crowns ---- */
-const leaderText = (k) => {
+const fedOf = (s, name) => { const r = s && s.top && s.top.find((x) => x.name === name); return r ? r.fed : ""; };
+const leaderText = (k) => { /* [small line, name, fed] */
   const s = sec(k), info = SECS.find((x) => x.k === k);
-  if (!started(s)) return ["Defending champion", info.champ];
+  if (!started(s)) return ["", info.champ, info.cf];
   const ko = s.knockout && s.knockout.find((m) => m.stage === "Final");
-  if (ko && !ko.live && ko.games && ko.pa !== ko.pb) return ["World champion", ko.pa > ko.pb ? ko.a : ko.b];
-  const top = s.top || [], joint = top.filter((r) => r.pts === top[0].pts);
-  const done = s.complete >= s.rounds;
-  if (s.knockout && done) return ["Semi-finals", top.slice(0, 4).map((r) => r.name.split(",")[0]).join(", ")];
-  if (done && !s.knockout) return joint.length === 1 ? ["World champion", top[0].name] : ["Playoff for gold", joint.map((r) => r.name.split(",")[0]).join(" vs ")];
+  if (ko && !ko.live && ko.games && ko.pa !== ko.pb) { const w = ko.pa > ko.pb ? ko.a : ko.b; return ["World champion", w, fedOf(s, w)]; }
+  const top = s.top || [], joint = top.filter((r) => r.pts === top[0].pts), done = s.complete >= s.rounds;
   const nLead = (s.race && s.race.leaders) || joint.length;
-  return nLead === 1 ? ["Leader · " + pts(top[0].pts) + " pts", top[0].name] : ["Joint lead · " + pts(top[0].pts) + " pts", nLead <= 3 ? joint.map((r) => r.name.split(",")[0]).join(", ") : nLead + " players"];
+  if (s.knockout && done) return ["In the semi-finals", top.slice(0, 4).map((r) => r.name.split(",")[0]).join(", "), ""];
+  if (done) return nLead === 1 ? ["World champion", top[0].name, top[0].fed] : ["Playoff for gold", joint.map((r) => r.name.split(",")[0]).join(" vs "), ""];
+  return nLead === 1 ? [pts(top[0].pts) + " pts", top[0].name, top[0].fed] : [pts(top[0].pts) + " pts each", nLead + " players tied", ""];
 };
 const drawCrowns = () => {
-  $("crowns").innerHTML = SECS.map((x) => { const [lab, who] = leaderText(x.k); const s = sec(x.k);
-    return '<button type="button" class="crown" data-k="' + x.k + '"><span class="t">' + esc(x.t) + '</span><span class="w">' + esc(who) + '</span><span class="d">' + esc(lab) + (started(s) ? " · round " + s.complete + "/" + s.rounds : "") + "</span></button>"; }).join("");
+  const any = SECS.some((x) => started(sec(x.k)));
+  $("crLab").textContent = any ? "Leaders now" : "Defending champions";
+  $("crowns").innerHTML = SECS.map((x) => { const [lab, who, fed] = leaderText(x.k);
+    return '<button type="button" class="crown" data-k="' + x.k + '"><span class="t">' + esc(x.t) + '</span><span class="w">' + esc(who) + fedTag(fed) + "</span>" + (lab ? '<span class="d">' + esc(lab) + "</span>" : "") + "</button>"; }).join("");
   document.querySelectorAll(".crown").forEach((b) => b.addEventListener("click", () => { cur = b.dataset.k; drawSec(); $("istBoard").scrollIntoView({behavior: "smooth"}); }));
 };
 
@@ -1099,34 +1110,21 @@ const drawSec = () => {
   $("koBox").hidden = !ko;
   if (ko) $("koBox").innerHTML = '<div style="border:0;background:none;padding:0"><b>Knockout stage</b></div>' + ko.map((m) => "<div><span><b>" + esc(m.stage) + "</b> · " + esc(m.a) + " vs " + esc(m.b) + "</span><span><b>" + pts(m.pa) + "–" + pts(m.pb) + "</b>" + (m.live ? " · live" : "") + "</span></div>").join("");
 
-  /* who can still win */
-  $("raceLab").textContent = info.t;
-  let rb;
-  if (!on) rb = '<p class="note" style="margin:0">Once round 1 is played, this shows everyone who can still ' + (s && s.knockout !== undefined || cur.startsWith("blitz") ? "reach the top four and the semi-finals." : "catch the leader and take the title.") + "</p>";
-  else if (cur.startsWith("blitz")) {
+  /* who can still win: one short line */
+  let rl = "";
+  if (on && s.complete < s.rounds) {
     const r = s.race;
-    rb = s.complete >= s.rounds ? '<p class="tease">The Swiss is over. ' + esc(s.top.slice(0, 4).map((x) => x.name).join(", ")) + " play the semi-finals.</p>"
-      : '<p class="tease">' + r.inTop4 + " players can still finish in the top four, with " + r.left + " rounds left.</p>" +
-        '<p class="note">The top four after round ' + s.rounds + " go to the semi-finals. Fourth place has " + pts(r.fourth) + " points now, and each round is worth one point.</p>" +
-        '<div class="kmh">Still able to catch the leader (' + pts(r.lead) + " pts)</div>" + chips(r.inRace, r.inRaceCount);
-  } else {
-    const r = s.race;
-    rb = s.complete >= s.rounds ? '<p class="tease">All ' + s.rounds + " rounds are played. " + esc(leaderText(cur)[0]) + ": " + esc(leaderText(cur)[1]) + ".</p>"
-      : '<p class="tease">' + (r.inRaceCount > 20 ? "Wide open: " + r.inRaceCount + " players are still within reach of the leader, with " + r.left + " rounds left."
-          : r.inRaceCount + (r.inRaceCount === 1 ? " player" : " players") + " can still catch the leader, with " + r.left + " rounds left.") + "</p>" +
-        '<p class="note">Each round is worth one point, so anyone within ' + r.left + " points of the leader (" + pts(r.lead) + " pts) is still in the race.</p>" + chips(r.inRace, r.inRaceCount);
+    rl = cur.startsWith("blitz") ? "<b>Top four</b> after round " + s.rounds + " reach the semi-finals. " + r.inTop4 + " players can still get there, with " + r.left + " rounds left."
+      : "<b>Who can still win:</b> " + (r.inRaceCount <= 6 ? r.inRace.map((x) => esc(x.name.split(",")[0])).join(", ") : r.inRaceCount + " players") + ", with " + r.left + " rounds left.";
   }
-  $("raceBody").innerHTML = rb;
+  $("raceLine").innerHTML = rl; $("raceLine").hidden = !rl;
 
   /* story of the day */
   $("dayLab").textContent = info.t;
   const u = s && s.upset;
   $("upsetBody").innerHTML = u ? '<div class="what"><b>' + esc(u.result === "1-0" ? u.white : u.black) + "</b> (" + (u.result === "1-0" ? u.whiteElo : u.blackElo) + ") beat <b>" + esc(u.result === "1-0" ? u.black : u.white) + "</b> (" + (u.result === "1-0" ? u.blackElo : u.whiteElo) + ") in round " + u.round + ", a " + u.gap + "-point upset" + (u.opening ? " in the " + esc(u.opening) : "") + (u.moves ? ", " + u.moves + " moves" : "") + ".</div>" + clockBars(u, info.base) +
     (u.url ? '<div class="wbtn" style="justify-content:flex-start;margin-top:10px"><a href="' + esc(u.url) + '" target="_blank" rel="noopener">Replay on Lichess</a></div>' : "")
-    : '<div class="what">The biggest upset of each day appears here, with its clock story: how much time each player had left as the game went on.</div>';
-  const o = s && s.opening;
-  $("openBody").innerHTML = o ? '<div class="what"><b>' + esc(o.name) + "</b> was the most played opening" + (s.day ? " on " + esc(dlabel(new Date(s.day + "T12:00:00Z"))) : "") + ": " + o.games + " of " + o.of + " games in this section.</div>"
-    : '<div class="what">The most played opening of each day appears here once games are in.</div>';
+    : '<div class="what">After each day of play, the biggest upset appears here with its clock story.</div>';
 };
 const chips = (list, n) => '<div class="chips">' + (list || []).map((r) => '<span class="' + (r.fed === "IND" ? "in" : "") + '">' + esc(r.name) + " <b>" + pts(r.pts) + "</b></span>").join("") + (n > (list || []).length ? "<span>+" + (n - list.length) + " more</span>" : "") + "</div>";
 const fmtT = (s) => s == null ? "–" : Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
@@ -1140,8 +1138,9 @@ const clockBars = (u, base) => {
 /* ---- Indians to watch ---- */
 const drawInd = () => {
   $("indBody").innerHTML = SECS.map((x) => { const s = sec(x.k), on = started(s) && s.indians && s.indians.length;
-    const list = on ? s.indians.slice(0, 5) : IND_SEEDS[x.k];
-    return '<div class="cstep"><h3>' + esc(x.t) + "</h3><ol>" + list.map((r, i) => "<li><span>" + esc(r.name) + "</span><span>" + (on ? pts(r.pts) + " pts · #" + r.rank : "Seed " + (SEEDS[x.k].findIndex((z) => z.name === r.name) + 1 || "") + " · " + r.rating) + "</span></li>").join("").replace(/Seed  · /g, "Rated ") + "</ol></div>"; }).join("");
+    const list = (on ? s.indians : IND_SEEDS[x.k]).slice(0, 3);
+    return '<div class="cstep"><h3>' + esc(x.t) + "</h3><ol>" + list.map((r) => { const sd = SEEDNO[x.k][r.name];
+      return "<li><span>" + esc(r.name) + (sd ? '<span class="sd">(' + sd + ")</span>" : "") + "</span><span>" + (on ? pts(r.pts) + " pts" : r.rating) + "</span></li>"; }).join("") + "</ol></div>"; }).join("");
 };
 
 /* ---- schedule ---- */
