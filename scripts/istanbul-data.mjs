@@ -23,7 +23,7 @@ const SECTIONS = {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function get(path, kind = "json") {
   for (let i = 0; i < 3; i++) {
-    const r = await fetch(API + path, { headers: { ...UA, Accept: kind === "json" ? "application/json" : "application/x-chess-pgn" } });
+    const r = await fetch(/^https:/.test(path) ? path : API + path, { headers: { ...UA, Accept: kind === "json" ? "application/json" : "application/x-chess-pgn" } });
     if (r.status === 429) { await sleep(60000); continue; }
     if (!r.ok) throw new Error(path + " -> HTTP " + r.status);
     await sleep(800); // be gentle
@@ -52,6 +52,13 @@ const FINISHED = { "1-0": [1, 0], "0-1": [0, 1], "1/2-1/2": [0.5, 0.5] };
 // Fallback when Lichess gives no federation: Indian entries from the official starting lists (chess-results, Dec 24)
 const IND_NAMES = new Set(["Erigaisi, Arjun","Praggnanandhaa, R","Nihal, Sarin","Aravindh, Chithambaram Vr.","Sadhwani, Raunak","Pranav, V","Chanda, Sandipan","Pranesh, M","Mendonca, Leon Luke","Karthikeyan, Murali","Adhiban, B.","Mitrabha, Guha","Karthik, Venkataraman","Goutham, Krishna H","Bharath, Subramaniyam H","Aronyak, Ghosh","Pranav, Anand","Aditya, Mittal","Ilamparthi, A R","Aswath, S","Das, Sayantan","Harshavardhan, G B","Dronavalli, Harika","Koneru, Humpy","Vaishali, Rameshbabu","Vantika, Agrawal","Savitha, Shri B","Gomes, Mary Ann","Sahithi, Varshini M","Rakshitta, Ravi","Kalyani, Sirin","Velpula, Sarayu","Charvi, A"].map((n) => n.toLowerCase().replace(/[^a-z]/g, "")));
 const opName = (o) => (o || "").split(":")[0].trim();
+
+async function getPlayers(id) {
+  for (const path of [id + "/players", "https://lichess.org/broadcast/" + id + "/players"]) {
+    try { const p = await get(path); if (Array.isArray(p)) return p; } catch (e) { console.log(id, "players:", e.message); }
+  }
+  return [];
+}
 
 // ---------- discovery ----------
 async function discover() {
@@ -167,6 +174,21 @@ function knockout(games) {
   return list.map((x) => { const fin = seen.has(x.a) && seen.has(x.b); seen.add(x.a); seen.add(x.b); return { stage: fin ? "Final" : "Semi-final", ...x }; });
 }
 
+// ---------- self-test on a finished event (run with ISTANBUL_TEST="search words") ----------
+if (process.env.ISTANBUL_TEST) {
+  const res = await get("search?q=" + encodeURIComponent(process.env.ISTANBUL_TEST));
+  const tours = (res.currentPageResults || []).map((x) => x.tour || x);
+  console.log("Search:", tours.slice(0, 6).map((t) => t.id + " " + t.name).join(" | "));
+  const t = tours.find((x) => /women/i.test(x.name)) || tours[0];
+  if (!t) process.exit(0);
+  const games = parsePgn(await get(t.id + ".pgn", "pgn")), players = await getPlayers(t.id);
+  console.log("Test tour", t.id, t.name, "games", games.length, "players", players.length, "sample player", JSON.stringify(players[0] || {}));
+  console.log("Sample tags", JSON.stringify(games[0] && games[0].tags), "clk", games[0] && games[0].clk.length);
+  const sec = build({ label: "test", rounds: 11, day: { 1: "d1", 5: "d2", 9: "d3" } }, games, players);
+  console.log(JSON.stringify({ complete: sec.complete, top: sec.top.slice(0, 5), indians: sec.indians.slice(0, 3), race: sec.race, upset: sec.upset, opening: sec.opening }).slice(0, 3000));
+  process.exit(0);
+}
+
 // ---------- main ----------
 const ids = await discover();
 const out = { event: "FIDE World Rapid & Blitz Championships 2026", city: "Istanbul", source: "Lichess broadcast of the official boards (all boards)", sourceUrl: "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026/fdDPRAhf", official: "https://chess-results.com/tnr1562607.aspx", sections: {} };
@@ -175,7 +197,7 @@ for (const [k, s] of Object.entries(SECTIONS)) {
     let games = [], players = [];
     for (const id of ids[k].ids) {
       games = games.concat(parsePgn(await get(id + ".pgn", "pgn")));
-      try { players = players.concat(await get(id + "/players")); } catch (e) { console.log(k, id, "players:", e.message); }
+      players = players.concat(await getPlayers(id));
     }
     // merge players seen in more than one board group (open sections are split 1-30 / 31+)
     const pm = {};
