@@ -19,7 +19,7 @@
     "#gts-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2147483000}" +
     ".gts-hatwrap{position:relative;display:inline-block;line-height:0;flex:none}" +
     ".gts-hat{position:absolute;pointer-events:none;z-index:3;transform:rotate(-22deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}" +
-    "#gts-xmas{position:fixed;left:14px;bottom:14px;z-index:2147483001;display:flex;align-items:center;gap:8px;" +
+    "#gts-xmas{position:fixed;left:28px;bottom:16px;z-index:2147483001;display:flex;align-items:center;gap:8px;" +
     "max-width:calc(100vw - 90px);padding:7px 10px 7px 12px;border-radius:999px;background:rgba(7,13,32,.92);" +
     "border:1px solid rgba(212,148,10,.55);box-shadow:0 4px 18px rgba(0,0,0,.45),0 0 12px rgba(212,148,10,.15);" +
     "color:#F4F7FF;font:600 13px/1.2 'Exo 2','Inter',system-ui,sans-serif;cursor:pointer;transition:opacity .4s,transform .4s}" +
@@ -147,7 +147,80 @@
     raf = requestAnimationFrame(tick);
   }
 
-  function go() { addHat(); addGreeting(); snow(); }
+
+  // ── Border decor: string lights along the top, pine garland with baubles
+  //    down both sides, holly in the top corners. Pure overlay: it never moves
+  //    the page or changes the banner height, and clicks pass straight through.
+  function svgUrl(svg) { return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")'; }
+
+  function addDecor() {
+    var wire = '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="26" viewBox="0 0 96 26">' +
+      '<path d="M0 3 Q24 19 48 3 T96 3" fill="none" stroke="#1d3a24" stroke-width="2"/></svg>';
+    var pine = '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="96" viewBox="0 0 28 96">' +
+      '<g stroke-linecap="round" stroke-width="2.2">' +
+      (function () { var o = ""; for (var y = 0; y < 96; y += 6) {
+        o += '<path d="M14 ' + y + ' L3 ' + (y + 5) + '" stroke="#1f5a34"/>' +
+             '<path d="M14 ' + y + ' L25 ' + (y + 5) + '" stroke="#2a7444"/>' +
+             '<path d="M14 ' + (y + 3) + ' L7 ' + (y + 9) + '" stroke="#174a2a"/>' +
+             '<path d="M14 ' + (y + 3) + ' L21 ' + (y + 9) + '" stroke="#236a3c"/>'; } return o; })() +
+      '<path d="M14 0 V96" stroke="#143d24" stroke-width="2.6"/></g>' +
+      '<path d="M3 10 Q14 22 25 34 M3 58 Q14 70 25 82" stroke="#F2C14E" stroke-width="1.4" fill="none" opacity=".85"/>' +
+      '<circle cx="14" cy="28" r="5.2" fill="#C8102E"/><circle cx="12.3" cy="26.3" r="1.5" fill="#fff" opacity=".7"/>' +
+      '<rect x="12.6" y="21.4" width="2.8" height="2" fill="#F2C14E"/>' +
+      '<circle cx="14" cy="76" r="5.2" fill="#D4940A"/><circle cx="12.3" cy="74.3" r="1.5" fill="#fff" opacity=".7"/>' +
+      '<rect x="12.6" y="69.4" width="2.8" height="2" fill="#F2C14E"/></svg>';
+    var holly = '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">' +
+      '<path d="M6 6 C18 4 26 10 30 20 C24 18 20 22 20 28 C14 24 8 26 6 32 C4 22 2 14 6 6Z" fill="#1f6a3a"/>' +
+      '<path d="M6 6 C10 18 4 26 -2 30" stroke="#0f3f20" stroke-width="1.4" fill="none"/>' +
+      '<path d="M8 6 C20 8 30 4 38 -2 C38 6 44 8 50 8 C46 14 48 20 54 22 C44 24 36 22 30 18Z" fill="#2a8048"/>' +
+      '<path d="M8 6 C22 10 34 10 50 8" stroke="#145028" stroke-width="1.2" fill="none"/>' +
+      '<circle cx="12" cy="12" r="4.4" fill="#D4142E"/><circle cx="19" cy="9" r="4" fill="#B80F28"/>' +
+      '<circle cx="15" cy="18" r="3.8" fill="#C8102E"/><circle cx="10.8" cy="10.8" r="1.2" fill="#fff" opacity=".7"/></svg>';
+
+    var css =
+      "#gts-decor{position:fixed;inset:0;pointer-events:none;z-index:2147482999}" +
+      "#gts-decor .wire{position:absolute;left:0;right:0;top:0;height:26px;background:" + svgUrl(wire) + " repeat-x 0 0}" +
+      "#gts-decor .bulb{position:absolute;top:0;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;" +
+      "box-shadow:0 0 8px 2px currentColor;background:currentColor;animation:gts-tw 2.4s ease-in-out infinite}" +
+      "#gts-decor .bulb::before{content:'';position:absolute;left:2px;top:-4px;width:5px;height:5px;border-radius:1px;background:#3b4a3e}" +
+      "#gts-decor .side{position:absolute;top:0;bottom:0;width:28px;background:" + svgUrl(pine) + " repeat-y 0 0;" +
+      "filter:drop-shadow(0 0 4px rgba(0,0,0,.5))}" +
+      "#gts-decor .l{left:-7px}#gts-decor .r{right:-7px;transform:scaleX(-1)}" +
+      "#gts-decor .holly{position:absolute;top:0;width:64px;height:64px;background:" + svgUrl(holly) + " no-repeat;" +
+      "filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}" +
+      "#gts-decor .hl{left:0}#gts-decor .hr{right:0;transform:scaleX(-1)}" +
+      "@keyframes gts-tw{0%,100%{opacity:1}50%{opacity:.35;box-shadow:0 0 2px 0 currentColor}}" +
+      "@media(max-width:700px){#gts-decor .side{width:18px;background-size:18px auto}#gts-decor .l{left:-6px}#gts-decor .r{right:-6px}" +
+      "#gts-decor .holly{width:42px;height:42px;background-size:42px}}" +
+      "@media(prefers-reduced-motion:reduce){#gts-decor .bulb{animation:none}}" +
+      "@media print{#gts-decor{display:none!important}}";
+    var st2 = document.createElement("style");
+    st2.textContent = css;
+    document.head.appendChild(st2);
+
+    var box = document.createElement("div");
+    box.id = "gts-decor";
+    box.setAttribute("aria-hidden", "true");
+    box.innerHTML = '<div class="side l"></div><div class="side r"></div><div class="wire"></div>' +
+      '<div class="lights"></div><div class="holly hl"></div><div class="holly hr"></div>';
+    document.body.appendChild(box);
+    var lights = box.querySelector(".lights");
+    var cols = ["#ff4d5e", "#F2C14E", "#4ade80", "#7cc4ff", "#ffffff"];
+    function lay() {
+      var W = innerWidth, n = Math.floor(W / 48), h = "";
+      for (var i = 0; i < n; i++) {
+        var x = 24 + i * 48, y = 9;                         // bottom of each dip in the wire
+        h += '<span class="bulb" style="left:' + x + "px;top:" + Math.round(y) + "px;color:" + cols[i % cols.length] +
+          ";animation-delay:" + ((i * 0.37) % 2.4).toFixed(2) + 's"></span>';
+      }
+      lights.innerHTML = h;
+    }
+    lay();
+    var rt;
+    addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(lay, 150); }, { passive: true });
+  }
+
+  function go() { addDecor(); addHat(); addGreeting(); snow(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go);
   else go();
 })();
