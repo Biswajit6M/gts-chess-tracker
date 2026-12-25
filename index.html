@@ -178,10 +178,115 @@ footer{text-align:center;padding:18px 12px 8px;border-top:1px solid rgba(242,193
 footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}footer .x{font-size:13px;color:#DCE6FA;margin-top:4px}
 @media(max-width:520px){.face{gap:8px;margin-top:16px}.ph{width:58px;height:58px}.nm{font-size:14px}.p .meta{display:none}.chip{font-size:11px;padding:3px 7px;gap:5px}.chip svg{width:20px;height:14px}.role{display:none}.score{font-size:42px}.cd b{font-size:24px}}
 @media(prefers-reduced-motion:no-preference){.sq.next{animation:pulse 2.2s ease-out infinite}@keyframes pulse{50%{box-shadow:inset 0 0 0 5px #fff,inset 0 0 26px rgba(255,255,255,.8)}}}
+/* Istanbul tab (World Rapid & Blitz 2026) */
+.evnav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.evnav button{all:unset;cursor:pointer;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:999px;font-size:14px;font-weight:800;border:1px solid rgba(242,193,78,.55);background:rgba(5,15,40,.35)}
+.evnav button[aria-selected="true"]{color:var(--ink);background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625);box-shadow:0 0 16px rgba(242,193,78,.45)}
+.evnav button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.evnav .lv{font-size:10px;font-weight:800;letter-spacing:.1em;padding:2px 7px;border-radius:999px;background:#FF5A5A;color:#fff}
+.wrap[data-ev="ist"] > :not(.evnav):not(#ist):not(#follow):not(footer){display:none!important}
+.wrap:not([data-ev="ist"]) > #ist{display:none}
+#ist{display:flex;flex-direction:column;gap:20px}
+#secTabs{flex-wrap:nowrap}#secTabs .tab{flex:1 1 0;text-align:center;justify-content:center;display:inline-flex;align-items:center;gap:4px;padding:8px 10px}
+@media(max-width:600px){#secTabs{gap:6px}#secTabs .tab{flex-direction:column;gap:0;padding:6px 4px;font-size:12px;line-height:1.2;min-height:0}}
+.ikick{text-align:center;line-height:1.35}
+.ikick .kmain{font-size:clamp(15px,2.6vw,19px);font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(242,193,78,.35))}
+.ikick .kmain::before{content:"\265B\FE0E  ";color:var(--gold);-webkit-text-fill-color:var(--gold)}
+.ikick .kplace{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6DC94}
+.ikick .kplace::before{content:" · "}
+@media(max-width:600px){.ikick .kplace{display:block;margin-top:4px}.ikick .kplace::before{content:""}}
+.clab{text-align:center;margin-top:18px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#F6DC94}
+.crowns .fed{font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.12);margin-left:6px;white-space:nowrap}
+.indg .sd{color:var(--gold);font-weight:800;margin-left:4px}
+.crowns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}
+@media(max-width:680px){.crowns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.crown{all:unset;cursor:pointer;box-sizing:border-box;border-radius:12px;padding:10px 12px;background:rgba(5,15,40,.4);border:1px solid rgba(242,193,78,.35);display:flex;flex-direction:column;gap:2px}
+.crown:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.crown .t{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#F6DC94}
+.crown .w{font-size:15px;font-weight:800;line-height:1.25}.crown .d{font-size:12px;color:#DCE6FA}
+.lb{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.lb th{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#F6DC94;text-align:left;padding:6px 6px;border-bottom:1px solid rgba(242,193,78,.4)}
+.lb td{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08)}
+.lb .n{text-align:right}.lb .rk{width:34px;font-weight:800;color:#F6DC94}
+.lb .pts{font-size:16px;font-weight:800;text-align:right}
+.lb .tt{font-size:11px;font-weight:800;color:#F6DC94;margin-right:5px}
+.lb .fed{font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.1);margin-left:6px;white-space:nowrap}
+.lb tr.in td{background:rgba(242,193,78,.12)}.lb tr.in .fed{background:var(--gold);color:var(--ink)}
+@media(max-width:520px){.lb .hide{display:none}.lb{font-size:13px}}
+.stat{font-size:14px;margin:0 0 12px;color:#DCE6FA}.stat b{color:#F6DC94}
+.ko{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.ko div{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:rgba(5,15,40,.4);border:1px solid rgba(242,193,78,.35);font-size:14px}
+.ko b{color:#F6DC94}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid rgba(242,193,78,.5);background:rgba(255,255,255,.06)}
+.chips span b{color:#F6DC94}.chips span.in{background:rgba(242,193,78,.18)}
+.indg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:680px){.indg{grid-template-columns:minmax(0,1fr)}}
+.indg .cstep h3{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#F6DC94}
+.indg ol{list-style:none;margin:0;padding:0}.indg li{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.indg li span:last-child{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hl2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:680px){.hl2{grid-template-columns:minmax(0,1fr)}}
+.sched{width:100%;border-collapse:collapse;font-size:14px}
+.sched td{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.sched td:first-child{font-weight:800;color:#F6DC94;white-space:nowrap}
+.sched tr.today td{background:rgba(242,193,78,.12)}
+.seclab{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;color:var(--ink);background:linear-gradient(180deg,#FCE7A8,#F2C14E);margin-left:auto;letter-spacing:.06em}
 </style>
 </head>
 <body>
-<div class="wrap" id="wrap">
+<div class="wrap" id="wrap" data-ev="ist">
+  <nav class="evnav" role="tablist" aria-label="Choose the event">
+    <button type="button" role="tab" data-ev="ist" aria-selected="true">♛ Istanbul · Rapid &amp; Blitz <span class="lv" id="evLive" hidden>LIVE</span></button>
+    <button type="button" role="tab" data-ev="gen" aria-selected="false">Geneva · World Championship</button>
+  </nav>
+
+  <div id="ist">
+  <section class="card hero" id="istHero">
+    <div class="ikick"><span class="kmain">FIDE World Rapid &amp; Blitz 2026</span><span class="kplace">Istanbul · Dec 26 – 30</span></div>
+    <div class="pres">GlobalTechStories <span>presents</span></div>
+    <h1>Four Crowns in <span>Istanbul</span></h1>
+    <p class="tag">Rapid and blitz world titles, open and women's</p>
+    <div class="clab" id="crLab">Defending champions</div>
+    <div class="crowns" id="crowns"></div>
+    <div class="next"><div class="lab" id="istNextLab">⏳ Play starts in…</div><div id="istNext"></div></div>
+    <div class="watch" id="istWatch" hidden><div class="wl on">Live now — watch the moves</div>
+      <div class="wbtn"><a href="https://www.youtube.com/@FIDE_chess" target="_blank" rel="noopener">FIDE on YouTube</a><a href="https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026/fdDPRAhf" target="_blank" rel="noopener">Lichess broadcast</a></div></div>
+    <p class="line" id="istUpd" style="font-size:13px"></p>
+  </section>
+
+  <section class="card" id="istBoard"><h2><span class="b">&#9819;&#65038;</span>Leaderboard · top 10</h2>
+    <div class="tabs" id="secTabs" role="tablist"></div>
+    <p class="stat" id="lbStat"></p>
+    <table class="lb" id="lbTable"></table>
+    <div class="ko" id="koBox" hidden></div>
+    <p class="stat" id="raceLine" style="margin:12px 0 0"></p>
+    <p class="note" style="margin:10px 0 0;font-size:12px;opacity:.85">Equal points share a rank. Official tiebreaks: <a href="https://chess-results.com/tnr1562607.aspx" target="_blank" rel="noopener" style="color:#F6DC94">FIDE standings</a>. Gold rows are Indian players.</p>
+  </section>
+
+  <section class="card" id="istInd"><h2><span class="b">&#127470;&#127475;</span>Indians to watch</h2>
+    <p class="note">Seed in brackets.</p>
+    <div class="indg" id="indBody"></div>
+  </section>
+
+  <section class="card hot" id="istDay"><h2><span class="b">&#9200;&#65038;</span>Story of the day <span class="seclab" id="dayLab"></span></h2>
+    <div class="cstep"><div class="when">⚡ Upset of the day · clock story</div><div id="upsetBody"></div></div>
+  </section>
+
+  <section class="card" id="istSched"><h2><span class="b">&#9818;&#65038;</span>When to watch</h2>
+    <p class="note">Play starts at 2:00 PM in Istanbul every day. Times below are in <b id="istZone"></b>.</p>
+    <table class="sched" id="schedBody"></table>
+  </section>
+
+  <details class="card" id="istRules"><summary><span class="b" style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:var(--ink);background:radial-gradient(circle at 35% 30%,#FFF3C4,#F2C14E 55%,#C38A1C)">&#9823;&#65038;</span>Format and prizes</summary>
+    <ul>
+      <li>Rapid (Dec 26–28): 15 minutes each plus 10 seconds a move. Swiss system, 13 rounds in the open and 11 in the women's. A playoff decides the title if the leaders tie.</li>
+      <li>Blitz (Dec 29–30): 3 minutes each plus 2 seconds a move. A Swiss of 19 rounds (open) or 15 rounds (women's), then the top four play semi-finals and a final.</li>
+      <li>About 220 players in the open rapid and 150 in the women's rapid. Prize fund over €1 million for the four titles.</li>
+      <li>Venue: WOW Istanbul Hotel &amp; Convention Center.</li>
+    </ul></details>
+  </div>
+
   <div class="fhead" id="fhead" hidden>
     <div class="kick">World Chess Championship 2026 · Geneva</div>
     <div class="ftitle" id="ftitle"></div>
@@ -276,7 +381,7 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
 </div>
 </section>
   <footer><div class="m"><span style="color:var(--gold)">♛</span> A <b>GlobalTechStories</b> tracker</div><div class="x">Created by Biswajit Mohanty · Built with Claude AI</div>
-  <div class="x" style="font-size:12px;opacity:.8">Results: FIDE, ChessBase, chess.com. Ratings: FIDE November 2026 list.<br>Photos: Yunfan Zhao / lichess.org (Gukesh) · MiroJP (Sindarov) · CC BY-SA 4.0 via Wikimedia Commons</div></footer>
+  <div class="x" style="font-size:12px;opacity:.8">Istanbul results: Lichess broadcast of the official FIDE boards; official standings on chess-results. Geneva results: FIDE, ChessBase, chess.com. Ratings: FIDE November 2026 list.<br>Photos: Yunfan Zhao / lichess.org (Gukesh) · MiroJP (Sindarov) · CC BY-SA 4.0 via Wikimedia Commons</div></footer>
 </div>
 
 <script>
@@ -883,6 +988,180 @@ $("h2hBody").innerHTML = H2H.map((r) => '<div><div class="lab">' + esc(r.f) + ' 
 const drawAll = () => { drawRace(); drawBoard(); };
 let lastW = 0;
 const ro = new ResizeObserver(() => { const w = raceFig.clientWidth; if (w !== lastW) { lastW = w; drawAll(); } }); ro.observe(raceFig);
+}
+</script>
+<script>
+/* Istanbul tab: FIDE World Rapid & Blitz Championships 2026. Results come from data/istanbul.json on the
+   repo's "data" branch, refreshed by a GitHub job (no Netlify deploy needed). */
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const pts = (v) => { const w = Math.floor(v), h = v - w >= .5; return (w || !h ? w : "") + (h ? "½" : ""); };
+const DATA_URL = "https://raw.githubusercontent.com/Biswajit6M/gts-chess-tracker/" + (/[?&]src=demo\b/.test(location.search) ? "data-demo" : "data") + "/data/istanbul.json"; /* ?src=demo shows fake layout-test data */
+const SECS = [
+  {k: "rapid-open", t: "Rapid · Open", short: "Open rapid", base: 900, champ: "Magnus Carlsen", cf: "NOR"},
+  {k: "rapid-women", t: "Rapid · Women", short: "Women's rapid", base: 900, champ: "Aleksandra Goryachkina", cf: "FID"},
+  {k: "blitz-open", t: "Blitz · Open", short: "Open blitz", base: 180, champ: "Magnus Carlsen", cf: "NOR"},
+  {k: "blitz-women", t: "Blitz · Women", short: "Women's blitz", base: 180, champ: "Bibisara Assaubayeva", cf: "KAZ"}
+];
+/* Top seeds and Indian entries from the official starting lists (chess-results, Dec 24), shown until round 1 is played. */
+const S = (s) => s.split(";").map((x) => { const [title, name, fed, rating] = x.split("|"); return {title, name, fed, rating: +rating}; });
+const SEEDS = {
+  "rapid-open": S("GM|Carlsen, Magnus|NOR|2792;GM|Erigaisi, Arjun|IND|2741;GM|Nepomniachtchi, Ian|FID|2731;GM|Praggnanandhaa, R|IND|2728;GM|Aronian, Levon|USA|2727;GM|Nihal, Sarin|IND|2712;GM|Artemiev, Vladislav|FID|2707;GM|Abdusattorov, Nodirbek|UZB|2701;GM|Caruana, Fabiano|USA|2701;GM|Vachier-Lagrave, Maxime|FRA|2695"),
+  "rapid-women": S("GM|Tan, Zhongyi|CHN|2502;GM|Goryachkina, Aleksandra|FID|2492;GM|Lei, Tingjie|CHN|2488;GM|Dronavalli, Harika|IND|2449;GM|Assaubayeva, Bibisara|KAZ|2444;GM|Zhu, Jiner|CHN|2444;GM|Koneru, Humpy|IND|2431;GM|Kosteniuk, Alexandra|SUI|2431;GM|Muzychuk, Mariya|UKR|2423;IM|Shuvalova, Polina|FID|2423"),
+  "blitz-open": S("GM|Carlsen, Magnus|NOR|2867;GM|Erigaisi, Arjun|IND|2788;GM|Abdusattorov, Nodirbek|UZB|2787;GM|Dubov, Daniil|FID|2779;GM|Aronian, Levon|USA|2752;GM|Vachier-Lagrave, Maxime|FRA|2739;GM|Nepomniachtchi, Ian|FID|2734;GM|Yu, Yangyi|CHN|2722;GM|Nihal, Sarin|IND|2721;GM|Duda, Jan-Krzysztof|POL|2718"),
+  "blitz-women": S("GM|Goryachkina, Aleksandra|FID|2469;IM|Injac, Teodora|SRB|2460;GM|Muzychuk, Anna|UKR|2440;GM|Lei, Tingjie|CHN|2430;GM|Lagno, Kateryna|FID|2429;GM|Tan, Zhongyi|CHN|2424;GM|Kosteniuk, Alexandra|SUI|2422;IM|Tsolakidou, Stavroula|GRE|2421;IM|Garifullina, Leya|FID|2416;IM|Salimova, Nurgyul|BUL|2414")
+};
+const IND_SEEDS = {
+  "rapid-open": S("GM|Erigaisi, Arjun|IND|2741;GM|Praggnanandhaa, R|IND|2728;GM|Nihal, Sarin|IND|2712;GM|Aravindh, Chithambaram Vr.|IND|2612;GM|Sadhwani, Raunak|IND|2597"),
+  "rapid-women": S("GM|Dronavalli, Harika|IND|2449;GM|Koneru, Humpy|IND|2431;GM|Vaishali, Rameshbabu|IND|2391;IM|Vantika, Agrawal|IND|2318"),
+  "blitz-open": S("GM|Erigaisi, Arjun|IND|2788;GM|Nihal, Sarin|IND|2721;GM|Praggnanandhaa, R|IND|2692;GM|Sadhwani, Raunak|IND|2678"),
+  "blitz-women": S("GM|Koneru, Humpy|IND|2386;GM|Vaishali, Rameshbabu|IND|2359;GM|Dronavalli, Harika|IND|2355;IM|Vantika, Agrawal|IND|2330")
+};
+/* Play days (UTC). Every day starts 14:00 in Istanbul = 11:00 UTC; end times are approximate. */
+const DAYS = [
+  {d: "2026-12-26", s: "2026-12-26T11:00:00Z", e: "2026-12-26T17:30:00Z", sec: "rapid", what: "Rapid day 1 · Open rounds 1–5 · Women rounds 1–4"},
+  {d: "2026-12-27", s: "2026-12-27T11:00:00Z", e: "2026-12-27T16:30:00Z", sec: "rapid", what: "Rapid day 2 · Open rounds 6–9 · Women rounds 5–8"},
+  {d: "2026-12-28", s: "2026-12-28T11:00:00Z", e: "2026-12-28T17:45:00Z", sec: "rapid", what: "Rapid day 3 · Open rounds 10–13 · Women rounds 9–11 · Playoffs if needed"},
+  {d: "2026-12-29", s: "2026-12-29T11:00:00Z", e: "2026-12-29T17:30:00Z", sec: "blitz", what: "Blitz day 1 · Open rounds 1–13 · Women rounds 1–10"},
+  {d: "2026-12-30", s: "2026-12-30T11:00:00Z", e: "2026-12-30T17:45:00Z", sec: "blitz", what: "Blitz day 2 · Open rounds 14–19 · Women rounds 11–15 · Semi-finals and finals"}
+];
+const hm = (d) => d.toLocaleTimeString([], {hour: "numeric", minute: "2-digit"});
+const zone = (d) => (d.toLocaleTimeString([], {timeZoneName: "short"}).split(" ").pop() || "");
+const dlabel = (d) => d.toLocaleDateString([], {weekday: "short", month: "short", day: "numeric"});
+let D = null, cur = Date.now() > Date.parse("2026-12-28T17:45:00Z") ? "blitz-open" : "rapid-open";
+const sec = (k) => (D && D.sections && D.sections[k]) || null;
+const started = (s) => s && s.complete > 0;
+const ISO = {NOR:"NO",KAZ:"KZ",IND:"IN",USA:"US",CHN:"CN",UZB:"UZ",FRA:"FR",POL:"PL",SRB:"RS",UKR:"UA",SUI:"CH",GRE:"GR",GEO:"GE",BUL:"BG",NED:"NL",IRI:"IR",ARM:"AM",GER:"DE",ESP:"ES",TUR:"TR",AZE:"AZ",HUN:"HU",VIE:"VN",ROU:"RO",CZE:"CZ",ISR:"IL",ITA:"IT",CAN:"CA",BRA:"BR",ARG:"AR",PER:"PE",MGL:"MN",EGY:"EG",ROM:"RO",SWE:"SE",DEN:"DK",NZL:"NZ",AUS:"AU",PHI:"PH",INA:"ID",BAN:"BD",SGP:"SG",KGZ:"KG",LTU:"LT",LAT:"LV",EST:"EE",SLO:"SI",CRO:"HR",AUT:"AT",BEL:"BE",POR:"PT",IRL:"IE",QAT:"QA",UAE:"AE",KOR:"KR",JPN:"JP",MEX:"MX",CUB:"CU",COL:"CO",CHI:"CL"};
+const flag = (f) => ISO[f] ? String.fromCodePoint(...[...ISO[f]].map((c) => 127397 + c.charCodeAt(0))) + " " : "";
+const fedTag = (f) => f ? '<span class="fed">' + flag(f) + esc(f) + "</span>" : "";
+const SEEDNO = {"rapid-open": {"Erigaisi, Arjun": 2, "Praggnanandhaa, R": 4, "Nihal, Sarin": 6, "Aravindh, Chithambaram Vr.": 35, "Sadhwani, Raunak": 45, "Pranav, V": 47},
+  "rapid-women": {"Dronavalli, Harika": 4, "Koneru, Humpy": 7, "Vaishali, Rameshbabu": 18, "Vantika, Agrawal": 40, "Savitha, Shri B": 46},
+  "blitz-open": {"Erigaisi, Arjun": 2, "Nihal, Sarin": 9, "Praggnanandhaa, R": 19, "Sadhwani, Raunak": 21, "Pranesh, M": 55},
+  "blitz-women": {"Koneru, Humpy": 16, "Vaishali, Rameshbabu": 23, "Dronavalli, Harika": 25, "Vantika, Agrawal": 33}};
+
+/* ---- event switch (Istanbul / Geneva) ---- */
+const wrap = $("wrap");
+const setEv = (ev) => {
+  wrap.dataset.ev = ev;
+  document.querySelectorAll(".evnav button").forEach((b) => b.setAttribute("aria-selected", b.dataset.ev === ev));
+  document.title = ev === "ist" ? "Four Crowns in Istanbul · World Rapid & Blitz 2026 · Race to 7½" : "Race to 7½ · World Chess Championship 2026";
+};
+document.querySelectorAll(".evnav button").forEach((b) => b.addEventListener("click", () => { setEv(b.dataset.ev); if (b.dataset.ev === "gen" && wrap.dataset.focus) $("fback").click(); }));
+document.querySelectorAll("[data-door]").forEach((b) => b.addEventListener("click", () => setEv("gen")));
+const evFromHash = () => { const h = (location.hash || "").slice(1); setEv(["geneva", "clocks", "opening", "board", "paths", "h2h"].includes(h) ? "gen" : "ist"); };
+window.addEventListener("hashchange", evFromHash);
+evFromHash();
+
+/* ---- crowns ---- */
+const fedOf = (s, name) => { const r = s && s.top && s.top.find((x) => x.name === name); return r ? r.fed : ""; };
+const leaderText = (k) => { /* [small line, name, fed] */
+  const s = sec(k), info = SECS.find((x) => x.k === k);
+  if (!started(s)) return ["", info.champ, info.cf];
+  const ko = s.knockout && s.knockout.find((m) => m.stage === "Final");
+  if (ko && !ko.live && ko.games && ko.pa !== ko.pb) { const w = ko.pa > ko.pb ? ko.a : ko.b; return ["World champion", w, fedOf(s, w)]; }
+  const top = s.top || [], joint = top.filter((r) => r.pts === top[0].pts), done = s.complete >= s.rounds;
+  const nLead = (s.race && s.race.leaders) || joint.length;
+  if (s.knockout && done) return ["In the semi-finals", top.slice(0, 4).map((r) => r.name.split(",")[0]).join(", "), ""];
+  if (done) return nLead === 1 ? ["World champion", top[0].name, top[0].fed] : ["Playoff for gold", joint.map((r) => r.name.split(",")[0]).join(" vs "), ""];
+  return nLead === 1 ? [pts(top[0].pts) + " pts", top[0].name, top[0].fed] : [pts(top[0].pts) + " pts each", nLead + " players tied", ""];
+};
+const drawCrowns = () => {
+  const any = SECS.some((x) => started(sec(x.k)));
+  $("crLab").textContent = any ? "Leaders now" : "Defending champions";
+  $("crowns").innerHTML = SECS.map((x) => { const [lab, who, fed] = leaderText(x.k);
+    return '<button type="button" class="crown" data-k="' + x.k + '"><span class="t">' + esc(x.t) + '</span><span class="w">' + esc(who) + fedTag(fed) + "</span>" + (lab ? '<span class="d">' + esc(lab) + "</span>" : "") + "</button>"; }).join("");
+  document.querySelectorAll(".crown").forEach((b) => b.addEventListener("click", () => { cur = b.dataset.k; drawSec(); $("istBoard").scrollIntoView({behavior: "smooth"}); }));
+};
+
+/* ---- countdown / live box ---- */
+let cdTimer = null;
+const drawNext = () => {
+  const now = Date.now(), day = DAYS.find((x) => now < Date.parse(x.e));
+  const live = day && now >= Date.parse(day.s);
+  $("istWatch").hidden = !live; $("evLive").hidden = !live;
+  if (!day) { $("istNextLab").textContent = "🏆 All done"; $("istNext").innerHTML = '<div class="big">All four world titles are decided.</div>'; return; }
+  const st = new Date(day.s);
+  if (live) {
+    $("istNextLab").innerHTML = '<span style="color:#FF5A5A">●</span> Live now';
+    $("istNext").innerHTML = '<div class="big">' + esc(day.what.split(" · ")[0]) + '</div><div class="meta">' + esc(day.what.split(" · ").slice(1).join(" · ")) + '<br>Standings below refresh every few minutes during play.</div>';
+    return;
+  }
+  $("istNextLab").textContent = "⏳ " + (DAYS.indexOf(day) === 0 ? "Play starts in…" : "Next day's play in…");
+  $("istNext").innerHTML = '<div class="big">' + esc(day.what.split(" · ")[0]) + '</div><div class="meta">' + esc(day.what.split(" · ").slice(1).join(" · ")) + "<br>Starts " + esc(dlabel(st) + " " + hm(st) + " " + zone(st)) + " · your local time</div>" +
+    '<div class="cd" id="istCd"><div><b>00</b><span>days</span></div><div><b>00</b><span>hrs</span></div><div><b>00</b><span>min</span></div><div><b>00</b><span>sec</span></div></div>';
+  const cells = [...document.querySelectorAll("#istCd b")];
+  const tick = () => { const ms = st - Date.now(); if (ms <= 0) { clearInterval(cdTimer); drawNext(); return; }
+    [Math.floor(ms / 864e5), Math.floor(ms / 36e5) % 24, Math.floor(ms / 6e4) % 60, Math.floor(ms / 1e3) % 60].forEach((v, i) => { cells[i].textContent = String(v).padStart(2, "0"); }); };
+  clearInterval(cdTimer); tick(); cdTimer = setInterval(tick, 1000);
+};
+
+/* ---- leaderboard, race, story of the day (follow the selected title) ---- */
+const drawSec = () => {
+  const s = sec(cur), info = SECS.find((x) => x.k === cur);
+  $("secTabs").innerHTML = SECS.map((x) => '<button class="tab" role="tab" data-k="' + x.k + '" aria-selected="' + (x.k === cur) + '">' + x.t.split(" · ").map((w, i) => '<span class="w' + i + '">' + esc(w) + "</span>").join(" ") + "</button>").join("");
+  document.querySelectorAll("#secTabs .tab").forEach((b) => b.addEventListener("click", () => { cur = b.dataset.k; drawSec(); }));
+  const on = started(s);
+  const rows = on ? s.top : SEEDS[cur];
+  $("lbStat").innerHTML = on ? "After round <b>" + s.complete + "</b> of " + s.rounds + (s.inPlay && s.inPlay > s.complete ? " · round <b>" + s.inPlay + "</b> in play" : "") + " · " + s.players + " players"
+    : "No games yet. These are the <b>top seeds by rating</b>; live points appear here once round 1 is played.";
+  $("lbTable").innerHTML = "<thead><tr><th>#</th><th>Player</th><th class=\"n" + (on ? " hide" : "") + "\">Rating</th>" + (on ? '<th class="n">Pts</th><th class="n hide">W–D–L</th>' : "") + "</tr></thead><tbody>" +
+    rows.map((r, i) => '<tr class="' + (r.fed === "IND" ? "in" : "") + '"><td class="rk">' + (on ? (rows.filter((x) => x.rank === r.rank).length > 1 ? "=" : "") + r.rank : i + 1) + '</td><td>' + (r.title ? '<span class="tt">' + esc(r.title) + "</span>" : "") + esc(r.name) + fedTag(r.fed) +
+      '</td><td class="n' + (on ? " hide" : "") + '">' + (r.rating || "") + "</td>" + (on ? '<td class="pts">' + pts(r.pts) + '</td><td class="n hide">' + r.w + "–" + r.d + "–" + r.l + "</td>" : "") + "</tr>").join("") + "</tbody>";
+  const ko = s && s.knockout && s.knockout.length ? s.knockout : null;
+  $("koBox").hidden = !ko;
+  if (ko) $("koBox").innerHTML = '<div style="border:0;background:none;padding:0"><b>Knockout stage</b></div>' + ko.map((m) => "<div><span><b>" + esc(m.stage) + "</b> · " + esc(m.a) + " vs " + esc(m.b) + "</span><span><b>" + pts(m.pa) + "–" + pts(m.pb) + "</b>" + (m.live ? " · live" : "") + "</span></div>").join("");
+
+  /* who can still win: one short line */
+  let rl = "";
+  if (on && s.complete < s.rounds) {
+    const r = s.race;
+    rl = cur.startsWith("blitz") ? "<b>Top four</b> after round " + s.rounds + " reach the semi-finals. " + r.inTop4 + " players can still get there, with " + r.left + " rounds left."
+      : "<b>Who can still win:</b> " + (r.inRaceCount <= 6 ? r.inRace.map((x) => esc(x.name.split(",")[0])).join(", ") : r.inRaceCount + " players") + ", with " + r.left + " rounds left.";
+  }
+  $("raceLine").innerHTML = rl; $("raceLine").hidden = !rl;
+
+  /* story of the day */
+  $("dayLab").textContent = info.t;
+  const u = s && s.upset;
+  $("upsetBody").innerHTML = u ? '<div class="what"><b>' + esc(u.result === "1-0" ? u.white : u.black) + "</b> (" + (u.result === "1-0" ? u.whiteElo : u.blackElo) + ") beat <b>" + esc(u.result === "1-0" ? u.black : u.white) + "</b> (" + (u.result === "1-0" ? u.blackElo : u.whiteElo) + ") in round " + u.round + ", a " + u.gap + "-point upset" + (u.opening ? " in the " + esc(u.opening) : "") + (u.moves ? ", " + u.moves + " moves" : "") + ".</div>" + clockBars(u, info.base) +
+    (u.url ? '<div class="wbtn" style="justify-content:flex-start;margin-top:10px"><a href="' + esc(u.url) + '" target="_blank" rel="noopener">Replay on Lichess</a></div>' : "")
+    : '<div class="what">After each day of play, the biggest upset appears here with its clock story.</div>';
+};
+const chips = (list, n) => '<div class="chips">' + (list || []).map((r) => '<span class="' + (r.fed === "IND" ? "in" : "") + '">' + esc(r.name) + " <b>" + pts(r.pts) + "</b></span>").join("") + (n > (list || []).length ? "<span>+" + (n - list.length) + " more</span>" : "") + "</div>";
+const fmtT = (s) => s == null ? "–" : Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+const clockBars = (u, base) => {
+  if (!u.clock || u.clock.length < 2) return "";
+  const pick = [u.clock[Math.floor((u.clock.length - 1) / 2)], u.clock[u.clock.length - 1]];
+  return '<div class="kmh">Clock story</div>' + pick.map(([m, w, b]) => '<div class="when" style="margin-top:8px">After move ' + m + "</div>" +
+    [["White", w, u.white], ["Black", b, u.black]].map(([side, t, nm]) => '<div class="crow"><div class="nm">' + esc(nm.split(",")[0]) + '</div><div class="bar"><div class="fill" style="width:' + Math.min(100, Math.round(100 * (t || 0) / base)) + "%;background:" + (side === "White" ? "#F3DDA0" : "#5DB8FF") + '"></div></div><div class="tm">' + fmtT(t) + "</div></div>").join("")).join("");
+};
+
+/* ---- Indians to watch ---- */
+const drawInd = () => {
+  $("indBody").innerHTML = SECS.map((x) => { const s = sec(x.k), on = started(s) && s.indians && s.indians.length;
+    const list = (on ? s.indians : IND_SEEDS[x.k]).slice(0, 3);
+    return '<div class="cstep"><h3>' + esc(x.t) + "</h3><ol>" + list.map((r) => { const sd = SEEDNO[x.k][r.name];
+      return "<li><span>" + esc(r.name) + (sd ? '<span class="sd">(' + sd + ")</span>" : "") + "</span><span>" + (on ? pts(r.pts) + " pts" : r.rating) + "</span></li>"; }).join("") + "</ol></div>"; }).join("");
+};
+
+/* ---- schedule ---- */
+const drawSched = () => {
+  const t0 = new Date(DAYS[0].s); $("istZone").textContent = "your local time (" + zone(t0) + ")";
+  const today = new Date().toDateString();
+  $("schedBody").innerHTML = DAYS.map((x) => { const st = new Date(x.s); return '<tr class="' + (st.toDateString() === today ? "today" : "") + '"><td>' + esc(dlabel(st)) + "<br>" + esc(hm(st)) + "</td><td>" + esc(x.what) + "</td></tr>"; }).join("");
+};
+
+const drawAll = () => { drawCrowns(); drawSec(); drawInd(); drawNext(); drawSched();
+  $("istUpd").innerHTML = D && D.updated ? "Results updated " + esc(dlabel(new Date(D.updated)) + ", " + hm(new Date(D.updated))) + ' · from the <a href="' + esc(D.sourceUrl) + '" target="_blank" rel="noopener" style="color:#F6DC94">Lichess broadcast</a> of the official boards' : "Live results start with round 1 on Dec 26."; };
+const load = async () => {
+  for (const url of [DATA_URL + "?t=" + Math.floor(Date.now() / 6e4)]) {
+    try { const r = await fetch(url, {cache: "no-store"}); if (r.ok) { D = await r.json(); break; } } catch (e) {}
+  }
+  drawAll();
+};
+drawAll(); load();
+setInterval(() => { const now = Date.now(); if (document.visibilityState === "visible" && DAYS.some((x) => now > Date.parse(x.s) - 36e5 && now < Date.parse(x.e) + 36e5)) load(); }, 120000);
 }
 </script>
 <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); }); }</script>
