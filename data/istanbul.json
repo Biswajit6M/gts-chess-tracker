@@ -265,7 +265,8 @@
      }
     ],
     "inRaceCount": 220,
-    "inTop4": 220
+    "inTop4": 220,
+    "leaders": 14
    },
    "day": "2026-12-26",
    "upset": {
@@ -578,7 +579,8 @@
      }
     ],
     "inRaceCount": 150,
-    "inTop4": 150
+    "inTop4": 150,
+    "leaders": 10
    },
    "day": "2026-12-26",
    "upset": {
@@ -861,7 +863,8 @@
      }
     ],
     "inRaceCount": 6,
-    "inTop4": 6
+    "inTop4": 6,
+    "leaders": 6
    },
    "day": "2026-12-26",
    "upset": {
