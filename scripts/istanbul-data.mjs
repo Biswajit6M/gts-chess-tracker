@@ -41,8 +41,10 @@ function parsePgn(text) {
     for (const m of chunk.matchAll(/^\[(\w+) "((?:[^"\\]|\\.)*)"\]/gm)) tags[m[1]] = m[2].replace(/\\"/g, '"');
     if (!tags.White) continue;
     const moves = chunk.replace(/^\[.*\]$/gm, "");
+    const bare = moves.replace(/\{[^}]*\}/g, "");
+    const nmoves = Math.max(0, ...[...bare.matchAll(/(\d+)\.(?!\.)/g)].map((m) => +m[1]));
     const clk = [...moves.matchAll(/\[%clk (\d+):(\d+):(\d+(?:\.\d+)?)\]/g)].map((m) => +m[1] * 3600 + +m[2] * 60 + Math.round(+m[3]));
-    games.push({ tags, clk });
+    games.push({ tags, clk, nmoves });
   }
   return games;
 }
@@ -115,8 +117,12 @@ function build(s, games, players) {
     W.pts += res[0]; B.pts += res[1]; W.games++; B.games++;
     if (res[0] === 1) { W.w++; B.l++; } else if (res[0] === 0) { W.l++; B.w++; } else { W.d++; B.d++; }
   }
-  let complete = 0;
-  for (let r = 1; r <= maxRound; r++) { if (unfinishedRounds.has(r)) break; complete = r; }
+  // A round counts as complete when all its games are finished, or when a later round already has results
+  // (a broadcast board sometimes stays "*" after the game ended).
+  const finRounds = games.filter((g) => FINISHED[g.tags.Result]).map((g) => roundNo(g.tags));
+  const lastFin = finRounds.length ? Math.max(...finRounds) : 0;
+  const complete = unfinishedRounds.has(lastFin) ? lastFin - 1 : lastFin;
+  if (!live || maxRound <= complete) maxRound = complete;
   const rows = Object.values(table).sort((a, b) => b.pts - a.pts || b.rating - a.rating || a.name.localeCompare(b.name));
   // shared rank for equal points (official order uses tiebreaks)
   let rank = 0, prev = null;
@@ -137,21 +143,21 @@ function build(s, games, players) {
   let upset = null;
   for (const g of dayGames) {
     const t = g.tags, we = +t.WhiteElo || 0, be = +t.BlackElo || 0;
-    if (!we || !be || t.Result === "1/2-1/2") continue;
+    if (!we || !be || t.Result === "1/2-1/2" || g.nmoves < 15) continue; // skip forfeits and very short games
     const winW = t.Result === "1-0", gap = winW ? be - we : we - be;
     if (gap > 0 && (!upset || gap > upset.gap)) upset = { gap, g };
   }
   const gameCard = (g, gap) => g && {
     round: roundNo(g.tags), white: g.tags.White, black: g.tags.Black, whiteElo: +g.tags.WhiteElo || null, blackElo: +g.tags.BlackElo || null,
     result: g.tags.Result, gap: gap || null, opening: opName(g.tags.Opening) || null, eco: g.tags.ECO || null,
-    moves: Math.ceil(g.clk.length / 2) || null, url: /^https:\/\/lichess\.org\//.test(g.tags.GameURL || "") ? g.tags.GameURL : null,
+    moves: g.nmoves || null, url: /^https:\/\/lichess\.org\//.test(g.tags.GameURL || "") ? g.tags.GameURL : null,
     clock: clockStory(g)
   };
   const ops = {};
   for (const g of dayGames) { const o = opName(g.tags.Opening); if (o) ops[o] = (ops[o] || 0) + 1; }
   const opTop = Object.entries(ops).sort((a, b) => b[1] - a[1])[0];
   return {
-    label: s.label, rounds: s.rounds, complete, inPlay: live ? maxRound : null, players: rows.length,
+    label: s.label, rounds: s.rounds, complete, inPlay: maxRound > complete ? maxRound : null, players: rows.length,
     top, indians: ind, race: { left, lead, fourth, inRace: inRace.slice(0, 12), inRaceCount: inRace.length, inTop4 },
     day: lastDay, upset: upset ? gameCard(upset.g, upset.gap) : null,
     opening: opTop ? { name: opTop[0], games: opTop[1], of: dayGames.length } : null
