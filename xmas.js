@@ -42,23 +42,30 @@
   }
 
   function addHat() {
-    var el = document.querySelector(hatSel);
-    if (!el || el.closest(".gts-hatwrap")) return;
+    var list = document.querySelectorAll(hatSel), el = null;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].getClientRects().length && list[i].getBoundingClientRect().width > 0) { el = list[i]; break; }
+    }
+    if (!el || el.closest(".gts-hatwrap") || el.querySelector(".gts-hat")) return;
+    var isText = !/^(IMG|SVG|svg|CANVAS|PICTURE)$/.test(el.tagName);
+    if (isText) {
+      // heading: hang the hat on the first letter without moving the text
+      var fs = parseFloat(getComputedStyle(el).fontSize) || 32;
+      var tw = Math.max(18, Math.min(40, Math.round(fs * 0.7)));
+      var a = document.createElement("span");
+      a.setAttribute("aria-hidden", "true");
+      a.style.cssText = "position:relative;display:inline-block;width:0;height:0;vertical-align:top";
+      a.innerHTML = hatSvg(tw);
+      var th = a.firstChild;
+      th.style.left = -Math.round(tw * 0.38) + "px";
+      th.style.top = -Math.round(tw * 0.42) + "px";
+      el.insertBefore(a, el.firstChild);
+      return;
+    }
     var r = el.getBoundingClientRect();
     var w = Math.max(16, Math.min(34, Math.round((r.height || 32) * 0.72)));
     var wrap = document.createElement("span");
     wrap.className = "gts-hatwrap";
-    var isText = !/^(IMG|SVG|svg|CANVAS|PICTURE)$/.test(el.tagName);
-    if (isText) {
-      // text heading: sit the hat on its top-left corner without moving the text
-      var pos = getComputedStyle(el).position;
-      if (pos === "static") el.style.position = "relative";
-      el.insertAdjacentHTML("afterbegin", hatSvg(w));
-      var h = el.firstChild;
-      h.style.left = -Math.round(w * 0.35) + "px";
-      h.style.top = -Math.round(w * 0.55) + "px";
-      return;
-    }
     el.parentNode.insertBefore(wrap, el);
     wrap.appendChild(el);
     wrap.insertAdjacentHTML("beforeend", hatSvg(w));
