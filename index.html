@@ -1092,9 +1092,9 @@ const drawSec = () => {
   const rows = on ? s.top : SEEDS[cur];
   $("lbStat").innerHTML = on ? "After round <b>" + s.complete + "</b> of " + s.rounds + (s.inPlay && s.inPlay > s.complete ? " · round <b>" + s.inPlay + "</b> in play" : "") + " · " + s.players + " players"
     : "No games yet. These are the <b>top seeds by rating</b>; live points appear here once round 1 is played.";
-  $("lbTable").innerHTML = "<thead><tr><th>#</th><th>Player</th><th class=\"n hide\">Rating</th>" + (on ? '<th class="n">Pts</th><th class="n hide">W–D–L</th>' : "") + "</tr></thead><tbody>" +
+  $("lbTable").innerHTML = "<thead><tr><th>#</th><th>Player</th><th class=\"n" + (on ? " hide" : "") + "\">Rating</th>" + (on ? '<th class="n">Pts</th><th class="n hide">W–D–L</th>' : "") + "</tr></thead><tbody>" +
     rows.map((r, i) => '<tr class="' + (r.fed === "IND" ? "in" : "") + '"><td class="rk">' + (on ? (rows.filter((x) => x.rank === r.rank).length > 1 ? "=" : "") + r.rank : i + 1) + '</td><td>' + (r.title ? '<span class="tt">' + esc(r.title) + "</span>" : "") + esc(r.name) + fedTag(r.fed) +
-      '</td><td class="n hide">' + (r.rating || "") + "</td>" + (on ? '<td class="pts">' + pts(r.pts) + '</td><td class="n hide">' + r.w + "–" + r.d + "–" + r.l + "</td>" : "") + "</tr>").join("") + "</tbody>";
+      '</td><td class="n' + (on ? " hide" : "") + '">' + (r.rating || "") + "</td>" + (on ? '<td class="pts">' + pts(r.pts) + '</td><td class="n hide">' + r.w + "–" + r.d + "–" + r.l + "</td>" : "") + "</tr>").join("") + "</tbody>";
   const ko = s && s.knockout && s.knockout.length ? s.knockout : null;
   $("koBox").hidden = !ko;
   if (ko) $("koBox").innerHTML = '<div style="border:0;background:none;padding:0"><b>Knockout stage</b></div>' + ko.map((m) => "<div><span><b>" + esc(m.stage) + "</b> · " + esc(m.a) + " vs " + esc(m.b) + "</span><span><b>" + pts(m.pa) + "–" + pts(m.pb) + "</b>" + (m.live ? " · live" : "") + "</span></div>").join("");
