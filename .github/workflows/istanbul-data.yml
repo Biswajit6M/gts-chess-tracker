@@ -33,11 +33,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Self-test on last year's broadcast
+      - name: Self-test on a finished broadcast
         if: github.event_name == 'push'
         continue-on-error: true
         env:
-          ISTANBUL_TEST: "World Rapid Championships 2025"
+          ISTANBUL_TEST: "pYWxUzLr"
         run: node src/scripts/istanbul-data.mjs /dev/null
       - name: Build results file
         run: mkdir -p out/data && node src/scripts/istanbul-data.mjs out/data/istanbul.json

@@ -54,7 +54,7 @@ const IND_NAMES = new Set(["Erigaisi, Arjun","Praggnanandhaa, R","Nihal, Sarin",
 const opName = (o) => (o || "").split(":")[0].trim();
 
 async function getPlayers(id) {
-  for (const path of [id + "/players", "https://lichess.org/broadcast/" + id + "/players"]) {
+  for (const path of ["https://lichess.org/broadcast/" + id + "/players", id + "/players"]) {
     try { const p = await get(path); if (Array.isArray(p)) return p; } catch (e) { console.log(id, "players:", e.message); }
   }
   return [];
@@ -174,13 +174,9 @@ function knockout(games) {
   return list.map((x) => { const fin = seen.has(x.a) && seen.has(x.b); seen.add(x.a); seen.add(x.b); return { stage: fin ? "Final" : "Semi-final", ...x }; });
 }
 
-// ---------- self-test on a finished event (run with ISTANBUL_TEST="search words") ----------
+// ---------- self-test on a finished event (run with ISTANBUL_TEST=<lichess tour id>) ----------
 if (process.env.ISTANBUL_TEST) {
-  const res = await get("search?q=" + encodeURIComponent(process.env.ISTANBUL_TEST));
-  const tours = (res.currentPageResults || []).map((x) => x.tour || x);
-  console.log("Search:", tours.slice(0, 6).map((t) => t.id + " " + t.name).join(" | "));
-  const t = tours.find((x) => /women/i.test(x.name)) || tours[0];
-  if (!t) process.exit(0);
+  const t = { id: process.env.ISTANBUL_TEST, name: "test tour" };
   const games = parsePgn(await get(t.id + ".pgn", "pgn")), players = await getPlayers(t.id);
   console.log("Test tour", t.id, t.name, "games", games.length, "players", players.length, "sample player", JSON.stringify(players[0] || {}));
   console.log("Sample tags", JSON.stringify(games[0] && games[0].tags), "clk", games[0] && games[0].clk.length);
