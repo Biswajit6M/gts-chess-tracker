@@ -17,6 +17,7 @@
     "left": 13,
     "lead": 0,
     "fourth": 0,
+    "leaders": 0,
     "inRace": [],
     "inRaceCount": 0,
     "inTop4": 0
@@ -37,6 +38,7 @@
     "left": 11,
     "lead": 0,
     "fourth": 0,
+    "leaders": 0,
     "inRace": [],
     "inRaceCount": 0,
     "inTop4": 0
@@ -57,6 +59,7 @@
     "left": 19,
     "lead": 0,
     "fourth": 0,
+    "leaders": 0,
     "inRace": [],
     "inRaceCount": 0,
     "inTop4": 0
@@ -78,6 +81,7 @@
     "left": 15,
     "lead": 0,
     "fourth": 0,
+    "leaders": 0,
     "inRace": [],
     "inRaceCount": 0,
     "inTop4": 0
@@ -88,5 +92,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-25T07:05:52.721Z"
+ "updated": "2026-12-25T07:17:25.066Z"
 }
