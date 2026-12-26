@@ -390,7 +390,7 @@
    "label": "Rapid · Women",
    "rounds": 11,
    "complete": 3,
-   "inPlay": null,
+   "inPlay": 4,
    "players": 150,
    "top": [
     {
@@ -797,5 +797,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T15:31:57.387Z"
+ "updated": "2026-12-26T15:41:28.534Z"
 }
