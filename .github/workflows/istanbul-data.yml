@@ -53,10 +53,10 @@ jobs:
           git -C out config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           bash src/scripts/istanbul-loop.sh
       - name: Build results file
-        if: github.event.inputs.loop != 'true'
+        if: github.event_name != 'push' && github.event.inputs.loop != 'true'
         run: mkdir -p out/data && node src/scripts/istanbul-data.mjs out/data/istanbul.json
       - name: Save if changed
-        if: github.event.inputs.loop != 'true'
+        if: github.event_name != 'push' && github.event.inputs.loop != 'true'
         working-directory: out
         run: |
           git config user.name "gts-data-bot"
