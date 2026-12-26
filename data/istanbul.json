@@ -65,6 +65,19 @@
      "rank": 1
     },
     {
+     "name": "Bu, Xiangzhi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2581,
+     "fideId": 8601445,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -75,7 +88,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Ponomariov, Ruslan",
@@ -88,7 +101,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Murzin, Volodar",
@@ -101,7 +114,20 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 5
+     "rank": 6
+    },
+    {
+     "name": "Shimanov, Aleksandr",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2589,
+     "fideId": 4198603,
+     "pts": 3.5,
+     "games": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "rank": 6
     },
     {
      "name": "Suleymanli, Aydin",
@@ -114,33 +140,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Livaic, Leon",
-     "title": "GM",
-     "fed": "CRO",
-     "rating": 2528,
-     "fideId": 14531534,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Ansat, Aldiyar",
-     "title": "GM",
-     "fed": "KAZ",
-     "rating": 2484,
-     "fideId": 13715658,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 5
+     "rank": 6
     }
    ],
    "indians": [
@@ -168,7 +168,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Praggnanandhaa, R",
@@ -181,7 +181,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Nihal, Sarin",
@@ -194,7 +194,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Sadhwani, Raunak",
@@ -207,7 +207,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Pranesh M",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Bharath Subramaniyam H",
@@ -246,14 +246,14 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 11
+     "rank": 14
     }
    ],
    "race": {
     "left": 9,
     "lead": 4,
     "fourth": 4,
-    "leaders": 4,
+    "leaders": 5,
     "inRace": [
      {
       "name": "Caruana, Fabiano",
@@ -276,6 +276,11 @@
       "fed": "IND"
      },
      {
+      "name": "Bu, Xiangzhi",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
       "name": "Carlsen, Magnus",
       "pts": 3.5,
       "fed": "NOR"
@@ -291,6 +296,11 @@
       "fed": "FID"
      },
      {
+      "name": "Shimanov, Aleksandr",
+      "pts": 3.5,
+      "fed": "RUS"
+     },
+     {
       "name": "Suleymanli, Aydin",
       "pts": 3.5,
       "fed": "AZE"
@@ -304,16 +314,6 @@
       "name": "Ansat, Aldiyar",
       "pts": 3.5,
       "fed": "KAZ"
-     },
-     {
-      "name": "Erigaisi, Arjun",
-      "pts": 3,
-      "fed": "IND"
-     },
-     {
-      "name": "Praggnanandhaa, R",
-      "pts": 3,
-      "fed": "IND"
      }
     ],
     "inRaceCount": 228,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 95,
-    "of": 458
+    "games": 98,
+    "of": 465
    },
    "recap": {
     "day": "2026-12-26",
@@ -943,5 +943,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T17:50:25.633Z"
+ "updated": "2026-12-26T18:01:53.499Z"
 }
