@@ -13,6 +13,19 @@
    "players": 228,
    "top": [
     {
+     "name": "Ansat, Aldiyar",
+     "title": "GM",
+     "fed": "KAZ",
+     "rating": 2484,
+     "fideId": 13715658,
+     "pts": 4.5,
+     "games": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Caruana, Fabiano",
      "title": "GM",
      "fed": "USA",
@@ -23,7 +36,20 @@
      "w": 4,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
+    },
+    {
+     "name": "Vachier-Lagrave, Maxime",
+     "title": "GM",
+     "fed": "FRA",
+     "rating": 2695,
+     "fideId": 623539,
+     "pts": 4,
+     "games": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "rank": 2
     },
     {
      "name": "Niemann, Hans Moke",
@@ -36,7 +62,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Sarana, Alexey",
@@ -49,7 +75,7 @@
      "w": 4,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -62,7 +88,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Bu, Xiangzhi",
@@ -75,7 +101,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Carlsen, Magnus",
@@ -88,7 +114,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Ponomariov, Ruslan",
@@ -101,7 +127,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Murzin, Volodar",
@@ -110,37 +136,11 @@
      "rating": 2631,
      "fideId": 44155573,
      "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 6
-    },
-    {
-     "name": "Shimanov, Aleksandr",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2589,
-     "fideId": 4198603,
-     "pts": 3.5,
      "games": 5,
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 6
-    },
-    {
-     "name": "Suleymanli, Aydin",
-     "title": "GM",
-     "fed": "AZE",
-     "rating": 2581,
-     "fideId": 13413937,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 6
+     "rank": 8
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Erigaisi, Arjun",
@@ -168,7 +168,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Praggnanandhaa, R",
@@ -181,7 +181,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Nihal, Sarin",
@@ -194,7 +194,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Sadhwani, Raunak",
@@ -207,7 +207,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Pranesh M",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Bharath Subramaniyam H",
@@ -246,19 +246,29 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
     }
    ],
    "race": {
     "left": 9,
-    "lead": 4,
+    "lead": 4.5,
     "fourth": 4,
-    "leaders": 5,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Ansat, Aldiyar",
+      "pts": 4.5,
+      "fed": "KAZ"
+     },
      {
       "name": "Caruana, Fabiano",
       "pts": 4,
       "fed": "USA"
+     },
+     {
+      "name": "Vachier-Lagrave, Maxime",
+      "pts": 4,
+      "fed": "FRA"
      },
      {
       "name": "Niemann, Hans Moke",
@@ -304,16 +314,6 @@
       "name": "Suleymanli, Aydin",
       "pts": 3.5,
       "fed": "AZE"
-     },
-     {
-      "name": "Livaic, Leon",
-      "pts": 3.5,
-      "fed": "CRO"
-     },
-     {
-      "name": "Ansat, Aldiyar",
-      "pts": 3.5,
-      "fed": "KAZ"
      }
     ],
     "inRaceCount": 228,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 98,
-    "of": 465
+    "games": 99,
+    "of": 472
    },
    "recap": {
     "day": "2026-12-26",
@@ -943,5 +943,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:01:53.499Z"
+ "updated": "2026-12-26T18:08:31.661Z"
 }
