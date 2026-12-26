@@ -45,7 +45,19 @@ function parsePgn(text) {
     const bare = moves.replace(/\{[^}]*\}/g, "");
     const nmoves = Math.max(0, ...[...bare.matchAll(/(\d+)\.(?!\.)/g)].map((m) => +m[1]));
     const clk = [...moves.matchAll(/\[%clk (\d+):(\d+):(\d+(?:\.\d+)?)\]/g)].map((m) => +m[1] * 3600 + +m[2] * 60 + Math.round(+m[3]));
-    games.push({ tags, clk, nmoves });
+    // ply-by-ply: SAN, clock after the move, engine eval if the broadcast includes one
+    const plies = [];
+    let num = 1, blk = false;
+    for (const m of moves.matchAll(/\{([^}]*)\}|(\d+)(\.+)|([KQRBNa-hO][^\s{}]*)/g)) {
+      if (m[2]) { num = +m[2]; blk = m[3].length > 1; }
+      else if (m[4] && !/^(1-0|0-1|1\/2-1\/2|\*)$/.test(m[4])) { plies.push({ san: m[4], label: num + (blk ? "..." : ".") + m[4], b: blk }); blk = !blk; if (!blk) num++; }
+      else if (m[1] && plies.length) {
+        const c = m[1].match(/\[%clk (\d+):(\d+):(\d+(?:\.\d+)?)\]/), e = m[1].match(/\[%eval (#?-?[\d.]+)/);
+        if (c) plies[plies.length - 1].clk = +c[1] * 3600 + +c[2] * 60 + Math.round(+c[3]);
+        if (e) plies[plies.length - 1].ev = e[1].startsWith("#") ? (e[1].includes("-") ? -99 : 99) : +e[1];
+      }
+    }
+    games.push({ tags, clk, nmoves, plies });
   }
   return games;
 }
@@ -166,8 +178,44 @@ function build(s, games, players) {
     label: s.label, rounds: s.rounds, complete, inPlay: maxRound > complete ? maxRound : null, players: rows.length,
     top, indians: ind, race: { left, lead, fourth, leaders: rows.filter((r) => r.pts === lead).length, inRace: inRace.slice(0, 12), inRaceCount: inRace.length, inTop4 },
     day: lastDay, upset: upset ? gameCard(upset.g, upset.gap) : null,
-    opening: opTop ? { name: opTop[0], games: opTop[1], of: dayGames.length } : null
+    opening: opTop ? { name: opTop[0], games: opTop[1], of: dayGames.length } : null,
+    recap: recap(s, games, lastDay)
   };
+}
+
+// Daily recap: board 1 of each round on the latest play day, with facts taken only from the game record.
+const fmt = (sec) => Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+function recapFacts(g) {
+  const facts = [], p = g.plies || [], inc = +(String(g.tags.TimeControl || "").split("+")[1] || 0);
+  const res = g.tags.Result;
+  // engine evaluation swing, only when the broadcast carries evals
+  let best = null;
+  for (let i = 1; i < p.length; i++) if (p[i].ev != null && p[i - 1].ev != null) {
+    const d = Math.abs(Math.max(-10, Math.min(10, p[i].ev)) - Math.max(-10, Math.min(10, p[i - 1].ev)));
+    if (!best || d > best.d) best = { d, i };
+  }
+  if (best && best.d >= 2) facts.push({ k: "turn", t: "Turning point: " + p[best.i].label });
+  // longest think (clock drop between a player's own moves, plus increment)
+  let think = null;
+  for (let i = 2; i < p.length; i++) if (p[i].clk != null && p[i - 2].clk != null && p[i].b === p[i - 2].b) {
+    const used = p[i - 2].clk + inc - p[i].clk;
+    if (!think || used > think.used) think = { used, i };
+  }
+  if (think && think.used >= 120) facts.push({ k: "think", t: (p[think.i].b ? g.tags.Black : g.tags.White).split(",")[0] + " thought " + fmt(think.used) + " on " + p[think.i].label });
+  // time scramble at the end
+  const lastW = [...p].reverse().find((x) => !x.b && x.clk != null), lastB = [...p].reverse().find((x) => x.b && x.clk != null);
+  const low = [[lastW, g.tags.White], [lastB, g.tags.Black]].filter(([x]) => x && x.clk < 30).map(([x, n]) => n.split(",")[0] + " had " + x.clk + " s left at the end");
+  if (low.length && res !== "1/2-1/2") facts.push({ k: "clock", t: low[0] });
+  return facts.slice(0, 2).map((f) => f.t);
+}
+function recap(s, games, day) {
+  if (!day) return null;
+  const top = games.filter((g) => g.tour === 0 && FINISHED[g.tags.Result] && dayOf(s, roundNo(g.tags)) === day && +(String(g.tags.Round || "").split(".")[1] || 0) === 1)
+    .sort((a, b) => roundNo(a.tags) - roundNo(b.tags));
+  if (!top.length) return null;
+  return { day, games: top.map((g) => ({ round: roundNo(g.tags), white: g.tags.White, black: g.tags.Black, whiteElo: +g.tags.WhiteElo || null, blackElo: +g.tags.BlackElo || null,
+    result: g.tags.Result, moves: g.nmoves || null, opening: opName(g.tags.Opening) || null,
+    url: /^https:\/\/lichess\.org\//.test(g.tags.GameURL || "") ? g.tags.GameURL : null, facts: recapFacts(g) })) };
 }
 
 function knockout(games) {
@@ -209,8 +257,8 @@ const out = { event: "FIDE World Rapid & Blitz Championships 2026", city: "Istan
 for (const [k, s] of Object.entries(SECTIONS)) {
   try {
     let games = [], players = [];
-    for (const id of ids[k].ids) {
-      games = games.concat(parsePgn(await get(id + ".pgn", "pgn")));
+    for (const [ti, id] of ids[k].ids.entries()) {
+      games = games.concat(parsePgn(await get(id + ".pgn", "pgn")).map((g) => ({ ...g, tour: ti })));
       players = players.concat(await getPlayers(id));
     }
     // merge players seen in more than one board group (open sections are split 1-30 / 31+)
