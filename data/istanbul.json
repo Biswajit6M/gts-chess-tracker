@@ -13,6 +13,32 @@
    "players": 228,
    "top": [
     {
+     "name": "Sahidi, Samir",
+     "title": "IM",
+     "fed": "SVK",
+     "rating": 2564,
+     "fideId": 14936372,
+     "pts": 2.5,
+     "games": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Nogerbek, Kazybek",
+     "title": "GM",
+     "fed": "KAZ",
+     "rating": 2467,
+     "fideId": 13710427,
+     "pts": 2.5,
+     "games": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -23,7 +49,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Erigaisi, Arjun",
@@ -36,7 +62,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Caruana, Fabiano",
@@ -49,7 +75,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Niemann, Hans Moke",
@@ -62,7 +88,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Sarana, Alexey",
@@ -75,7 +101,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Dubov, Daniil",
@@ -88,7 +114,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Lazavik, Denis",
@@ -101,7 +127,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Grandelius, Nils",
@@ -114,33 +140,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Matlakov, Maxim",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2604,
-     "fideId": 4168003,
-     "pts": 2,
-     "games": 3,
-     "w": 1,
-     "d": 2,
-     "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Suleymanli, Aydin",
-     "title": "GM",
-     "fed": "AZE",
-     "rating": 2581,
-     "fideId": 13413937,
-     "pts": 2,
-     "games": 2,
-     "w": 2,
-     "d": 0,
-     "l": 0,
-     "rank": 1
+     "rank": 3
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Pranesh M",
@@ -168,7 +168,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Karthik Venkataraman",
@@ -181,7 +181,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Harshavardhan G B",
@@ -194,7 +194,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Nihal, Sarin",
@@ -251,10 +251,20 @@
    ],
    "race": {
     "left": 11,
-    "lead": 2,
+    "lead": 2.5,
     "fourth": 2,
-    "leaders": 25,
+    "leaders": 2,
     "inRace": [
+     {
+      "name": "Sahidi, Samir",
+      "pts": 2.5,
+      "fed": "SVK"
+     },
+     {
+      "name": "Nogerbek, Kazybek",
+      "pts": 2.5,
+      "fed": "KAZ"
+     },
      {
       "name": "Carlsen, Magnus",
       "pts": 2,
@@ -304,16 +314,6 @@
       "name": "Suleymanli, Aydin",
       "pts": 2,
       "fed": "AZE"
-     },
-     {
-      "name": "Bjerre, Jonas Buhl",
-      "pts": 2,
-      "fed": "DEN"
-     },
-     {
-      "name": "Sahidi, Samir",
-      "pts": 2,
-      "fed": "SVK"
      }
     ],
     "inRaceCount": 228,
@@ -388,7 +388,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 46,
-    "of": 230
+    "of": 231
    }
   },
   "rapid-women": {
@@ -842,5 +842,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T14:26:43.651Z"
+ "updated": "2026-12-26T14:36:03.595Z"
 }
