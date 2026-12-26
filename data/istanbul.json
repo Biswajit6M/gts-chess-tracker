@@ -383,7 +383,71 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 95,
-    "of": 453
+    "of": 455
+   },
+   "recap": {
+    "day": "2026-12-26",
+    "games": [
+     {
+      "round": 1,
+      "white": "Carlsen, Magnus",
+      "black": "Yuffa, Daniil",
+      "whiteElo": 2792,
+      "blackElo": 2514,
+      "result": "1-0",
+      "moves": 22,
+      "opening": "Sicilian Defense",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-1/NlCPBXB4/h1VkqQjt",
+      "facts": [
+       "Turning point: 19...Ba4??",
+       "Yuffa thought 3:39 on 9...Be7"
+      ]
+     },
+     {
+      "round": 2,
+      "white": "Maksimovic, Bojan",
+      "black": "Carlsen, Magnus",
+      "whiteElo": 2547,
+      "blackElo": 2792,
+      "result": "0-1",
+      "moves": 36,
+      "opening": "English Opening",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-2/8KW5CLev/zUNrIuf7",
+      "facts": [
+       "Turning point: 35.Qe2??",
+       "Carlsen thought 2:59 on 13...Nh6?!"
+      ]
+     },
+     {
+      "round": 3,
+      "white": "Carlsen, Magnus",
+      "black": "Pranesh M",
+      "whiteElo": 2792,
+      "blackElo": 2552,
+      "result": "1-0",
+      "moves": 52,
+      "opening": "Queen's Gambit Declined",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-3/Jn7rXaVo/SSXbocXT",
+      "facts": [
+       "Turning point: 42...Bf3?!",
+       "Carlsen thought 2:24 on 19.Nf3"
+      ]
+     },
+     {
+      "round": 4,
+      "white": "Niemann, Hans Moke",
+      "black": "Carlsen, Magnus",
+      "whiteElo": 2694,
+      "blackElo": 2792,
+      "result": "1/2-1/2",
+      "moves": 31,
+      "opening": "Scotch Game",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-4/nY5Oc6z5/eXHDCSxo",
+      "facts": [
+       "Carlsen thought 3:52 on 13...Nxf3+"
+      ]
+     }
+    ]
    }
   },
   "rapid-women": {
@@ -765,6 +829,71 @@
     "name": "Sicilian Defense",
     "games": 65,
     "of": 297
+   },
+   "recap": {
+    "day": "2026-12-26",
+    "games": [
+     {
+      "round": 1,
+      "white": "Gvetadze, Sofio",
+      "black": "Tan, Zhongyi",
+      "whiteElo": 2243,
+      "blackElo": 2502,
+      "result": "0-1",
+      "moves": 35,
+      "opening": "Réti Opening",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-1/0RDeqYKY/SdoTQV7V",
+      "facts": [
+       "Turning point: 31.Nd2?!",
+       "Gvetadze thought 3:25 on 31.Nd2?!"
+      ]
+     },
+     {
+      "round": 2,
+      "white": "Tan, Zhongyi",
+      "black": "Voit, Daria",
+      "whiteElo": 2502,
+      "blackElo": 2284,
+      "result": "1-0",
+      "moves": 35,
+      "opening": "Queen's Gambit Declined",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-2/QIQQDb9B/DCICMywj",
+      "facts": [
+       "Turning point: 31...Nc3??",
+       "Voit thought 4:11 on 22...f5"
+      ]
+     },
+     {
+      "round": 3,
+      "white": "Garifullina, Leya",
+      "black": "Tan, Zhongyi",
+      "whiteElo": 2321,
+      "blackElo": 2502,
+      "result": "0-1",
+      "moves": 73,
+      "opening": "Sicilian Defense",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-3/oZXESHJF/EpL3e5bd",
+      "facts": [
+       "Turning point: 35.Kg2??",
+       "Garifullina thought 4:11 on 23.Ne4"
+      ]
+     },
+     {
+      "round": 4,
+      "white": "Tan, Zhongyi",
+      "black": "Shukhman, Anna",
+      "whiteElo": 2502,
+      "blackElo": 2369,
+      "result": "1-0",
+      "moves": 48,
+      "opening": "Sicilian Defense",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-4/gdjUKCRw/vmTT1jiM",
+      "facts": [
+       "Turning point: 31.Be6??",
+       "Tan thought 3:58 on 19.Nc1?"
+      ]
+     }
+    ]
    }
   },
   "blitz-open": {
@@ -787,6 +916,7 @@
    "day": null,
    "upset": null,
    "opening": null,
+   "recap": null,
    "knockout": []
   },
   "blitz-women": {
@@ -809,8 +939,9 @@
    "day": null,
    "upset": null,
    "opening": null,
+   "recap": null,
    "knockout": []
   }
  },
- "updated": "2026-12-26T16:48:03.666Z"
+ "updated": "2026-12-26T16:50:05.444Z"
 }
