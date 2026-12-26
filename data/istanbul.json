@@ -78,6 +78,19 @@
      "rank": 4
     },
     {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": 25059530,
+     "pts": 4,
+     "games": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "rank": 4
+    },
+    {
      "name": "Caruana, Fabiano",
      "title": "GM",
      "fed": "USA",
@@ -128,19 +141,6 @@
      "d": 2,
      "l": 0,
      "rank": 4
-    },
-    {
-     "name": "Aravindh, Chithambaram VR.",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2612,
-     "fideId": 5072786,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 4
     }
    ],
    "indians": [
@@ -150,6 +150,19 @@
      "fed": "IND",
      "rating": 2741,
      "fideId": 35009192,
+     "pts": 4,
+     "games": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "rank": 4
+    },
+    {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": 25059530,
      "pts": 4,
      "games": 5,
      "w": 4,
@@ -194,7 +207,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Pranav, V",
@@ -207,7 +220,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Pranesh M",
@@ -220,7 +233,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Mitrabha, Guha",
@@ -233,20 +246,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 16
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2728,
-     "fideId": 25059530,
-     "pts": 3,
-     "games": 4,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "rank": 47
+     "rank": 17
     }
    ],
    "race": {
@@ -281,6 +281,11 @@
       "fed": "IND"
      },
      {
+      "name": "Praggnanandhaa, R",
+      "pts": 4,
+      "fed": "IND"
+     },
+     {
       "name": "Caruana, Fabiano",
       "pts": 4,
       "fed": "USA"
@@ -309,11 +314,6 @@
       "name": "Grandelius, Nils",
       "pts": 4,
       "fed": "SWE"
-     },
-     {
-      "name": "Sadhwani, Raunak",
-      "pts": 4,
-      "fed": "IND"
      }
     ],
     "inRaceCount": 228,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 116,
-    "of": 568
+    "games": 117,
+    "of": 569
    },
    "recap": {
     "day": "2026-12-26",
@@ -957,5 +957,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:26:03.243Z"
+ "updated": "2026-12-26T18:30:46.088Z"
 }
