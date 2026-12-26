@@ -236,11 +236,11 @@
      "rank": 11
     },
     {
-     "name": "Harshavardhan G B",
+     "name": "Bharath Subramaniyam H",
      "title": "GM",
      "fed": "IND",
-     "rating": 2315,
-     "fideId": 25059009,
+     "rating": 2475,
+     "fideId": 46634827,
      "pts": 3,
      "games": 4,
      "w": 2,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 92,
-    "of": 439
+    "games": 95,
+    "of": 453
    }
   },
   "rapid-women": {
@@ -614,7 +614,7 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 29
+     "rank": 33
     },
     {
      "name": "Koneru, Humpy",
@@ -627,7 +627,7 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 29
+     "rank": 33
     }
    ],
    "race": {
@@ -763,8 +763,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 63,
-    "of": 287
+    "games": 65,
+    "of": 297
    }
   },
   "blitz-open": {
@@ -812,5 +812,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T16:38:26.125Z"
+ "updated": "2026-12-26T16:48:03.666Z"
 }
