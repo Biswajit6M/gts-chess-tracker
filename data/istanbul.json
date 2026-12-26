@@ -13,6 +13,19 @@
    "players": 228,
    "top": [
     {
+     "name": "Sarana, Alexey",
+     "title": "GM",
+     "fed": "SRB",
+     "rating": 2681,
+     "fideId": 24133795,
+     "pts": 5,
+     "games": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Livaic, Leon",
      "title": "GM",
      "fed": "CRO",
@@ -23,7 +36,7 @@
      "w": 4,
      "d": 1,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Ansat, Aldiyar",
@@ -36,7 +49,7 @@
      "w": 4,
      "d": 1,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Carlsen, Magnus",
@@ -49,7 +62,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Erigaisi, Arjun",
@@ -62,7 +75,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Caruana, Fabiano",
@@ -71,11 +84,11 @@
      "rating": 2701,
      "fideId": 2020009,
      "pts": 4,
-     "games": 4,
+     "games": 5,
      "w": 4,
      "d": 0,
-     "l": 0,
-     "rank": 3
+     "l": 1,
+     "rank": 4
     },
     {
      "name": "Vachier-Lagrave, Maxime",
@@ -88,7 +101,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Niemann, Hans Moke",
@@ -101,20 +114,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 3
-    },
-    {
-     "name": "Sarana, Alexey",
-     "title": "GM",
-     "fed": "SRB",
-     "rating": 2681,
-     "fideId": 24133795,
-     "pts": 4,
-     "games": 4,
-     "w": 4,
-     "d": 0,
-     "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Lazavik, Denis",
@@ -127,7 +127,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -140,7 +140,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 4
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -168,7 +168,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Sadhwani, Raunak",
@@ -181,7 +181,20 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 4
+    },
+    {
+     "name": "Nihal, Sarin",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2712,
+     "fideId": 25092340,
+     "pts": 3.5,
+     "games": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "rank": 16
     },
     {
      "name": "Pranav, V",
@@ -233,28 +246,20 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 44
-    },
-    {
-     "name": "Nihal, Sarin",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2712,
-     "fideId": 25092340,
-     "pts": 3,
-     "games": 4,
-     "w": 2,
-     "d": 2,
-     "l": 0,
-     "rank": 44
+     "rank": 47
     }
    ],
    "race": {
     "left": 9,
-    "lead": 4.5,
+    "lead": 5,
     "fourth": 4,
-    "leaders": 2,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Sarana, Alexey",
+      "pts": 5,
+      "fed": "SRB"
+     },
      {
       "name": "Livaic, Leon",
       "pts": 4.5,
@@ -289,11 +294,6 @@
       "name": "Niemann, Hans Moke",
       "pts": 4,
       "fed": "USA"
-     },
-     {
-      "name": "Sarana, Alexey",
-      "pts": 4,
-      "fed": "SRB"
      },
      {
       "name": "Lazavik, Denis",
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 116,
-    "of": 560
+    "of": 568
    },
    "recap": {
     "day": "2026-12-26",
@@ -957,5 +957,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:21:56.584Z"
+ "updated": "2026-12-26T18:26:03.243Z"
 }
