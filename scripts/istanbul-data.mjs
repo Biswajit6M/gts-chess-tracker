@@ -194,14 +194,17 @@ function recapFacts(g) {
     const d = Math.abs(Math.max(-10, Math.min(10, p[i].ev)) - Math.max(-10, Math.min(10, p[i - 1].ev)));
     if (!best || d > best.d) best = { d, i };
   }
-  if (best && best.d >= 2) facts.push({ k: "turn", t: "Turning point: " + p[best.i].label });
+  if (best && best.d >= 2) {
+    const lab = p[best.i].label, who = (p[best.i].b ? g.tags.Black : g.tags.White).split(",")[0], clean = lab.replace(/[?!]+$/, "");
+    facts.push({ k: "turn", t: /\?\?$/.test(lab) ? who + "'s big mistake: " + clean : /\?$/.test(lab) ? who + "'s mistake: " + clean : "Turning point: " + clean });
+  }
   // longest think (clock drop between a player's own moves, plus increment)
   let think = null;
   for (let i = 2; i < p.length; i++) if (p[i].clk != null && p[i - 2].clk != null && p[i].b === p[i - 2].b) {
     const used = p[i - 2].clk + inc - p[i].clk;
     if (!think || used > think.used) think = { used, i };
   }
-  if (think && think.used >= 120) facts.push({ k: "think", t: (p[think.i].b ? g.tags.Black : g.tags.White).split(",")[0] + " thought " + fmt(think.used) + " on " + p[think.i].label });
+  if (think && think.used >= 120) facts.push({ k: "think", t: (p[think.i].b ? g.tags.Black : g.tags.White).split(",")[0] + " thought " + fmt(think.used) + " on " + p[think.i].label.replace(/[?!]+$/, "") });
   // time scramble at the end
   const lastW = [...p].reverse().find((x) => !x.b && x.clk != null), lastB = [...p].reverse().find((x) => x.b && x.clk != null);
   const low = [[lastW, g.tags.White], [lastB, g.tags.Black]].filter(([x]) => x && x.clk < 30).map(([x, n]) => n.split(",")[0] + " had " + x.clk + " s left at the end");
