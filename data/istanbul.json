@@ -117,24 +117,24 @@
      "rank": 1
     },
     {
+     "name": "Matlakov, Maxim",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2604,
+     "fideId": 4168003,
+     "pts": 2,
+     "games": 3,
+     "w": 1,
+     "d": 2,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Suleymanli, Aydin",
      "title": "GM",
      "fed": "AZE",
      "rating": 2581,
      "fideId": 13413937,
-     "pts": 2,
-     "games": 2,
-     "w": 2,
-     "d": 0,
-     "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Bjerre, Jonas Buhl",
-     "title": "GM",
-     "fed": "DEN",
-     "rating": 2580,
-     "fideId": 1444948,
      "pts": 2,
      "games": 2,
      "w": 2,
@@ -207,7 +207,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -220,7 +220,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Sadhwani, Raunak",
@@ -233,7 +233,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Pranav, V",
@@ -246,14 +246,14 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 24
+     "rank": 26
     }
    ],
    "race": {
     "left": 11,
     "lead": 2,
     "fourth": 2,
-    "leaders": 23,
+    "leaders": 25,
     "inRace": [
      {
       "name": "Carlsen, Magnus",
@@ -296,6 +296,11 @@
       "fed": "SWE"
      },
      {
+      "name": "Matlakov, Maxim",
+      "pts": 2,
+      "fed": "RUS"
+     },
+     {
       "name": "Suleymanli, Aydin",
       "pts": 2,
       "fed": "AZE"
@@ -309,11 +314,6 @@
       "name": "Sahidi, Samir",
       "pts": 2,
       "fed": "SVK"
-     },
-     {
-      "name": "Pranesh M",
-      "pts": 2,
-      "fed": "IND"
      }
     ],
     "inRaceCount": 228,
@@ -388,7 +388,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 46,
-    "of": 228
+    "of": 230
    }
   },
   "rapid-women": {
@@ -842,5 +842,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T14:14:18.036Z"
+ "updated": "2026-12-26T14:26:43.651Z"
 }
