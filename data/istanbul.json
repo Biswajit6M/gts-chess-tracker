@@ -394,8 +394,8 @@
   "rapid-women": {
    "label": "Rapid · Women",
    "rounds": 11,
-   "complete": 1,
-   "inPlay": 2,
+   "complete": 2,
+   "inPlay": null,
    "players": 150,
    "top": [
     {
@@ -593,7 +593,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "Velpula Sarayu",
@@ -606,7 +606,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "Gomes, Mary Ann",
@@ -619,7 +619,7 @@
      "w": 1,
      "d": 0,
      "l": 1,
-     "rank": 47
+     "rank": 48
     },
     {
      "name": "Sahithi Varshini M",
@@ -632,14 +632,14 @@
      "w": 1,
      "d": 0,
      "l": 1,
-     "rank": 47
+     "rank": 48
     }
    ],
    "race": {
-    "left": 10,
+    "left": 9,
     "lead": 2,
     "fourth": 2,
-    "leaders": 26,
+    "leaders": 27,
     "inRace": [
      {
       "name": "Tan, Zhongyi",
@@ -794,7 +794,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 37,
-    "of": 149
+    "of": 150
    }
   },
   "blitz-open": {
@@ -842,5 +842,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T13:47:14.560Z"
+ "updated": "2026-12-26T13:56:10.395Z"
 }
