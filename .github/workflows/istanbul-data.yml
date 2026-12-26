@@ -7,18 +7,23 @@ on:
     - cron: "*/15 11-18 26-30 12 *"
     - cron: "30 20 26-31 12 *"
   workflow_dispatch:
+    inputs:
+      loop:
+        description: "Keep refreshing until the event ends (every 8 min during play)"
+        default: "false"
   push:
     branches: [istanbul]
     paths: ["scripts/istanbul-data.mjs", ".github/workflows/istanbul-data.yml"]
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: istanbul-data
+  group: istanbul-data-${{ github.event.inputs.loop == 'true' && 'loop' || 'once' }}
   cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,9 +44,19 @@ jobs:
         env:
           ISTANBUL_TEST: "top"
         run: node src/scripts/istanbul-data.mjs /dev/null
+      - name: Keep refreshing (loop mode)
+        if: github.event.inputs.loop == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git -C out config user.name "gts-data-bot"
+          git -C out config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash src/scripts/istanbul-loop.sh
       - name: Build results file
+        if: github.event.inputs.loop != 'true'
         run: mkdir -p out/data && node src/scripts/istanbul-data.mjs out/data/istanbul.json
       - name: Save if changed
+        if: github.event.inputs.loop != 'true'
         working-directory: out
         run: |
           git config user.name "gts-data-bot"

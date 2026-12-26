@@ -40,6 +40,7 @@ function parsePgn(text) {
     const tags = {};
     for (const m of chunk.matchAll(/^\[(\w+) "((?:[^"\\]|\\.)*)"\]/gm)) tags[m[1]] = m[2].replace(/\\"/g, '"');
     if (!tags.White) continue;
+    tags.White = fixName(tags.White); tags.Black = fixName(tags.Black);
     const moves = chunk.replace(/^\[.*\]$/gm, "");
     const bare = moves.replace(/\{[^}]*\}/g, "");
     const nmoves = Math.max(0, ...[...bare.matchAll(/(\d+)\.(?!\.)/g)].map((m) => +m[1]));
@@ -48,6 +49,11 @@ function parsePgn(text) {
   }
   return games;
 }
+// Lichess writes some names without the FIDE comma; use the official "Surname, Name" form so seeds and lists match.
+const ALIAS = { "Nihal Sarin": "Nihal, Sarin", "Erigaisi Arjun": "Erigaisi, Arjun", "Arjun Erigaisi": "Erigaisi, Arjun", "Praggnanandhaa R": "Praggnanandhaa, R",
+  "Vantika Agrawal": "Vantika, Agrawal", "Vaishali Rameshbabu": "Vaishali, Rameshbabu", "Harika Dronavalli": "Dronavalli, Harika", "Humpy Koneru": "Koneru, Humpy",
+  "Raunak Sadhwani": "Sadhwani, Raunak", "Sadhwani Raunak": "Sadhwani, Raunak", "Gukesh D": "Gukesh, D" };
+const fixName = (n) => ALIAS[n] || n;
 const roundNo = (t) => parseInt(String(t.Round || "").split(".")[0], 10) || 0;
 const key = (name, fide) => (fide && fide !== "0" ? "f" + fide : "n" + String(name).toLowerCase().replace(/[^a-z]/g, ""));
 const FINISHED = { "1-0": [1, 0], "0-1": [0, 1], "1/2-1/2": [0.5, 0.5] };
@@ -209,6 +215,7 @@ for (const [k, s] of Object.entries(SECTIONS)) {
     }
     // merge players seen in more than one board group (open sections are split 1-30 / 31+)
     const pm = {};
+    for (const p of players) p.name = fixName(p.name);
     for (const p of players) pm[key(p.name, p.fideId)] = { ...pm[key(p.name, p.fideId)], ...p };
     const sec = build(s, games, Object.values(pm));
     if (ids[k].koIds.length) {
