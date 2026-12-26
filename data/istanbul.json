@@ -13,6 +13,19 @@
    "players": 228,
    "top": [
     {
+     "name": "Livaic, Leon",
+     "title": "GM",
+     "fed": "CRO",
+     "rating": 2528,
+     "fideId": 14531534,
+     "pts": 4.5,
+     "games": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Ansat, Aldiyar",
      "title": "GM",
      "fed": "KAZ",
@@ -36,7 +49,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Erigaisi, Arjun",
@@ -49,7 +62,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Caruana, Fabiano",
@@ -62,7 +75,7 @@
      "w": 4,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Vachier-Lagrave, Maxime",
@@ -75,7 +88,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Niemann, Hans Moke",
@@ -88,7 +101,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Sarana, Alexey",
@@ -101,7 +114,20 @@
      "w": 4,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 3
+    },
+    {
+     "name": "Lazavik, Denis",
+     "title": "GM",
+     "fed": "BLR",
+     "rating": 2626,
+     "fideId": 13515110,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 3
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -114,33 +140,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Grandelius, Nils",
-     "title": "GM",
-     "fed": "SWE",
-     "rating": 2611,
-     "fideId": 1710400,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Sadhwani, Raunak",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2597,
-     "fideId": 35093487,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 2
+     "rank": 3
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -168,7 +168,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Sadhwani, Raunak",
@@ -181,7 +181,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Pranav, V",
@@ -194,7 +194,20 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 14
+     "rank": 16
+    },
+    {
+     "name": "Pranesh M",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2552,
+     "fideId": 35028600,
+     "pts": 3.5,
+     "games": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "rank": 16
     },
     {
      "name": "Mitrabha, Guha",
@@ -207,7 +220,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Praggnanandhaa, R",
@@ -220,7 +233,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 37
+     "rank": 44
     },
     {
      "name": "Nihal, Sarin",
@@ -233,28 +246,20 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 37
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2552,
-     "fideId": 35028600,
-     "pts": 3,
-     "games": 4,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "rank": 37
+     "rank": 44
     }
    ],
    "race": {
     "left": 9,
     "lead": 4.5,
     "fourth": 4,
-    "leaders": 1,
+    "leaders": 2,
     "inRace": [
+     {
+      "name": "Livaic, Leon",
+      "pts": 4.5,
+      "fed": "CRO"
+     },
      {
       "name": "Ansat, Aldiyar",
       "pts": 4.5,
@@ -291,6 +296,11 @@
       "fed": "SRB"
      },
      {
+      "name": "Lazavik, Denis",
+      "pts": 4,
+      "fed": "BLR"
+     },
+     {
       "name": "Aravindh, Chithambaram VR.",
       "pts": 4,
       "fed": "IND"
@@ -304,16 +314,6 @@
       "name": "Sadhwani, Raunak",
       "pts": 4,
       "fed": "IND"
-     },
-     {
-      "name": "Bu, Xiangzhi",
-      "pts": 4,
-      "fed": "CHN"
-     },
-     {
-      "name": "Suleymanli, Aydin",
-      "pts": 4,
-      "fed": "AZE"
      }
     ],
     "inRaceCount": 228,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 114,
-    "of": 537
+    "games": 116,
+    "of": 560
    },
    "recap": {
     "day": "2026-12-26",
@@ -957,5 +957,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:17:15.432Z"
+ "updated": "2026-12-26T18:21:56.584Z"
 }
