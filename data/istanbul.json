@@ -9,7 +9,7 @@
    "label": "Rapid · Open",
    "rounds": 13,
    "complete": 4,
-   "inPlay": null,
+   "inPlay": 5,
    "players": 228,
    "top": [
     {
@@ -22,6 +22,19 @@
      "games": 4,
      "w": 4,
      "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Niemann, Hans Moke",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2694,
+     "fideId": 2093596,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
      "l": 0,
      "rank": 1
     },
@@ -39,6 +52,19 @@
      "rank": 1
     },
     {
+     "name": "Aravindh, Chithambaram VR.",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2612,
+     "fideId": 5072786,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -49,20 +75,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 3
-    },
-    {
-     "name": "Niemann, Hans Moke",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2694,
-     "fideId": 2093596,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Ponomariov, Ruslan",
@@ -75,7 +88,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Murzin, Volodar",
@@ -88,20 +101,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 3
-    },
-    {
-     "name": "Aravindh, Chithambaram VR.",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2612,
-     "fideId": 5072786,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Suleymanli, Aydin",
@@ -114,7 +114,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Livaic, Leon",
@@ -127,7 +127,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Ansat, Aldiyar",
@@ -140,7 +140,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 3
+     "rank": 5
     }
    ],
    "indians": [
@@ -150,12 +150,12 @@
      "fed": "IND",
      "rating": 2612,
      "fideId": 5072786,
-     "pts": 3.5,
-     "games": 4,
+     "pts": 4,
+     "games": 5,
      "w": 3,
-     "d": 1,
+     "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 1
     },
     {
      "name": "Erigaisi, Arjun",
@@ -252,11 +252,16 @@
    "race": {
     "left": 9,
     "lead": 4,
-    "fourth": 3.5,
-    "leaders": 2,
+    "fourth": 4,
+    "leaders": 4,
     "inRace": [
      {
       "name": "Caruana, Fabiano",
+      "pts": 4,
+      "fed": "USA"
+     },
+     {
+      "name": "Niemann, Hans Moke",
       "pts": 4,
       "fed": "USA"
      },
@@ -266,14 +271,14 @@
       "fed": "SRB"
      },
      {
+      "name": "Aravindh, Chithambaram VR.",
+      "pts": 4,
+      "fed": "IND"
+     },
+     {
       "name": "Carlsen, Magnus",
       "pts": 3.5,
       "fed": "NOR"
-     },
-     {
-      "name": "Niemann, Hans Moke",
-      "pts": 3.5,
-      "fed": "USA"
      },
      {
       "name": "Ponomariov, Ruslan",
@@ -284,11 +289,6 @@
       "name": "Murzin, Volodar",
       "pts": 3.5,
       "fed": "FID"
-     },
-     {
-      "name": "Aravindh, Chithambaram VR.",
-      "pts": 3.5,
-      "fed": "IND"
      },
      {
       "name": "Suleymanli, Aydin",
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 95,
-    "of": 456
+    "of": 457
    },
    "recap": {
     "day": "2026-12-26",
@@ -943,5 +943,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T17:11:25.444Z"
+ "updated": "2026-12-26T17:36:34.911Z"
 }
