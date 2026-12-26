@@ -91,6 +91,19 @@
      "rank": 2
     },
     {
+     "name": "Sadhwani, Raunak",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2597,
+     "fideId": 35093487,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 2
+    },
+    {
      "name": "Bu, Xiangzhi",
      "title": "GM",
      "fed": "CHN",
@@ -114,33 +127,20 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 8
+     "rank": 9
     },
     {
-     "name": "Ponomariov, Ruslan",
+     "name": "Aronian, Levon",
      "title": "GM",
-     "fed": "UKR",
-     "rating": 2666,
-     "fideId": 14103320,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 8
-    },
-    {
-     "name": "Murzin, Volodar",
-     "title": "GM",
-     "fed": "FID",
-     "rating": 2631,
-     "fideId": 44155573,
+     "fed": "USA",
+     "rating": 2727,
+     "fideId": 13300474,
      "pts": 3.5,
      "games": 5,
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 8
+     "rank": 9
     }
    ],
    "indians": [
@@ -158,6 +158,32 @@
      "rank": 2
     },
     {
+     "name": "Sadhwani, Raunak",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2597,
+     "fideId": 35093487,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 2
+    },
+    {
+     "name": "Mitrabha, Guha",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2494,
+     "fideId": 5057000,
+     "pts": 3.5,
+     "games": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "rank": 9
+    },
+    {
      "name": "Erigaisi, Arjun",
      "title": "GM",
      "fed": "IND",
@@ -168,7 +194,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 16
+     "rank": 26
     },
     {
      "name": "Praggnanandhaa, R",
@@ -181,7 +207,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 16
+     "rank": 26
     },
     {
      "name": "Nihal, Sarin",
@@ -194,20 +220,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 16
-    },
-    {
-     "name": "Sadhwani, Raunak",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2597,
-     "fideId": 35093487,
-     "pts": 3,
-     "games": 4,
-     "w": 2,
-     "d": 2,
-     "l": 0,
-     "rank": 16
+     "rank": 26
     },
     {
      "name": "Pranav, V",
@@ -220,7 +233,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 16
+     "rank": 26
     },
     {
      "name": "Pranesh M",
@@ -233,20 +246,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 16
-    },
-    {
-     "name": "Bharath Subramaniyam H",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2475,
-     "fideId": 46634827,
-     "pts": 3,
-     "games": 4,
-     "w": 2,
-     "d": 2,
-     "l": 0,
-     "rank": 16
+     "rank": 26
     }
    ],
    "race": {
@@ -286,6 +286,11 @@
       "fed": "IND"
      },
      {
+      "name": "Sadhwani, Raunak",
+      "pts": 4,
+      "fed": "IND"
+     },
+     {
       "name": "Bu, Xiangzhi",
       "pts": 4,
       "fed": "CHN"
@@ -296,6 +301,11 @@
       "fed": "NOR"
      },
      {
+      "name": "Aronian, Levon",
+      "pts": 3.5,
+      "fed": "USA"
+     },
+     {
       "name": "Ponomariov, Ruslan",
       "pts": 3.5,
       "fed": "UKR"
@@ -304,16 +314,6 @@
       "name": "Murzin, Volodar",
       "pts": 3.5,
       "fed": "FID"
-     },
-     {
-      "name": "Shimanov, Aleksandr",
-      "pts": 3.5,
-      "fed": "RUS"
-     },
-     {
-      "name": "Suleymanli, Aydin",
-      "pts": 3.5,
-      "fed": "AZE"
      }
     ],
     "inRaceCount": 228,
@@ -321,69 +321,69 @@
    },
    "day": "2026-12-26",
    "upset": {
-    "round": 3,
-    "white": "Yilmaz, Baver",
-    "black": "Velten, Paul",
-    "whiteElo": 2123,
-    "blackElo": 2563,
+    "round": 5,
+    "white": "Thavarajah, Preshaan",
+    "black": "Vincenti, Leonardo",
+    "whiteElo": 1880,
+    "blackElo": 2346,
     "result": "1-0",
-    "gap": 440,
-    "opening": "King's Indian Defense",
-    "eco": "E73",
-    "moves": 39,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-3/NplqsZvc/Ok8qgjU8",
+    "gap": 466,
+    "opening": "Sicilian Defense",
+    "eco": "B22",
+    "moves": 40,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-5/FWvEYFzI/JwWe5zIm",
     "clock": [
      [
       1,
       919,
-      918
+      920
      ],
      [
       5,
-      900,
-      936
+      955,
+      934
      ],
      [
       10,
-      767,
-      902
+      963,
+      890
      ],
      [
       15,
-      618,
-      837
+      669,
+      608
      ],
      [
       20,
-      469,
-      329
+      644,
+      332
      ],
      [
       25,
-      302,
-      191
+      301,
+      56
      ],
      [
       30,
-      24,
-      112
+      195,
+      30
      ],
      [
       35,
-      16,
-      100
+      201,
+      53
      ],
      [
-      39,
-      15,
+      40,
+      204,
       null
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 99,
-    "of": 472
+    "games": 105,
+    "of": 497
    },
    "recap": {
     "day": "2026-12-26",
@@ -943,5 +943,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:08:31.661Z"
+ "updated": "2026-12-26T18:13:06.246Z"
 }
