@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 2,
-   "inPlay": 3,
+   "complete": 3,
+   "inPlay": null,
    "players": 228,
    "top": [
     {
@@ -250,7 +250,7 @@
     }
    ],
    "race": {
-    "left": 11,
+    "left": 10,
     "lead": 3,
     "fourth": 3,
     "leaders": 6,
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 69,
-    "of": 340
+    "of": 342
    }
   },
   "rapid-women": {
@@ -399,6 +399,19 @@
      "fed": "CHN",
      "rating": 2502,
      "fideId": 8603642,
+     "pts": 3,
+     "games": 3,
+     "w": 3,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Zhu, Jiner",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2444,
+     "fideId": 8608059,
      "pts": 3,
      "games": 3,
      "w": 3,
@@ -509,19 +522,6 @@
      "d": 0,
      "l": 0,
      "rank": 1
-    },
-    {
-     "name": "Imomkuzieva, Nilufarkhon",
-     "title": "WIM",
-     "fed": "UZB",
-     "rating": 2084,
-     "fideId": 14216736,
-     "pts": 3,
-     "games": 3,
-     "w": 3,
-     "d": 0,
-     "l": 0,
-     "rank": 1
     }
    ],
    "indians": [
@@ -575,7 +575,7 @@
      "w": 2,
      "d": 1,
      "l": 0,
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Velpula Sarayu",
@@ -588,7 +588,7 @@
      "w": 2,
      "d": 1,
      "l": 0,
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Dronavalli, Harika",
@@ -601,7 +601,7 @@
      "w": 2,
      "d": 0,
      "l": 1,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Sahithi Varshini M",
@@ -614,7 +614,7 @@
      "w": 2,
      "d": 0,
      "l": 1,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Charvi A",
@@ -627,17 +627,22 @@
      "w": 2,
      "d": 0,
      "l": 1,
-     "rank": 21
+     "rank": 22
     }
    ],
    "race": {
     "left": 9,
     "lead": 3,
     "fourth": 3,
-    "leaders": 10,
+    "leaders": 11,
     "inRace": [
      {
       "name": "Tan, Zhongyi",
+      "pts": 3,
+      "fed": "CHN"
+     },
+     {
+      "name": "Zhu, Jiner",
       "pts": 3,
       "fed": "CHN"
      },
@@ -690,11 +695,6 @@
       "name": "Koneru, Humpy",
       "pts": 2.5,
       "fed": "IND"
-     },
-     {
-      "name": "Muzychuk, Mariya",
-      "pts": 2.5,
-      "fed": "UKR"
      }
     ],
     "inRaceCount": 150,
@@ -749,7 +749,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 49,
-    "of": 220
+    "of": 224
    }
   },
   "blitz-open": {
@@ -797,5 +797,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T15:13:12.385Z"
+ "updated": "2026-12-26T15:22:34.035Z"
 }
