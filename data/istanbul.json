@@ -78,6 +78,19 @@
      "rank": 3
     },
     {
+     "name": "Vachier-Lagrave, Maxime",
+     "title": "GM",
+     "fed": "FRA",
+     "rating": 2695,
+     "fideId": 623539,
+     "pts": 2,
+     "games": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "rank": 3
+    },
+    {
      "name": "Niemann, Hans Moke",
      "title": "GM",
      "fed": "USA",
@@ -122,19 +135,6 @@
      "fed": "BLR",
      "rating": 2626,
      "fideId": 13515110,
-     "pts": 2,
-     "games": 2,
-     "w": 2,
-     "d": 0,
-     "l": 0,
-     "rank": 3
-    },
-    {
-     "name": "Grandelius, Nils",
-     "title": "GM",
-     "fed": "SWE",
-     "rating": 2611,
-     "fideId": 1710400,
      "pts": 2,
      "games": 2,
      "w": 2,
@@ -207,7 +207,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 26
+     "rank": 30
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -220,7 +220,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 26
+     "rank": 30
     },
     {
      "name": "Sadhwani, Raunak",
@@ -233,7 +233,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 26
+     "rank": 30
     },
     {
      "name": "Pranav, V",
@@ -246,7 +246,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 26
+     "rank": 30
     }
    ],
    "race": {
@@ -281,6 +281,11 @@
       "fed": "USA"
      },
      {
+      "name": "Vachier-Lagrave, Maxime",
+      "pts": 2,
+      "fed": "FRA"
+     },
+     {
       "name": "Niemann, Hans Moke",
       "pts": 2,
       "fed": "USA"
@@ -309,11 +314,6 @@
       "name": "Matlakov, Maxim",
       "pts": 2,
       "fed": "RUS"
-     },
-     {
-      "name": "Suleymanli, Aydin",
-      "pts": 2,
-      "fed": "AZE"
      }
     ],
     "inRaceCount": 228,
@@ -387,8 +387,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 46,
-    "of": 231
+    "games": 50,
+    "of": 240
    }
   },
   "rapid-women": {
@@ -398,6 +398,19 @@
    "inPlay": 3,
    "players": 150,
    "top": [
+    {
+     "name": "Velpula Sarayu",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 1986,
+     "fideId": 45075204,
+     "pts": 2.5,
+     "games": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
     {
      "name": "Tan, Zhongyi",
      "title": "GM",
@@ -409,7 +422,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Dronavalli, Harika",
@@ -422,7 +435,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Zhu, Jiner",
@@ -435,7 +448,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Kosteniuk, Alexandra",
@@ -448,7 +461,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Tsolakidou, Stavroula",
@@ -461,7 +474,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Muzychuk, Anna",
@@ -474,7 +487,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Dzagnidze, Nana",
@@ -487,7 +500,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -500,7 +513,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Shukhman, Anna",
@@ -513,23 +526,23 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Yip, Carissa",
-     "title": "IM",
-     "fed": "USA",
-     "rating": 2363,
-     "fideId": 2090732,
-     "pts": 2,
-     "games": 2,
-     "w": 2,
-     "d": 0,
-     "l": 0,
-     "rank": 1
+     "rank": 2
     }
    ],
    "indians": [
+    {
+     "name": "Velpula Sarayu",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 1986,
+     "fideId": 45075204,
+     "pts": 2.5,
+     "games": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
     {
      "name": "Dronavalli, Harika",
      "title": "GM",
@@ -541,7 +554,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -554,7 +567,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Vantika, Agrawal",
@@ -567,7 +580,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Savitha Shri B",
@@ -580,7 +593,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Koneru, Humpy",
@@ -593,20 +606,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 28
-    },
-    {
-     "name": "Velpula Sarayu",
-     "title": "WGM",
-     "fed": "IND",
-     "rating": 1986,
-     "fideId": 45075204,
-     "pts": 1.5,
-     "games": 2,
-     "w": 1,
-     "d": 1,
-     "l": 0,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Gomes, Mary Ann",
@@ -619,7 +619,7 @@
      "w": 1,
      "d": 0,
      "l": 1,
-     "rank": 48
+     "rank": 51
     },
     {
      "name": "Sahithi Varshini M",
@@ -632,15 +632,20 @@
      "w": 1,
      "d": 0,
      "l": 1,
-     "rank": 48
+     "rank": 51
     }
    ],
    "race": {
     "left": 9,
-    "lead": 2,
+    "lead": 2.5,
     "fourth": 2,
-    "leaders": 27,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Velpula Sarayu",
+      "pts": 2.5,
+      "fed": "IND"
+     },
      {
       "name": "Tan, Zhongyi",
       "pts": 2,
@@ -695,11 +700,6 @@
       "name": "Arabidze, Meri",
       "pts": 2,
       "fed": "GEO"
-     },
-     {
-      "name": "Wagner, Dinara",
-      "pts": 2,
-      "fed": "GER"
      }
     ],
     "inRaceCount": 150,
@@ -707,94 +707,54 @@
    },
    "day": "2026-12-26",
    "upset": {
-    "round": 1,
-    "white": "Ivanytska, Liudmyla",
-    "black": "Akat, Elifnaz",
-    "whiteElo": 2263,
-    "blackElo": 1903,
-    "result": "0-1",
-    "gap": 360,
-    "opening": "Ruy Lopez",
-    "eco": "C65",
-    "moves": 61,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-1/0RDeqYKY/bTa0brX9",
+    "round": 3,
+    "white": "Velpula Sarayu",
+    "black": "Atalik, Ekaterina",
+    "whiteElo": 1986,
+    "blackElo": 2354,
+    "result": "1-0",
+    "gap": 368,
+    "opening": "Caro-Kann Defense",
+    "eco": "B12",
+    "moves": 25,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-3/oZXESHJF/zMT6umVj",
     "clock": [
      [
       1,
-      914,
-      918
+      919,
+      919
      ],
      [
       5,
-      844,
-      928
+      951,
+      944
      ],
      [
       10,
-      873,
-      810
+      979,
+      948
      ],
      [
       15,
-      859,
-      669
+      674,
+      572
      ],
      [
       20,
-      666,
-      462
+      557,
+      446
      ],
      [
       25,
-      465,
-      347
-     ],
-     [
-      30,
-      380,
-      298
-     ],
-     [
-      35,
-      166,
-      279
-     ],
-     [
-      40,
-      25,
-      238
-     ],
-     [
-      45,
-      28,
-      251
-     ],
-     [
-      50,
-      33,
-      276
-     ],
-     [
-      55,
-      56,
-      279
-     ],
-     [
-      60,
-      38,
-      248
-     ],
-     [
-      61,
-      46,
-      258
+      478,
+      null
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 37,
-    "of": 150
+    "games": 38,
+    "of": 153
    }
   },
   "blitz-open": {
@@ -842,5 +802,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T14:36:03.595Z"
+ "updated": "2026-12-26T14:48:32.826Z"
 }
