@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 4,
-   "inPlay": 5,
+   "complete": 5,
+   "inPlay": null,
    "players": 228,
    "top": [
     {
@@ -250,7 +250,7 @@
     }
    ],
    "race": {
-    "left": 9,
+    "left": 8,
     "lead": 5,
     "fourth": 4,
     "leaders": 1,
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 117,
-    "of": 569
+    "of": 570
    },
    "recap": {
     "day": "2026-12-26",
@@ -957,5 +957,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:30:46.088Z"
+ "updated": "2026-12-26T18:34:21.269Z"
 }
