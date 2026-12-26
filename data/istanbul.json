@@ -207,7 +207,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -220,7 +220,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Sadhwani, Raunak",
@@ -233,7 +233,7 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Pranav, V",
@@ -246,14 +246,14 @@
      "w": 1,
      "d": 1,
      "l": 0,
-     "rank": 23
+     "rank": 24
     }
    ],
    "race": {
     "left": 12,
     "lead": 2,
     "fourth": 2,
-    "leaders": 22,
+    "leaders": 23,
     "inRace": [
      {
       "name": "Carlsen, Magnus",
@@ -388,7 +388,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 46,
-    "of": 225
+    "of": 227
    }
   },
   "rapid-women": {
@@ -619,7 +619,7 @@
      "w": 1,
      "d": 0,
      "l": 1,
-     "rank": 45
+     "rank": 47
     },
     {
      "name": "Sahithi Varshini M",
@@ -632,7 +632,7 @@
      "w": 1,
      "d": 0,
      "l": 1,
-     "rank": 45
+     "rank": 47
     }
    ],
    "race": {
@@ -794,7 +794,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 37,
-    "of": 148
+    "of": 149
    }
   },
   "blitz-open": {
@@ -842,5 +842,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T13:37:08.756Z"
+ "updated": "2026-12-26T13:47:14.560Z"
 }
