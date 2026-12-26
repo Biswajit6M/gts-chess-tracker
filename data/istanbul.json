@@ -827,8 +827,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 65,
-    "of": 297
+    "games": 66,
+    "of": 299
    },
    "recap": {
     "day": "2026-12-26",
@@ -943,5 +943,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T16:53:56.883Z"
+ "updated": "2026-12-26T16:58:26.959Z"
 }
