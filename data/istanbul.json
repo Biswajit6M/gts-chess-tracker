@@ -399,7 +399,7 @@
       "opening": "Sicilian Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-1/NlCPBXB4/h1VkqQjt",
       "facts": [
-       "Turning point: 19...Ba4??",
+       "Yuffa's big mistake: 19...Ba4",
        "Yuffa thought 3:39 on 9...Be7"
       ]
      },
@@ -414,8 +414,8 @@
       "opening": "English Opening",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-2/8KW5CLev/zUNrIuf7",
       "facts": [
-       "Turning point: 35.Qe2??",
-       "Carlsen thought 2:59 on 13...Nh6?!"
+       "Maksimovic's big mistake: 35.Qe2",
+       "Carlsen thought 2:59 on 13...Nh6"
       ]
      },
      {
@@ -429,7 +429,7 @@
       "opening": "Queen's Gambit Declined",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-3/Jn7rXaVo/SSXbocXT",
       "facts": [
-       "Turning point: 42...Bf3?!",
+       "Turning point: 42...Bf3",
        "Carlsen thought 2:24 on 19.Nf3"
       ]
      },
@@ -844,8 +844,8 @@
       "opening": "Réti Opening",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-1/0RDeqYKY/SdoTQV7V",
       "facts": [
-       "Turning point: 31.Nd2?!",
-       "Gvetadze thought 3:25 on 31.Nd2?!"
+       "Turning point: 31.Nd2",
+       "Gvetadze thought 3:25 on 31.Nd2"
       ]
      },
      {
@@ -859,7 +859,7 @@
       "opening": "Queen's Gambit Declined",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-2/QIQQDb9B/DCICMywj",
       "facts": [
-       "Turning point: 31...Nc3??",
+       "Voit's big mistake: 31...Nc3",
        "Voit thought 4:11 on 22...f5"
       ]
      },
@@ -874,7 +874,7 @@
       "opening": "Sicilian Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-3/oZXESHJF/EpL3e5bd",
       "facts": [
-       "Turning point: 35.Kg2??",
+       "Garifullina's big mistake: 35.Kg2",
        "Garifullina thought 4:11 on 23.Ne4"
       ]
      },
@@ -889,8 +889,8 @@
       "opening": "Sicilian Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-4/gdjUKCRw/vmTT1jiM",
       "facts": [
-       "Turning point: 31.Be6??",
-       "Tan thought 3:58 on 19.Nc1?"
+       "Tan's big mistake: 31.Be6",
+       "Tan thought 3:58 on 19.Nc1"
       ]
      }
     ]
@@ -943,5 +943,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T16:50:05.444Z"
+ "updated": "2026-12-26T16:53:56.883Z"
 }
