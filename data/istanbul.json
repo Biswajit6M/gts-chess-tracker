@@ -26,6 +26,32 @@
      "rank": 1
     },
     {
+     "name": "Carlsen, Magnus",
+     "title": "GM",
+     "fed": "NOR",
+     "rating": 2792,
+     "fideId": 1503014,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 2
+    },
+    {
+     "name": "Erigaisi, Arjun",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2741,
+     "fideId": 35009192,
+     "pts": 4,
+     "games": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "rank": 2
+    },
+    {
      "name": "Caruana, Fabiano",
      "title": "GM",
      "fed": "USA",
@@ -91,6 +117,19 @@
      "rank": 2
     },
     {
+     "name": "Grandelius, Nils",
+     "title": "GM",
+     "fed": "SWE",
+     "rating": 2611,
+     "fideId": 1710400,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 2
+    },
+    {
      "name": "Sadhwani, Raunak",
      "title": "GM",
      "fed": "IND",
@@ -102,48 +141,22 @@
      "d": 2,
      "l": 0,
      "rank": 2
-    },
-    {
-     "name": "Bu, Xiangzhi",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2581,
-     "fideId": 8601445,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Carlsen, Magnus",
-     "title": "GM",
-     "fed": "NOR",
-     "rating": 2792,
-     "fideId": 1503014,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 9
-    },
-    {
-     "name": "Aronian, Levon",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2727,
-     "fideId": 13300474,
-     "pts": 3.5,
-     "games": 5,
-     "w": 3,
-     "d": 1,
-     "l": 1,
-     "rank": 9
     }
    ],
    "indians": [
+    {
+     "name": "Erigaisi, Arjun",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2741,
+     "fideId": 35009192,
+     "pts": 4,
+     "games": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "rank": 2
+    },
     {
      "name": "Aravindh, Chithambaram VR.",
      "title": "GM",
@@ -171,6 +184,19 @@
      "rank": 2
     },
     {
+     "name": "Pranav, V",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2594,
+     "fideId": 25060783,
+     "pts": 3.5,
+     "games": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "rank": 14
+    },
+    {
      "name": "Mitrabha, Guha",
      "title": "GM",
      "fed": "IND",
@@ -181,20 +207,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 9
-    },
-    {
-     "name": "Erigaisi, Arjun",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2741,
-     "fideId": 35009192,
-     "pts": 3,
-     "games": 4,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "rank": 26
+     "rank": 14
     },
     {
      "name": "Praggnanandhaa, R",
@@ -207,7 +220,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 26
+     "rank": 37
     },
     {
      "name": "Nihal, Sarin",
@@ -220,20 +233,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 26
-    },
-    {
-     "name": "Pranav, V",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2594,
-     "fideId": 25060783,
-     "pts": 3,
-     "games": 4,
-     "w": 2,
-     "d": 2,
-     "l": 0,
-     "rank": 26
+     "rank": 37
     },
     {
      "name": "Pranesh M",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 26
+     "rank": 37
     }
    ],
    "race": {
@@ -259,6 +259,16 @@
       "name": "Ansat, Aldiyar",
       "pts": 4.5,
       "fed": "KAZ"
+     },
+     {
+      "name": "Carlsen, Magnus",
+      "pts": 4,
+      "fed": "NOR"
+     },
+     {
+      "name": "Erigaisi, Arjun",
+      "pts": 4,
+      "fed": "IND"
      },
      {
       "name": "Caruana, Fabiano",
@@ -286,6 +296,11 @@
       "fed": "IND"
      },
      {
+      "name": "Grandelius, Nils",
+      "pts": 4,
+      "fed": "SWE"
+     },
+     {
       "name": "Sadhwani, Raunak",
       "pts": 4,
       "fed": "IND"
@@ -296,24 +311,9 @@
       "fed": "CHN"
      },
      {
-      "name": "Carlsen, Magnus",
-      "pts": 3.5,
-      "fed": "NOR"
-     },
-     {
-      "name": "Aronian, Levon",
-      "pts": 3.5,
-      "fed": "USA"
-     },
-     {
-      "name": "Ponomariov, Ruslan",
-      "pts": 3.5,
-      "fed": "UKR"
-     },
-     {
-      "name": "Murzin, Volodar",
-      "pts": 3.5,
-      "fed": "FID"
+      "name": "Suleymanli, Aydin",
+      "pts": 4,
+      "fed": "AZE"
      }
     ],
     "inRaceCount": 228,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 105,
-    "of": 497
+    "games": 114,
+    "of": 537
    },
    "recap": {
     "day": "2026-12-26",
@@ -445,6 +445,20 @@
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-4/nY5Oc6z5/eXHDCSxo",
       "facts": [
        "Carlsen thought 3:52 on 13...Nxf3+"
+      ]
+     },
+     {
+      "round": 5,
+      "white": "Carlsen, Magnus",
+      "black": "Suleymanli, Aydin",
+      "whiteElo": 2792,
+      "blackElo": 2581,
+      "result": "1/2-1/2",
+      "moves": 42,
+      "opening": "Ruy Lopez",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-5/RCK2444P/rDOyTvG7",
+      "facts": [
+       "Carlsen thought 5:46 on 25.Nxc4"
       ]
      }
     ]
@@ -943,5 +957,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-26T18:13:06.246Z"
+ "updated": "2026-12-26T18:17:15.432Z"
 }
