@@ -319,150 +319,14 @@
     "inRaceCount": 228,
     "inTop4": 228
    },
-   "day": "2026-12-26",
-   "upset": {
-    "round": 5,
-    "white": "Thavarajah, Preshaan",
-    "black": "Vincenti, Leonardo",
-    "whiteElo": 1880,
-    "blackElo": 2346,
-    "result": "1-0",
-    "gap": 466,
-    "opening": "Sicilian Defense",
-    "eco": "B22",
-    "moves": 40,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-5/FWvEYFzI/JwWe5zIm",
-    "clock": [
-     [
-      1,
-      919,
-      920
-     ],
-     [
-      5,
-      955,
-      934
-     ],
-     [
-      10,
-      963,
-      890
-     ],
-     [
-      15,
-      669,
-      608
-     ],
-     [
-      20,
-      644,
-      332
-     ],
-     [
-      25,
-      301,
-      56
-     ],
-     [
-      30,
-      195,
-      30
-     ],
-     [
-      35,
-      201,
-      53
-     ],
-     [
-      40,
-      204,
-      null
-     ]
-    ]
-   },
+   "day": "2026-12-27",
+   "upset": null,
    "opening": {
-    "name": "Sicilian Defense",
-    "games": 117,
-    "of": 570
+    "name": "Queen's Gambit Declined",
+    "games": 1,
+    "of": 1
    },
-   "recap": {
-    "day": "2026-12-26",
-    "games": [
-     {
-      "round": 1,
-      "white": "Carlsen, Magnus",
-      "black": "Yuffa, Daniil",
-      "whiteElo": 2792,
-      "blackElo": 2514,
-      "result": "1-0",
-      "moves": 22,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-1/NlCPBXB4/h1VkqQjt",
-      "facts": [
-       "Yuffa's big mistake: 19...Ba4",
-       "Yuffa thought 3:39 on 9...Be7"
-      ]
-     },
-     {
-      "round": 2,
-      "white": "Maksimovic, Bojan",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2547,
-      "blackElo": 2792,
-      "result": "0-1",
-      "moves": 36,
-      "opening": "English Opening",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-2/8KW5CLev/zUNrIuf7",
-      "facts": [
-       "Maksimovic's big mistake: 35.Qe2",
-       "Carlsen thought 2:59 on 13...Nh6"
-      ]
-     },
-     {
-      "round": 3,
-      "white": "Carlsen, Magnus",
-      "black": "Pranesh M",
-      "whiteElo": 2792,
-      "blackElo": 2552,
-      "result": "1-0",
-      "moves": 52,
-      "opening": "Queen's Gambit Declined",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-3/Jn7rXaVo/SSXbocXT",
-      "facts": [
-       "Turning point: 42...Bf3",
-       "Carlsen thought 2:24 on 19.Nf3"
-      ]
-     },
-     {
-      "round": 4,
-      "white": "Niemann, Hans Moke",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2694,
-      "blackElo": 2792,
-      "result": "1/2-1/2",
-      "moves": 31,
-      "opening": "Scotch Game",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-4/nY5Oc6z5/eXHDCSxo",
-      "facts": [
-       "Carlsen thought 3:52 on 13...Nxf3+"
-      ]
-     },
-     {
-      "round": 5,
-      "white": "Carlsen, Magnus",
-      "black": "Suleymanli, Aydin",
-      "whiteElo": 2792,
-      "blackElo": 2581,
-      "result": "1/2-1/2",
-      "moves": 42,
-      "opening": "Ruy Lopez",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-5/RCK2444P/rDOyTvG7",
-      "facts": [
-       "Carlsen thought 5:46 on 25.Nxc4"
-      ]
-     }
-    ]
-   }
+   "recap": null
   },
   "rapid-women": {
    "label": "Rapid · Women",
@@ -957,5 +821,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T11:04:36.452Z"
+ "updated": "2026-12-27T11:24:40.661Z"
 }
