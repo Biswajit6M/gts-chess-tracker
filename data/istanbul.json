@@ -65,6 +65,19 @@
      "rank": 2
     },
     {
+     "name": "Niemann, Hans Moke",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2694,
+     "fideId": 2093596,
+     "pts": 5,
+     "games": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "rank": 2
+    },
+    {
      "name": "Sarana, Alexey",
      "title": "GM",
      "fed": "SRB",
@@ -101,7 +114,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Vachier-Lagrave, Maxime",
@@ -114,33 +127,20 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 7
+     "rank": 8
     },
     {
-     "name": "Grandelius, Nils",
+     "name": "Ponomariov, Ruslan",
      "title": "GM",
-     "fed": "SWE",
-     "rating": 2611,
-     "fideId": 1710400,
+     "fed": "UKR",
+     "rating": 2666,
+     "fideId": 14103320,
      "pts": 4.5,
      "games": 6,
-     "w": 3,
-     "d": 3,
-     "l": 0,
-     "rank": 7
-    },
-    {
-     "name": "Deac, Bogdan-Daniel",
-     "title": "GM",
-     "fed": "ROU",
-     "rating": 2609,
-     "fideId": 1226380,
-     "pts": 4.5,
-     "games": 6,
-     "w": 3,
-     "d": 3,
-     "l": 0,
-     "rank": 7
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "rank": 8
     }
    ],
    "indians": [
@@ -181,7 +181,7 @@
      "w": 2,
      "d": 4,
      "l": 0,
-     "rank": 17
+     "rank": 19
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -194,7 +194,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 17
+     "rank": 19
     },
     {
      "name": "Sadhwani, Raunak",
@@ -207,7 +207,20 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 17
+     "rank": 19
+    },
+    {
+     "name": "Pranav, V",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2594,
+     "fideId": 25060783,
+     "pts": 4,
+     "games": 6,
+     "w": 2,
+     "d": 4,
+     "l": 0,
+     "rank": 19
     },
     {
      "name": "Pranesh M",
@@ -220,7 +233,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 17
+     "rank": 19
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,20 +246,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 17
-    },
-    {
-     "name": "Harshavardhan G B",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2315,
-     "fideId": 25059009,
-     "pts": 4,
-     "games": 6,
-     "w": 3,
-     "d": 2,
-     "l": 1,
-     "rank": 17
+     "rank": 19
     }
    ],
    "race": {
@@ -276,6 +276,11 @@
       "fed": "IND"
      },
      {
+      "name": "Niemann, Hans Moke",
+      "pts": 5,
+      "fed": "USA"
+     },
+     {
       "name": "Sarana, Alexey",
       "pts": 5,
       "fed": "SRB"
@@ -296,6 +301,11 @@
       "fed": "FRA"
      },
      {
+      "name": "Ponomariov, Ruslan",
+      "pts": 4.5,
+      "fed": "UKR"
+     },
+     {
       "name": "Grandelius, Nils",
       "pts": 4.5,
       "fed": "SWE"
@@ -304,16 +314,6 @@
       "name": "Deac, Bogdan-Daniel",
       "pts": 4.5,
       "fed": "ROU"
-     },
-     {
-      "name": "Chigaev, Maksim",
-      "pts": 4.5,
-      "fed": "ESP"
-     },
-     {
-      "name": "Bu, Xiangzhi",
-      "pts": 4.5,
-      "fed": "CHN"
      }
     ],
     "inRaceCount": 228,
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 18,
-    "of": 101
+    "games": 19,
+    "of": 107
    },
    "recap": {
     "day": "2026-12-27",
@@ -644,7 +644,7 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 32
+     "rank": 34
     },
     {
      "name": "Charvi A",
@@ -657,7 +657,7 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 32
+     "rank": 34
     }
    ],
    "race": {
@@ -804,7 +804,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 13,
-    "of": 68
+    "of": 70
    },
    "recap": {
     "day": "2026-12-27",
@@ -873,5 +873,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T12:00:18.613Z"
+ "updated": "2026-12-27T12:05:22.680Z"
 }
