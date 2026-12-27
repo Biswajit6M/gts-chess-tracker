@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 7,
-   "inPlay": 8,
+   "complete": 8,
+   "inPlay": null,
    "players": 228,
    "top": [
     {
@@ -250,7 +250,7 @@
     }
    ],
    "race": {
-    "left": 6,
+    "left": 5,
     "lead": 6.5,
     "fourth": 6.5,
     "leaders": 4,
@@ -316,8 +316,8 @@
       "fed": "RUS"
      }
     ],
-    "inRaceCount": 227,
-    "inTop4": 227
+    "inRaceCount": 224,
+    "inTop4": 224
    },
    "day": "2026-12-27",
    "upset": {
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 64,
-    "of": 338
+    "games": 65,
+    "of": 339
    },
    "recap": {
     "day": "2026-12-27",
@@ -448,8 +448,8 @@
   "rapid-women": {
    "label": "Rapid · Women",
    "rounds": 11,
-   "complete": 6,
-   "inPlay": 7,
+   "complete": 7,
+   "inPlay": 8,
    "players": 150,
    "top": [
     {
@@ -690,7 +690,7 @@
     }
    ],
    "race": {
-    "left": 5,
+    "left": 4,
     "lead": 6.5,
     "fourth": 5.5,
     "leaders": 1,
@@ -756,8 +756,8 @@
       "fed": "SUI"
      }
     ],
-    "inRaceCount": 145,
-    "inTop4": 149
+    "inRaceCount": 128,
+    "inTop4": 145
    },
    "day": "2026-12-27",
    "upset": {
@@ -868,7 +868,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 44,
-    "of": 224
+    "of": 225
    },
    "recap": {
     "day": "2026-12-27",
@@ -967,5 +967,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T15:06:33.169Z"
+ "updated": "2026-12-27T15:14:40.157Z"
 }
