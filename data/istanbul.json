@@ -176,12 +176,12 @@
      "fed": "IND",
      "rating": 2712,
      "fideId": 25092340,
-     "pts": 4,
-     "games": 6,
+     "pts": 4.5,
+     "games": 7,
      "w": 2,
-     "d": 4,
+     "d": 5,
      "l": 0,
-     "rank": 45
+     "rank": 24
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -189,12 +189,25 @@
      "fed": "IND",
      "rating": 2612,
      "fideId": 5072786,
-     "pts": 4,
-     "games": 6,
+     "pts": 4.5,
+     "games": 7,
      "w": 3,
-     "d": 2,
+     "d": 3,
      "l": 1,
-     "rank": 45
+     "rank": 24
+    },
+    {
+     "name": "Pranav, V",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2594,
+     "fideId": 25060783,
+     "pts": 4.5,
+     "games": 7,
+     "w": 2,
+     "d": 5,
+     "l": 0,
+     "rank": 24
     },
     {
      "name": "Sadhwani, Raunak",
@@ -207,20 +220,7 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 45
-    },
-    {
-     "name": "Pranav, V",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2594,
-     "fideId": 25060783,
-     "pts": 4,
-     "games": 6,
-     "w": 2,
-     "d": 4,
-     "l": 0,
-     "rank": 45
+     "rank": 55
     },
     {
      "name": "Pranesh M",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 45
+     "rank": 55
     },
     {
      "name": "Karthikeyan, Murali",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 45
+     "rank": 55
     }
    ],
    "race": {
@@ -306,14 +306,14 @@
       "fed": "RUS"
      },
      {
+      "name": "Abdusattorov, Nodirbek",
+      "pts": 5,
+      "fed": "UZB"
+     },
+     {
       "name": "Vachier-Lagrave, Maxime",
       "pts": 5,
       "fed": "FRA"
-     },
-     {
-      "name": "Niemann, Hans Moke",
-      "pts": 5,
-      "fed": "USA"
      }
     ],
     "inRaceCount": 228,
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 36,
-    "of": 194
+    "games": 39,
+    "of": 211
    },
    "recap": {
     "day": "2026-12-27",
@@ -542,6 +542,19 @@
      "rank": 7
     },
     {
+     "name": "Shuvalova, Polina",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2423,
+     "fideId": 24171760,
+     "pts": 4.5,
+     "games": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "rank": 7
+    },
+    {
      "name": "Batsiashvili, Nino",
      "title": "GM",
      "fed": "GEO",
@@ -552,19 +565,6 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Mkrtchyan, Mariam",
-     "title": "IM",
-     "fed": "ARM",
-     "rating": 2175,
-     "fideId": 13310828,
-     "pts": 4.5,
-     "games": 5,
-     "w": 4,
-     "d": 1,
-     "l": 0,
      "rank": 7
     }
    ],
@@ -583,6 +583,19 @@
      "rank": 7
     },
     {
+     "name": "Dronavalli, Harika",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2449,
+     "fideId": 5015197,
+     "pts": 4,
+     "games": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "rank": 13
+    },
+    {
      "name": "Vaishali, Rameshbabu",
      "title": "GM",
      "fed": "IND",
@@ -593,7 +606,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Vantika, Agrawal",
@@ -606,20 +619,20 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 12
+     "rank": 13
     },
     {
-     "name": "Dronavalli, Harika",
-     "title": "GM",
+     "name": "Savitha Shri B",
+     "title": "IM",
      "fed": "IND",
-     "rating": 2449,
-     "fideId": 5015197,
-     "pts": 3.5,
-     "games": 5,
-     "w": 3,
-     "d": 1,
-     "l": 1,
-     "rank": 30
+     "rating": 2305,
+     "fideId": 35061887,
+     "pts": 4,
+     "games": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "rank": 13
     },
     {
      "name": "Sahithi Varshini M",
@@ -632,7 +645,7 @@
      "w": 3,
      "d": 1,
      "l": 2,
-     "rank": 30
+     "rank": 39
     },
     {
      "name": "Velpula Sarayu",
@@ -645,20 +658,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 30
-    },
-    {
-     "name": "Savitha Shri B",
-     "title": "IM",
-     "fed": "IND",
-     "rating": 2305,
-     "fideId": 35061887,
-     "pts": 3,
-     "games": 5,
-     "w": 3,
-     "d": 0,
-     "l": 2,
-     "rank": 55
+     "rank": 39
     },
     {
      "name": "Charvi A",
@@ -671,7 +671,7 @@
      "w": 3,
      "d": 0,
      "l": 3,
-     "rank": 55
+     "rank": 58
     }
    ],
    "race": {
@@ -721,6 +721,11 @@
       "fed": "SUI"
      },
      {
+      "name": "Shuvalova, Polina",
+      "pts": 4.5,
+      "fed": "FID"
+     },
+     {
       "name": "Batsiashvili, Nino",
       "pts": 4.5,
       "fed": "GEO"
@@ -734,11 +739,6 @@
       "name": "Hnatyshyn, Anastasiia",
       "pts": 4.5,
       "fed": "UKR"
-     },
-     {
-      "name": "Tan, Zhongyi",
-      "pts": 4,
-      "fed": "CHN"
      }
     ],
     "inRaceCount": 150,
@@ -867,8 +867,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 25,
-    "of": 124
+    "games": 30,
+    "of": 140
    },
    "recap": {
     "day": "2026-12-27",
@@ -952,5 +952,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T13:22:51.801Z"
+ "updated": "2026-12-27T13:28:11.937Z"
 }
