@@ -220,7 +220,7 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 55
+     "rank": 56
     },
     {
      "name": "Pranesh M",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 55
+     "rank": 56
     },
     {
      "name": "Karthikeyan, Murali",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 55
+     "rank": 56
     }
    ],
    "race": {
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 39,
-    "of": 211
+    "games": 40,
+    "of": 219
    },
    "recap": {
     "day": "2026-12-27",
@@ -451,6 +451,19 @@
      "rank": 1
     },
     {
+     "name": "Mkrtchyan, Mariam",
+     "title": "IM",
+     "fed": "ARM",
+     "rating": 2175,
+     "fideId": 13310828,
+     "pts": 5.5,
+     "games": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Zhu, Jiner",
      "title": "GM",
      "fed": "CHN",
@@ -461,7 +474,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Muzychuk, Mariya",
@@ -474,7 +487,7 @@
      "w": 4,
      "d": 2,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Tsolakidou, Stavroula",
@@ -487,7 +500,7 @@
      "w": 4,
      "d": 2,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Lagno, Kateryna",
@@ -500,7 +513,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Song, Yuxin",
@@ -513,7 +526,33 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 2
+     "rank": 3
+    },
+    {
+     "name": "Tan, Zhongyi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2502,
+     "fideId": 8603642,
+     "pts": 4.5,
+     "games": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "rank": 8
+    },
+    {
+     "name": "Lei, Tingjie",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2488,
+     "fideId": 8605114,
+     "pts": 4.5,
+     "games": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "rank": 8
     },
     {
      "name": "Koneru, Humpy",
@@ -526,46 +565,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Kosteniuk, Alexandra",
-     "title": "GM",
-     "fed": "SUI",
-     "rating": 2431,
-     "fideId": 4128125,
-     "pts": 4.5,
-     "games": 5,
-     "w": 4,
-     "d": 1,
-     "l": 0,
-     "rank": 7
-    },
-    {
-     "name": "Shuvalova, Polina",
-     "title": "IM",
-     "fed": "FID",
-     "rating": 2423,
-     "fideId": 24171760,
-     "pts": 4.5,
-     "games": 6,
-     "w": 4,
-     "d": 1,
-     "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Batsiashvili, Nino",
-     "title": "GM",
-     "fed": "GEO",
-     "rating": 2409,
-     "fideId": 13602993,
-     "pts": 4.5,
-     "games": 6,
-     "w": 4,
-     "d": 1,
-     "l": 1,
-     "rank": 7
+     "rank": 8
     }
    ],
    "indians": [
@@ -580,7 +580,33 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 7
+     "rank": 8
+    },
+    {
+     "name": "Vaishali, Rameshbabu",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2391,
+     "fideId": 5091756,
+     "pts": 4.5,
+     "games": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "rank": 8
+    },
+    {
+     "name": "Velpula Sarayu",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 1986,
+     "fideId": 45075204,
+     "pts": 4.5,
+     "games": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "rank": 8
     },
     {
      "name": "Dronavalli, Harika",
@@ -593,20 +619,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 13
-    },
-    {
-     "name": "Vaishali, Rameshbabu",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2391,
-     "fideId": 5091756,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 13
+     "rank": 18
     },
     {
      "name": "Vantika, Agrawal",
@@ -619,7 +632,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 13
+     "rank": 18
     },
     {
      "name": "Savitha Shri B",
@@ -632,7 +645,7 @@
      "w": 4,
      "d": 0,
      "l": 2,
-     "rank": 13
+     "rank": 18
     },
     {
      "name": "Sahithi Varshini M",
@@ -645,20 +658,7 @@
      "w": 3,
      "d": 1,
      "l": 2,
-     "rank": 39
-    },
-    {
-     "name": "Velpula Sarayu",
-     "title": "WGM",
-     "fed": "IND",
-     "rating": 1986,
-     "fideId": 45075204,
-     "pts": 3.5,
-     "games": 5,
-     "w": 2,
-     "d": 3,
-     "l": 0,
-     "rank": 39
+     "rank": 40
     },
     {
      "name": "Charvi A",
@@ -671,19 +671,24 @@
      "w": 3,
      "d": 0,
      "l": 3,
-     "rank": 58
+     "rank": 59
     }
    ],
    "race": {
     "left": 6,
     "lead": 5.5,
     "fourth": 5,
-    "leaders": 1,
+    "leaders": 2,
     "inRace": [
      {
       "name": "Dzagnidze, Nana",
       "pts": 5.5,
       "fed": "GEO"
+     },
+     {
+      "name": "Mkrtchyan, Mariam",
+      "pts": 5.5,
+      "fed": "ARM"
      },
      {
       "name": "Zhu, Jiner",
@@ -711,6 +716,16 @@
       "fed": "CHN"
      },
      {
+      "name": "Tan, Zhongyi",
+      "pts": 4.5,
+      "fed": "CHN"
+     },
+     {
+      "name": "Lei, Tingjie",
+      "pts": 4.5,
+      "fed": "CHN"
+     },
+     {
       "name": "Koneru, Humpy",
       "pts": 4.5,
       "fed": "IND"
@@ -724,21 +739,6 @@
       "name": "Shuvalova, Polina",
       "pts": 4.5,
       "fed": "FID"
-     },
-     {
-      "name": "Batsiashvili, Nino",
-      "pts": 4.5,
-      "fed": "GEO"
-     },
-     {
-      "name": "Mkrtchyan, Mariam",
-      "pts": 4.5,
-      "fed": "ARM"
-     },
-     {
-      "name": "Hnatyshyn, Anastasiia",
-      "pts": 4.5,
-      "fed": "UKR"
      }
     ],
     "inRaceCount": 150,
@@ -746,129 +746,114 @@
    },
    "day": "2026-12-27",
    "upset": {
-    "round": 5,
-    "white": "Wafa, Shrook",
-    "black": "Kamalidenova, Meruert",
-    "whiteElo": 2087,
-    "blackElo": 2381,
+    "round": 6,
+    "white": "Velpula Sarayu",
+    "black": "Mungunzul, Bat-Erdene",
+    "whiteElo": 1986,
+    "blackElo": 2352,
     "result": "1-0",
-    "gap": 294,
-    "opening": "Sicilian Defense",
-    "eco": "B51",
-    "moves": 100,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-5/ho3aTQ6M/d1hQ8inv",
+    "gap": 366,
+    "opening": "Pirc Defense",
+    "eco": "B07",
+    "moves": 83,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-6/O1R3xvNS/jKBasWUG",
     "clock": [
      [
       1,
-      918,
+      919,
       919
      ],
      [
       5,
-      942,
-      951
+      915,
+      953
      ],
      [
       10,
-      899,
-      877
+      915,
+      976
      ],
      [
       15,
-      632,
-      705
+      779,
+      640
      ],
      [
       20,
-      346,
-      357
+      744,
+      539
      ],
      [
       25,
-      163,
-      182
+      566,
+      407
      ],
      [
       30,
-      101,
-      123
+      431,
+      217
      ],
      [
       35,
-      96,
-      72
+      391,
+      169
      ],
      [
       40,
-      111,
-      77
+      379,
+      135
      ],
      [
       45,
-      92,
-      54
+      256,
+      117
      ],
      [
       50,
-      97,
-      65
+      195,
+      105
      ],
      [
       55,
-      87,
-      70
+      101,
+      91
      ],
      [
       60,
-      106,
+      125,
       57
      ],
      [
       65,
-      107,
-      48
+      64,
+      27
      ],
      [
       70,
-      131,
-      51
+      36,
+      41
      ],
      [
       75,
-      144,
-      33
+      50,
+      56
      ],
      [
       80,
-      149,
-      43
+      68,
+      72
      ],
      [
-      85,
-      107,
-      47
-     ],
-     [
-      90,
       83,
-      36
-     ],
-     [
-      95,
-      85,
-      38
-     ],
-     [
-      100,
-      59,
+      74,
       null
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 30,
-    "of": 140
+    "games": 32,
+    "of": 148
    },
    "recap": {
     "day": "2026-12-27",
@@ -952,5 +937,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T13:28:11.937Z"
+ "updated": "2026-12-27T13:33:36.585Z"
 }
