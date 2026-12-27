@@ -13,6 +13,19 @@
    "players": 228,
    "top": [
     {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2701,
+     "fideId": 2020009,
+     "pts": 6.5,
+     "games": 8,
+     "w": 6,
+     "d": 1,
+     "l": 1,
+     "rank": 1
+    },
+    {
      "name": "Erigaisi, Arjun",
      "title": "GM",
      "fed": "IND",
@@ -23,7 +36,7 @@
      "w": 6,
      "d": 0,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Praggnanandhaa, R",
@@ -36,7 +49,7 @@
      "w": 6,
      "d": 0,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Carlsen, Magnus",
@@ -49,7 +62,7 @@
      "w": 4,
      "d": 3,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Artemiev, Vladislav",
@@ -62,20 +75,7 @@
      "w": 3,
      "d": 5,
      "l": 0,
-     "rank": 3
-    },
-    {
-     "name": "Caruana, Fabiano",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2701,
-     "fideId": 2020009,
-     "pts": 5.5,
-     "games": 7,
-     "w": 5,
-     "d": 1,
-     "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Sarana, Alexey",
@@ -88,7 +88,7 @@
      "w": 5,
      "d": 1,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Chigaev, Maksim",
@@ -101,7 +101,7 @@
      "w": 4,
      "d": 3,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Bu, Xiangzhi",
@@ -114,7 +114,7 @@
      "w": 3,
      "d": 5,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Livaic, Leon",
@@ -123,11 +123,11 @@
      "rating": 2528,
      "fideId": 14531534,
      "pts": 5.5,
-     "games": 7,
+     "games": 8,
      "w": 5,
      "d": 1,
-     "l": 1,
-     "rank": 3
+     "l": 2,
+     "rank": 4
     },
     {
      "name": "Ahmad, Khagan",
@@ -140,7 +140,7 @@
      "w": 4,
      "d": 3,
      "l": 0,
-     "rank": 3
+     "rank": 4
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 6,
      "d": 0,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Praggnanandhaa, R",
@@ -168,7 +168,7 @@
      "w": 6,
      "d": 0,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Pranesh M",
@@ -194,7 +194,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 30
+     "rank": 33
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -207,7 +207,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 30
+     "rank": 33
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 30
+     "rank": 33
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 30
+     "rank": 33
     },
     {
      "name": "Sadhwani, Raunak",
@@ -246,15 +246,20 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 61
+     "rank": 65
     }
    ],
    "race": {
     "left": 6,
-    "lead": 6,
+    "lead": 6.5,
     "fourth": 5.5,
-    "leaders": 2,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Caruana, Fabiano",
+      "pts": 6.5,
+      "fed": "USA"
+     },
      {
       "name": "Erigaisi, Arjun",
       "pts": 6,
@@ -274,11 +279,6 @@
       "name": "Artemiev, Vladislav",
       "pts": 5.5,
       "fed": "RUS"
-     },
-     {
-      "name": "Caruana, Fabiano",
-      "pts": 5.5,
-      "fed": "USA"
      },
      {
       "name": "Sarana, Alexey",
@@ -316,7 +316,7 @@
       "fed": "USA"
      }
     ],
-    "inRaceCount": 228,
+    "inRaceCount": 227,
     "inTop4": 228
    },
    "day": "2026-12-27",
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 42,
-    "of": 229
+    "games": 45,
+    "of": 239
    },
    "recap": {
     "day": "2026-12-27",
@@ -658,7 +658,7 @@
      "w": 3,
      "d": 1,
      "l": 2,
-     "rank": 42
+     "rank": 43
     },
     {
      "name": "Charvi A",
@@ -671,7 +671,7 @@
      "w": 3,
      "d": 0,
      "l": 3,
-     "rank": 61
+     "rank": 63
     }
    ],
    "race": {
@@ -852,8 +852,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 33,
-    "of": 152
+    "games": 34,
+    "of": 155
    },
    "recap": {
     "day": "2026-12-27",
@@ -937,5 +937,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T14:27:30.997Z"
+ "updated": "2026-12-27T14:36:28.329Z"
 }
