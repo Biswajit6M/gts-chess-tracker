@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 19,
-    "of": 111
+    "of": 112
    },
    "recap": {
     "day": "2026-12-27",
@@ -854,7 +854,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 14,
-    "of": 73
+    "of": 74
    },
    "recap": {
     "day": "2026-12-27",
@@ -923,5 +923,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T12:10:26.596Z"
+ "updated": "2026-12-27T12:15:01.999Z"
 }
