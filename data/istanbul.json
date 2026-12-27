@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 65,
-    "of": 339
+    "of": 340
    },
    "recap": {
     "day": "2026-12-27",
@@ -531,6 +531,19 @@
      "rank": 3
     },
     {
+     "name": "Muzychuk, Anna",
+     "title": "GM",
+     "fed": "UKR",
+     "rating": 2397,
+     "fideId": 14111330,
+     "pts": 5.5,
+     "games": 8,
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "rank": 3
+    },
+    {
      "name": "Song, Yuxin",
      "title": "IM",
      "fed": "CHN",
@@ -557,30 +570,17 @@
      "rank": 3
     },
     {
-     "name": "Tan, Zhongyi",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2502,
-     "fideId": 8603642,
-     "pts": 5,
-     "games": 7,
-     "w": 4,
-     "d": 2,
-     "l": 1,
-     "rank": 9
-    },
-    {
-     "name": "Lei, Tingjie",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2488,
-     "fideId": 8605114,
-     "pts": 5,
-     "games": 7,
-     "w": 4,
-     "d": 2,
-     "l": 1,
-     "rank": 9
+     "name": "Velpula Sarayu",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 1986,
+     "fideId": 45075204,
+     "pts": 5.5,
+     "games": 8,
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "rank": 3
     }
    ],
    "indians": [
@@ -603,12 +603,12 @@
      "fed": "IND",
      "rating": 1986,
      "fideId": 45075204,
-     "pts": 5,
-     "games": 7,
+     "pts": 5.5,
+     "games": 8,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 0,
-     "rank": 9
+     "rank": 3
     },
     {
      "name": "Dronavalli, Harika",
@@ -726,6 +726,11 @@
       "fed": "GRE"
      },
      {
+      "name": "Muzychuk, Anna",
+      "pts": 5.5,
+      "fed": "UKR"
+     },
+     {
       "name": "Song, Yuxin",
       "pts": 5.5,
       "fed": "CHN"
@@ -736,6 +741,11 @@
       "fed": "ARM"
      },
      {
+      "name": "Velpula Sarayu",
+      "pts": 5.5,
+      "fed": "IND"
+     },
+     {
       "name": "Tan, Zhongyi",
       "pts": 5,
       "fed": "CHN"
@@ -744,16 +754,6 @@
       "name": "Lei, Tingjie",
       "pts": 5,
       "fed": "CHN"
-     },
-     {
-      "name": "Zhu, Jiner",
-      "pts": 5,
-      "fed": "CHN"
-     },
-     {
-      "name": "Kosteniuk, Alexandra",
-      "pts": 5,
-      "fed": "SUI"
      }
     ],
     "inRaceCount": 128,
@@ -868,7 +868,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 44,
-    "of": 225
+    "of": 226
    },
    "recap": {
     "day": "2026-12-27",
@@ -967,5 +967,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T15:23:37.193Z"
+ "updated": "2026-12-27T15:41:48.999Z"
 }
