@@ -181,7 +181,7 @@
      "w": 2,
      "d": 4,
      "l": 0,
-     "rank": 19
+     "rank": 21
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -194,7 +194,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 19
+     "rank": 21
     },
     {
      "name": "Sadhwani, Raunak",
@@ -207,7 +207,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 19
+     "rank": 21
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 4,
      "l": 0,
-     "rank": 19
+     "rank": 21
     },
     {
      "name": "Pranesh M",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 19
+     "rank": 21
     },
     {
      "name": "Karthikeyan, Murali",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 19
+     "rank": 21
     }
    ],
    "race": {
@@ -306,14 +306,14 @@
       "fed": "UKR"
      },
      {
+      "name": "Sargissian, Gabriel",
+      "pts": 4.5,
+      "fed": "ARM"
+     },
+     {
       "name": "Grandelius, Nils",
       "pts": 4.5,
       "fed": "SWE"
-     },
-     {
-      "name": "Deac, Bogdan-Daniel",
-      "pts": 4.5,
-      "fed": "ROU"
      }
     ],
     "inRaceCount": 228,
@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 20,
-    "of": 114
+    "of": 116
    },
    "recap": {
     "day": "2026-12-27",
@@ -923,5 +923,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T12:56:06.507Z"
+ "updated": "2026-12-27T13:01:30.569Z"
 }
