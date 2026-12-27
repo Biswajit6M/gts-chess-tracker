@@ -220,7 +220,7 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 34
+     "rank": 35
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 34
+     "rank": 35
     },
     {
      "name": "Sadhwani, Raunak",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 3,
      "l": 2,
-     "rank": 64
+     "rank": 65
     }
    ],
    "race": {
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 65,
-    "of": 340
+    "games": 66,
+    "of": 344
    },
    "recap": {
     "day": "2026-12-27",
@@ -621,7 +621,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -634,7 +634,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Savitha Shri B",
@@ -647,7 +647,7 @@
      "w": 4,
      "d": 1,
      "l": 2,
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Vantika, Agrawal",
@@ -660,7 +660,7 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 42
+     "rank": 43
     },
     {
      "name": "Charvi A",
@@ -673,7 +673,7 @@
      "w": 4,
      "d": 0,
      "l": 3,
-     "rank": 42
+     "rank": 43
     },
     {
      "name": "Gomes, Mary Ann",
@@ -868,7 +868,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 44,
-    "of": 226
+    "of": 227
    },
    "recap": {
     "day": "2026-12-27",
@@ -967,5 +967,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T15:41:48.999Z"
+ "updated": "2026-12-27T15:51:06.135Z"
 }
