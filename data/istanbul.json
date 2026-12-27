@@ -197,6 +197,19 @@
      "rank": 6
     },
     {
+     "name": "Pranesh M",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2552,
+     "fideId": 35028600,
+     "pts": 4,
+     "games": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "rank": 6
+    },
+    {
      "name": "Nihal, Sarin",
      "title": "GM",
      "fed": "IND",
@@ -207,7 +220,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 20
+     "rank": 22
     },
     {
      "name": "Pranav, V",
@@ -220,20 +233,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 20
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2552,
-     "fideId": 35028600,
-     "pts": 3.5,
-     "games": 5,
-     "w": 3,
-     "d": 1,
-     "l": 1,
-     "rank": 20
+     "rank": 22
     },
     {
      "name": "Mitrabha, Guha",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 20
+     "rank": 22
     }
    ],
    "race": {
@@ -320,11 +320,60 @@
     "inTop4": 228
    },
    "day": "2026-12-27",
-   "upset": null,
+   "upset": {
+    "round": 6,
+    "white": "Kilic, Eray",
+    "black": "Bellahcene, Bilel",
+    "whiteElo": 2449,
+    "blackElo": 2571,
+    "result": "1-0",
+    "gap": 122,
+    "opening": "Sicilian Defense",
+    "eco": "B83",
+    "moves": 28,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-6/ZNfpgTAm/AF7EoTEs",
+    "clock": [
+     [
+      1,
+      918,
+      919
+     ],
+     [
+      5,
+      943,
+      920
+     ],
+     [
+      10,
+      894,
+      818
+     ],
+     [
+      15,
+      820,
+      263
+     ],
+     [
+      20,
+      725,
+      136
+     ],
+     [
+      25,
+      653,
+      99
+     ],
+     [
+      28,
+      535,
+      null
+     ]
+    ]
+   },
    "opening": {
     "name": "Queen's Gambit Declined",
-    "games": 2,
-    "of": 5
+    "games": 3,
+    "of": 10
    },
    "recap": null
   },
@@ -440,6 +489,19 @@
      "rank": 5
     },
     {
+     "name": "Mungunzul, Bat-Erdene",
+     "title": "WGM",
+     "fed": "MGL",
+     "rating": 2352,
+     "fideId": 4902831,
+     "pts": 3.5,
+     "games": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "rank": 5
+    },
+    {
      "name": "Vantika, Agrawal",
      "title": "IM",
      "fed": "IND",
@@ -450,19 +512,6 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Gunina, Valentina",
-     "title": "GM",
-     "fed": "FID",
-     "rating": 2309,
-     "fideId": 4167570,
-     "pts": 3.5,
-     "games": 5,
-     "w": 3,
-     "d": 1,
-     "l": 1,
      "rank": 5
     }
    ],
@@ -494,6 +543,19 @@
      "rank": 5
     },
     {
+     "name": "Sahithi Varshini M",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 2272,
+     "fideId": 45095248,
+     "pts": 3.5,
+     "games": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "rank": 5
+    },
+    {
      "name": "Savitha Shri B",
      "title": "IM",
      "fed": "IND",
@@ -504,20 +566,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 13
-    },
-    {
-     "name": "Sahithi Varshini M",
-     "title": "WGM",
-     "fed": "IND",
-     "rating": 2272,
-     "fideId": 45095248,
-     "pts": 3,
-     "games": 4,
-     "w": 3,
-     "d": 0,
-     "l": 1,
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Velpula Sarayu",
@@ -530,7 +579,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Charvi A",
@@ -543,7 +592,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Dronavalli, Harika",
@@ -619,6 +668,11 @@
       "fed": "IND"
      },
      {
+      "name": "Mungunzul, Bat-Erdene",
+      "pts": 3.5,
+      "fed": "MGL"
+     },
+     {
       "name": "Vantika, Agrawal",
       "pts": 3.5,
       "fed": "IND"
@@ -630,11 +684,6 @@
      },
      {
       "name": "Tokhirjonova, Gulrukhbegim",
-      "pts": 3.5,
-      "fed": "UZB"
-     },
-     {
-      "name": "Imomkuzieva, Nilufarkhon",
       "pts": 3.5,
       "fed": "UZB"
      }
@@ -691,7 +740,7 @@
    "opening": {
     "name": "Slav Defense",
     "games": 1,
-    "of": 2
+    "of": 4
    },
    "recap": null
   },
@@ -742,5 +791,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T11:34:50.753Z"
+ "updated": "2026-12-27T11:39:55.931Z"
 }
