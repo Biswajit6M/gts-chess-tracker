@@ -197,6 +197,19 @@
      "rank": 10
     },
     {
+     "name": "Pranav, V",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2594,
+     "fideId": 25060783,
+     "pts": 5.5,
+     "games": 8,
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "rank": 10
+    },
+    {
      "name": "Aravindh, Chithambaram VR.",
      "title": "GM",
      "fed": "IND",
@@ -207,7 +220,7 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 31
+     "rank": 34
     },
     {
      "name": "Karthikeyan, Murali",
@@ -220,7 +233,7 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 31
+     "rank": 34
     },
     {
      "name": "Sadhwani, Raunak",
@@ -233,20 +246,7 @@
      "w": 3,
      "d": 3,
      "l": 2,
-     "rank": 63
-    },
-    {
-     "name": "Pranav, V",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2594,
-     "fideId": 25060783,
-     "pts": 4.5,
-     "games": 7,
-     "w": 2,
-     "d": 5,
-     "l": 0,
-     "rank": 63
+     "rank": 64
     }
    ],
    "race": {
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 62,
-    "of": 331
+    "games": 64,
+    "of": 338
    },
    "recap": {
     "day": "2026-12-27",
@@ -621,7 +621,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -634,7 +634,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Savitha Shri B",
@@ -647,7 +647,7 @@
      "w": 4,
      "d": 1,
      "l": 2,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Vantika, Agrawal",
@@ -660,7 +660,7 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 41
+     "rank": 42
     },
     {
      "name": "Charvi A",
@@ -673,7 +673,7 @@
      "w": 4,
      "d": 0,
      "l": 3,
-     "rank": 41
+     "rank": 42
     },
     {
      "name": "Gomes, Mary Ann",
@@ -868,7 +868,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 44,
-    "of": 222
+    "of": 224
    },
    "recap": {
     "day": "2026-12-27",
@@ -967,5 +967,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T14:57:33.469Z"
+ "updated": "2026-12-27T15:06:33.169Z"
 }
