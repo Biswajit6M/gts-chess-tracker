@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 19,
-    "of": 107
+    "of": 111
    },
    "recap": {
     "day": "2026-12-27",
@@ -502,6 +502,19 @@
      "rank": 5
     },
     {
+     "name": "Zhu, Jiner",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2444,
+     "fideId": 8608059,
+     "pts": 4,
+     "games": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "rank": 5
+    },
+    {
      "name": "Muzychuk, Mariya",
      "title": "GM",
      "fed": "UKR",
@@ -538,19 +551,6 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 5
-    },
-    {
-     "name": "Muzychuk, Anna",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2397,
-     "fideId": 14111330,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
      "rank": 5
     }
    ],
@@ -592,7 +592,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Koneru, Humpy",
@@ -605,7 +605,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Sahithi Varshini M",
@@ -618,7 +618,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Velpula Sarayu",
@@ -631,7 +631,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 16
+     "rank": 17
     },
     {
      "name": "Savitha Shri B",
@@ -644,7 +644,7 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 34
+     "rank": 35
     },
     {
      "name": "Charvi A",
@@ -657,7 +657,7 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 34
+     "rank": 35
     }
    ],
    "race": {
@@ -697,6 +697,11 @@
       "fed": "CHN"
      },
      {
+      "name": "Zhu, Jiner",
+      "pts": 4,
+      "fed": "CHN"
+     },
+     {
       "name": "Muzychuk, Mariya",
       "pts": 4,
       "fed": "UKR"
@@ -720,11 +725,6 @@
       "name": "Vaishali, Rameshbabu",
       "pts": 4,
       "fed": "IND"
-     },
-     {
-      "name": "Shukhman, Anna",
-      "pts": 4,
-      "fed": "FID"
      }
     ],
     "inRaceCount": 150,
@@ -733,78 +733,128 @@
    "day": "2026-12-27",
    "upset": {
     "round": 5,
-    "white": "Ostensson, Julia",
-    "black": "Buyuk, Ecrin Efsa",
-    "whiteElo": 2013,
-    "blackElo": 1735,
-    "result": "0-1",
-    "gap": 278,
-    "opening": "Semi-Slav Defense",
-    "eco": "D43",
-    "moves": 47,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-5/ho3aTQ6M/G2S9xt7M",
+    "white": "Wafa, Shrook",
+    "black": "Kamalidenova, Meruert",
+    "whiteElo": 2087,
+    "blackElo": 2381,
+    "result": "1-0",
+    "gap": 294,
+    "opening": "Sicilian Defense",
+    "eco": "B51",
+    "moves": 100,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-5/ho3aTQ6M/d1hQ8inv",
     "clock": [
      [
       1,
       918,
-      918
+      919
      ],
      [
       5,
-      952,
-      925
+      942,
+      951
      ],
      [
       10,
-      932,
-      541
+      899,
+      877
      ],
      [
       15,
-      425,
-      255
+      632,
+      705
      ],
      [
       20,
-      24,
-      142
+      346,
+      357
      ],
      [
       25,
-      14,
-      75
+      163,
+      182
      ],
      [
       30,
-      32,
-      94
+      101,
+      123
      ],
      [
       35,
-      19,
-      85
+      96,
+      72
      ],
      [
       40,
-      29,
-      93
+      111,
+      77
      ],
      [
       45,
-      38,
-      120
+      92,
+      54
      ],
      [
-      47,
-      36,
-      128
+      50,
+      97,
+      65
+     ],
+     [
+      55,
+      87,
+      70
+     ],
+     [
+      60,
+      106,
+      57
+     ],
+     [
+      65,
+      107,
+      48
+     ],
+     [
+      70,
+      131,
+      51
+     ],
+     [
+      75,
+      144,
+      33
+     ],
+     [
+      80,
+      149,
+      43
+     ],
+     [
+      85,
+      107,
+      47
+     ],
+     [
+      90,
+      83,
+      36
+     ],
+     [
+      95,
+      85,
+      38
+     ],
+     [
+      100,
+      59,
+      null
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 13,
-    "of": 70
+    "games": 14,
+    "of": 73
    },
    "recap": {
     "day": "2026-12-27",
@@ -873,5 +923,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T12:05:22.680Z"
+ "updated": "2026-12-27T12:10:26.596Z"
 }
