@@ -52,6 +52,19 @@
      "rank": 3
     },
     {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2701,
+     "fideId": 2020009,
+     "pts": 5.5,
+     "games": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
+     "rank": 3
+    },
+    {
      "name": "Sarana, Alexey",
      "title": "GM",
      "fed": "SRB",
@@ -114,7 +127,7 @@
      "w": 4,
      "d": 2,
      "l": 1,
-     "rank": 8
+     "rank": 9
     },
     {
      "name": "Aronian, Levon",
@@ -127,20 +140,7 @@
      "w": 4,
      "d": 2,
      "l": 1,
-     "rank": 8
-    },
-    {
-     "name": "Artemiev, Vladislav",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2707,
-     "fideId": 24101605,
-     "pts": 5,
-     "games": 7,
-     "w": 3,
-     "d": 4,
-     "l": 0,
-     "rank": 8
+     "rank": 9
     }
    ],
    "indians": [
@@ -171,6 +171,19 @@
      "rank": 1
     },
     {
+     "name": "Pranesh M",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2552,
+     "fideId": 35028600,
+     "pts": 5,
+     "games": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "rank": 9
+    },
+    {
      "name": "Nihal, Sarin",
      "title": "GM",
      "fed": "IND",
@@ -181,7 +194,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 24
+     "rank": 27
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -194,7 +207,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 24
+     "rank": 27
     },
     {
      "name": "Pranav, V",
@@ -207,7 +220,20 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 24
+     "rank": 27
+    },
+    {
+     "name": "Karthikeyan, Murali",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2524,
+     "fideId": 5074452,
+     "pts": 4.5,
+     "games": 7,
+     "w": 3,
+     "d": 3,
+     "l": 1,
+     "rank": 27
     },
     {
      "name": "Sadhwani, Raunak",
@@ -220,33 +246,7 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 56
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2552,
-     "fideId": 35028600,
-     "pts": 4,
-     "games": 6,
-     "w": 3,
-     "d": 2,
-     "l": 1,
-     "rank": 56
-    },
-    {
-     "name": "Karthikeyan, Murali",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2524,
-     "fideId": 5074452,
-     "pts": 4,
-     "games": 6,
-     "w": 3,
-     "d": 2,
-     "l": 1,
-     "rank": 56
+     "rank": 60
     }
    ],
    "race": {
@@ -269,6 +269,11 @@
       "name": "Carlsen, Magnus",
       "pts": 5.5,
       "fed": "NOR"
+     },
+     {
+      "name": "Caruana, Fabiano",
+      "pts": 5.5,
+      "fed": "USA"
      },
      {
       "name": "Sarana, Alexey",
@@ -309,11 +314,6 @@
       "name": "Abdusattorov, Nodirbek",
       "pts": 5,
       "fed": "UZB"
-     },
-     {
-      "name": "Vachier-Lagrave, Maxime",
-      "pts": 5,
-      "fed": "FRA"
      }
     ],
     "inRaceCount": 228,
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 40,
-    "of": 221
+    "games": 42,
+    "of": 225
    },
    "recap": {
     "day": "2026-12-27",
@@ -937,5 +937,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T13:38:56.040Z"
+ "updated": "2026-12-27T13:44:06.383Z"
 }
