@@ -117,6 +117,19 @@
      "rank": 6
     },
     {
+     "name": "Aronian, Levon",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2727,
+     "fideId": 13300474,
+     "pts": 4,
+     "games": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "rank": 6
+    },
+    {
      "name": "Caruana, Fabiano",
      "title": "GM",
      "fed": "USA",
@@ -127,19 +140,6 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 6
-    },
-    {
-     "name": "Niemann, Hans Moke",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2694,
-     "fideId": 2093596,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
      "rank": 6
     }
    ],
@@ -207,7 +207,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 17
+     "rank": 20
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 3,
      "l": 0,
-     "rank": 17
+     "rank": 20
     },
     {
      "name": "Pranesh M",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 17
+     "rank": 20
     },
     {
      "name": "Mitrabha, Guha",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 17
+     "rank": 20
     }
    ],
    "race": {
@@ -296,6 +296,11 @@
       "fed": "IND"
      },
      {
+      "name": "Aronian, Levon",
+      "pts": 4,
+      "fed": "USA"
+     },
+     {
       "name": "Caruana, Fabiano",
       "pts": 4,
       "fed": "USA"
@@ -306,14 +311,9 @@
       "fed": "USA"
      },
      {
-      "name": "Lazavik, Denis",
+      "name": "Dubov, Daniil",
       "pts": 4,
-      "fed": "BLR"
-     },
-     {
-      "name": "Aravindh, Chithambaram VR.",
-      "pts": 4,
-      "fed": "IND"
+      "fed": "RUS"
      }
     ],
     "inRaceCount": 228,
@@ -322,9 +322,9 @@
    "day": "2026-12-27",
    "upset": null,
    "opening": {
-    "name": "Neo-Grünfeld Defense",
-    "games": 1,
-    "of": 2
+    "name": "Queen's Gambit Declined",
+    "games": 2,
+    "of": 5
    },
    "recap": null
   },
@@ -556,7 +556,7 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 33
+     "rank": 34
     },
     {
      "name": "Koneru, Humpy",
@@ -569,7 +569,7 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 33
+     "rank": 34
     }
    ],
    "race": {
@@ -643,11 +643,55 @@
     "inTop4": 150
    },
    "day": "2026-12-27",
-   "upset": null,
+   "upset": {
+    "round": 5,
+    "white": "Vo, Thi Kim Phung",
+    "black": "Beydullayeva, Govhar",
+    "whiteElo": 2124,
+    "blackElo": 2241,
+    "result": "1-0",
+    "gap": 117,
+    "opening": "Nimzo-Indian Defense",
+    "eco": "E30",
+    "moves": 23,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-5/ho3aTQ6M/LNCluQaf",
+    "clock": [
+     [
+      1,
+      918,
+      919
+     ],
+     [
+      5,
+      880,
+      946
+     ],
+     [
+      10,
+      830,
+      922
+     ],
+     [
+      15,
+      608,
+      409
+     ],
+     [
+      20,
+      491,
+      377
+     ],
+     [
+      23,
+      491,
+      null
+     ]
+    ]
+   },
    "opening": {
     "name": "Slav Defense",
     "games": 1,
-    "of": 1
+    "of": 2
    },
    "recap": null
   },
@@ -698,5 +742,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T11:29:45.399Z"
+ "updated": "2026-12-27T11:34:50.753Z"
 }
