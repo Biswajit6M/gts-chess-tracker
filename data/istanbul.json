@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 8,
-   "inPlay": 9,
+   "complete": 9,
+   "inPlay": null,
    "players": 228,
    "top": [
     {
@@ -250,7 +250,7 @@
     }
    ],
    "race": {
-    "left": 5,
+    "left": 4,
     "lead": 7,
     "fourth": 7,
     "leaders": 6,
@@ -316,8 +316,8 @@
       "fed": "IND"
      }
     ],
-    "inRaceCount": 221,
-    "inTop4": 221
+    "inRaceCount": 209,
+    "inTop4": 209
    },
    "day": "2026-12-27",
    "upset": {
@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 88,
-    "of": 451
+    "of": 452
    },
    "recap": {
     "day": "2026-12-27",
@@ -997,5 +997,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T16:31:16.872Z"
+ "updated": "2026-12-27T16:36:47.217Z"
 }
