@@ -26,6 +26,32 @@
      "rank": 1
     },
     {
+     "name": "Vachier-Lagrave, Maxime",
+     "title": "GM",
+     "fed": "FRA",
+     "rating": 2695,
+     "fideId": 623539,
+     "pts": 4.5,
+     "games": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "rank": 2
+    },
+    {
+     "name": "Bu, Xiangzhi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2581,
+     "fideId": 8601445,
+     "pts": 4.5,
+     "games": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "rank": 2
+    },
+    {
      "name": "Livaic, Leon",
      "title": "GM",
      "fed": "CRO",
@@ -62,7 +88,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Erigaisi, Arjun",
@@ -75,7 +101,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Praggnanandhaa, R",
@@ -88,7 +114,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Caruana, Fabiano",
@@ -101,20 +127,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 4
-    },
-    {
-     "name": "Vachier-Lagrave, Maxime",
-     "title": "GM",
-     "fed": "FRA",
-     "rating": 2695,
-     "fideId": 623539,
-     "pts": 4,
-     "games": 5,
-     "w": 4,
-     "d": 0,
-     "l": 1,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Niemann, Hans Moke",
@@ -127,20 +140,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 4
-    },
-    {
-     "name": "Lazavik, Denis",
-     "title": "GM",
-     "fed": "BLR",
-     "rating": 2626,
-     "fideId": 13515110,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 4
+     "rank": 6
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Praggnanandhaa, R",
@@ -168,7 +168,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -181,7 +181,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Sadhwani, Raunak",
@@ -194,7 +194,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Nihal, Sarin",
@@ -252,13 +252,23 @@
    "race": {
     "left": 8,
     "lead": 5,
-    "fourth": 4,
+    "fourth": 4.5,
     "leaders": 1,
     "inRace": [
      {
       "name": "Sarana, Alexey",
       "pts": 5,
       "fed": "SRB"
+     },
+     {
+      "name": "Vachier-Lagrave, Maxime",
+      "pts": 4.5,
+      "fed": "FRA"
+     },
+     {
+      "name": "Bu, Xiangzhi",
+      "pts": 4.5,
+      "fed": "CHN"
      },
      {
       "name": "Livaic, Leon",
@@ -291,11 +301,6 @@
       "fed": "USA"
      },
      {
-      "name": "Vachier-Lagrave, Maxime",
-      "pts": 4,
-      "fed": "FRA"
-     },
-     {
       "name": "Niemann, Hans Moke",
       "pts": 4,
       "fed": "USA"
@@ -309,11 +314,6 @@
       "name": "Aravindh, Chithambaram VR.",
       "pts": 4,
       "fed": "IND"
-     },
-     {
-      "name": "Grandelius, Nils",
-      "pts": 4,
-      "fed": "SWE"
      }
     ],
     "inRaceCount": 228,
@@ -322,9 +322,9 @@
    "day": "2026-12-27",
    "upset": null,
    "opening": {
-    "name": "Queen's Gambit Declined",
+    "name": "Neo-Grünfeld Defense",
     "games": 1,
-    "of": 1
+    "of": 2
    },
    "recap": null
   },
@@ -414,6 +414,19 @@
      "rank": 5
     },
     {
+     "name": "Shuvalova, Polina",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2423,
+     "fideId": 24171760,
+     "pts": 3.5,
+     "games": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "rank": 5
+    },
+    {
      "name": "Vaishali, Rameshbabu",
      "title": "GM",
      "fed": "IND",
@@ -440,29 +453,16 @@
      "rank": 5
     },
     {
-     "name": "Tokhirjonova, Gulrukhbegim",
-     "title": "IM",
-     "fed": "UZB",
-     "rating": 2275,
-     "fideId": 14203626,
+     "name": "Gunina, Valentina",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2309,
+     "fideId": 4167570,
      "pts": 3.5,
-     "games": 4,
+     "games": 5,
      "w": 3,
      "d": 1,
-     "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Imomkuzieva, Nilufarkhon",
-     "title": "WIM",
-     "fed": "UZB",
-     "rating": 2084,
-     "fideId": 14216736,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
+     "l": 1,
      "rank": 5
     }
    ],
@@ -504,7 +504,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 11
+     "rank": 13
     },
     {
      "name": "Sahithi Varshini M",
@@ -517,7 +517,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 11
+     "rank": 13
     },
     {
      "name": "Velpula Sarayu",
@@ -530,7 +530,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 11
+     "rank": 13
     },
     {
      "name": "Charvi A",
@@ -543,7 +543,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 11
+     "rank": 13
     },
     {
      "name": "Dronavalli, Harika",
@@ -609,6 +609,11 @@
       "fed": "UKR"
      },
      {
+      "name": "Shuvalova, Polina",
+      "pts": 3.5,
+      "fed": "FID"
+     },
+     {
       "name": "Vaishali, Rameshbabu",
       "pts": 3.5,
       "fed": "IND"
@@ -619,6 +624,11 @@
       "fed": "IND"
      },
      {
+      "name": "Gunina, Valentina",
+      "pts": 3.5,
+      "fed": "FID"
+     },
+     {
       "name": "Tokhirjonova, Gulrukhbegim",
       "pts": 3.5,
       "fed": "UZB"
@@ -627,152 +637,19 @@
       "name": "Imomkuzieva, Nilufarkhon",
       "pts": 3.5,
       "fed": "UZB"
-     },
-     {
-      "name": "Lei, Tingjie",
-      "pts": 3,
-      "fed": "CHN"
-     },
-     {
-      "name": "Zhu, Jiner",
-      "pts": 3,
-      "fed": "CHN"
      }
     ],
     "inRaceCount": 150,
     "inTop4": 150
    },
-   "day": "2026-12-26",
-   "upset": {
-    "round": 4,
-    "white": "Zhao, Xue",
-    "black": "Charvi A",
-    "whiteElo": 2411,
-    "blackElo": 1945,
-    "result": "0-1",
-    "gap": 466,
-    "opening": "Sicilian Defense",
-    "eco": "B52",
-    "moves": 36,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-4/gdjUKCRw/rhyJxHqr",
-    "clock": [
-     [
-      1,
-      918,
-      920
-     ],
-     [
-      5,
-      873,
-      927
-     ],
-     [
-      10,
-      591,
-      830
-     ],
-     [
-      15,
-      471,
-      440
-     ],
-     [
-      20,
-      287,
-      262
-     ],
-     [
-      25,
-      188,
-      230
-     ],
-     [
-      30,
-      129,
-      245
-     ],
-     [
-      35,
-      39,
-      202
-     ],
-     [
-      36,
-      48,
-      211
-     ]
-    ]
-   },
+   "day": "2026-12-27",
+   "upset": null,
    "opening": {
-    "name": "Sicilian Defense",
-    "games": 66,
-    "of": 300
+    "name": "Slav Defense",
+    "games": 1,
+    "of": 1
    },
-   "recap": {
-    "day": "2026-12-26",
-    "games": [
-     {
-      "round": 1,
-      "white": "Gvetadze, Sofio",
-      "black": "Tan, Zhongyi",
-      "whiteElo": 2243,
-      "blackElo": 2502,
-      "result": "0-1",
-      "moves": 35,
-      "opening": "Réti Opening",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-1/0RDeqYKY/SdoTQV7V",
-      "facts": [
-       "Turning point: 31.Nd2",
-       "Gvetadze thought 3:25 on 31.Nd2"
-      ]
-     },
-     {
-      "round": 2,
-      "white": "Tan, Zhongyi",
-      "black": "Voit, Daria",
-      "whiteElo": 2502,
-      "blackElo": 2284,
-      "result": "1-0",
-      "moves": 35,
-      "opening": "Queen's Gambit Declined",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-2/QIQQDb9B/DCICMywj",
-      "facts": [
-       "Voit's big mistake: 31...Nc3",
-       "Voit thought 4:11 on 22...f5"
-      ]
-     },
-     {
-      "round": 3,
-      "white": "Garifullina, Leya",
-      "black": "Tan, Zhongyi",
-      "whiteElo": 2321,
-      "blackElo": 2502,
-      "result": "0-1",
-      "moves": 73,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-3/oZXESHJF/EpL3e5bd",
-      "facts": [
-       "Garifullina's big mistake: 35.Kg2",
-       "Garifullina thought 4:11 on 23.Ne4"
-      ]
-     },
-     {
-      "round": 4,
-      "white": "Tan, Zhongyi",
-      "black": "Shukhman, Anna",
-      "whiteElo": 2502,
-      "blackElo": 2369,
-      "result": "1-0",
-      "moves": 48,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-4/gdjUKCRw/vmTT1jiM",
-      "facts": [
-       "Tan's big mistake: 31.Be6",
-       "Tan thought 3:58 on 19.Nc1"
-      ]
-     }
-    ]
-   }
+   "recap": null
   },
   "blitz-open": {
    "label": "Blitz · Open",
@@ -821,5 +698,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T11:24:40.661Z"
+ "updated": "2026-12-27T11:29:45.399Z"
 }
