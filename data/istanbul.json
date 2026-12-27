@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 6,
-   "inPlay": 7,
+   "complete": 7,
+   "inPlay": 8,
    "players": 228,
    "top": [
     {
@@ -194,7 +194,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -207,7 +207,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 27
+     "rank": 28
     },
     {
      "name": "Sadhwani, Raunak",
@@ -246,11 +246,11 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 60
+     "rank": 61
     }
    ],
    "race": {
-    "left": 7,
+    "left": 6,
     "lead": 6,
     "fourth": 5.5,
     "leaders": 2,
@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 42,
-    "of": 225
+    "of": 226
    },
    "recap": {
     "day": "2026-12-27",
@@ -434,7 +434,7 @@
    "label": "Rapid · Women",
    "rounds": 11,
    "complete": 6,
-   "inPlay": null,
+   "inPlay": 7,
    "players": 150,
    "top": [
     {
@@ -937,5 +937,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T13:44:06.383Z"
+ "updated": "2026-12-27T13:52:24.559Z"
 }
