@@ -52,6 +52,19 @@
      "rank": 3
     },
     {
+     "name": "Artemiev, Vladislav",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2707,
+     "fideId": 24101605,
+     "pts": 5.5,
+     "games": 8,
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "rank": 3
+    },
+    {
      "name": "Caruana, Fabiano",
      "title": "GM",
      "fed": "USA",
@@ -91,6 +104,19 @@
      "rank": 3
     },
     {
+     "name": "Bu, Xiangzhi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2581,
+     "fideId": 8601445,
+     "pts": 5.5,
+     "games": 8,
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "rank": 3
+    },
+    {
      "name": "Livaic, Leon",
      "title": "GM",
      "fed": "CRO",
@@ -115,32 +141,6 @@
      "d": 3,
      "l": 0,
      "rank": 3
-    },
-    {
-     "name": "Nepomniachtchi, Ian",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2731,
-     "fideId": 4168119,
-     "pts": 5,
-     "games": 7,
-     "w": 4,
-     "d": 2,
-     "l": 1,
-     "rank": 9
-    },
-    {
-     "name": "Aronian, Levon",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2727,
-     "fideId": 13300474,
-     "pts": 5,
-     "games": 7,
-     "w": 4,
-     "d": 2,
-     "l": 1,
-     "rank": 9
     }
    ],
    "indians": [
@@ -181,7 +181,7 @@
      "w": 4,
      "d": 2,
      "l": 1,
-     "rank": 9
+     "rank": 11
     },
     {
      "name": "Nihal, Sarin",
@@ -194,7 +194,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -207,7 +207,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Pranav, V",
@@ -220,7 +220,7 @@
      "w": 2,
      "d": 5,
      "l": 0,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Sadhwani, Raunak",
@@ -271,6 +271,11 @@
       "fed": "NOR"
      },
      {
+      "name": "Artemiev, Vladislav",
+      "pts": 5.5,
+      "fed": "RUS"
+     },
+     {
       "name": "Caruana, Fabiano",
       "pts": 5.5,
       "fed": "USA"
@@ -284,6 +289,11 @@
       "name": "Chigaev, Maksim",
       "pts": 5.5,
       "fed": "ESP"
+     },
+     {
+      "name": "Bu, Xiangzhi",
+      "pts": 5.5,
+      "fed": "CHN"
      },
      {
       "name": "Livaic, Leon",
@@ -304,16 +314,6 @@
       "name": "Aronian, Levon",
       "pts": 5,
       "fed": "USA"
-     },
-     {
-      "name": "Artemiev, Vladislav",
-      "pts": 5,
-      "fed": "RUS"
-     },
-     {
-      "name": "Abdusattorov, Nodirbek",
-      "pts": 5,
-      "fed": "UZB"
      }
     ],
     "inRaceCount": 228,
@@ -393,7 +393,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 42,
-    "of": 226
+    "of": 229
    },
    "recap": {
     "day": "2026-12-27",
@@ -937,5 +937,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T13:52:24.559Z"
+ "updated": "2026-12-27T14:18:28.804Z"
 }
