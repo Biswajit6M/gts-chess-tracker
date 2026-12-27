@@ -438,6 +438,19 @@
    "players": 150,
    "top": [
     {
+     "name": "Muzychuk, Mariya",
+     "title": "GM",
+     "fed": "UKR",
+     "rating": 2423,
+     "fideId": 14114550,
+     "pts": 5.5,
+     "games": 7,
+     "w": 4,
+     "d": 3,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Dzagnidze, Nana",
      "title": "GM",
      "fed": "GEO",
@@ -448,6 +461,19 @@
      "w": 5,
      "d": 1,
      "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Song, Yuxin",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2343,
+     "fideId": 8614300,
+     "pts": 5.5,
+     "games": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
      "rank": 1
     },
     {
@@ -474,20 +500,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 3
-    },
-    {
-     "name": "Muzychuk, Mariya",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2423,
-     "fideId": 14114550,
-     "pts": 5,
-     "games": 6,
-     "w": 4,
-     "d": 2,
-     "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Tsolakidou, Stavroula",
@@ -500,7 +513,7 @@
      "w": 4,
      "d": 2,
      "l": 0,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Lagno, Kateryna",
@@ -513,20 +526,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 3
-    },
-    {
-     "name": "Song, Yuxin",
-     "title": "IM",
-     "fed": "CHN",
-     "rating": 2343,
-     "fideId": 8614300,
-     "pts": 5,
-     "games": 6,
-     "w": 5,
-     "d": 0,
-     "l": 1,
-     "rank": 3
+     "rank": 5
     },
     {
      "name": "Tan, Zhongyi",
@@ -677,13 +677,23 @@
    "race": {
     "left": 5,
     "lead": 5.5,
-    "fourth": 5,
-    "leaders": 2,
+    "fourth": 5.5,
+    "leaders": 4,
     "inRace": [
+     {
+      "name": "Muzychuk, Mariya",
+      "pts": 5.5,
+      "fed": "UKR"
+     },
      {
       "name": "Dzagnidze, Nana",
       "pts": 5.5,
       "fed": "GEO"
+     },
+     {
+      "name": "Song, Yuxin",
+      "pts": 5.5,
+      "fed": "CHN"
      },
      {
       "name": "Mkrtchyan, Mariam",
@@ -696,11 +706,6 @@
       "fed": "CHN"
      },
      {
-      "name": "Muzychuk, Mariya",
-      "pts": 5,
-      "fed": "UKR"
-     },
-     {
       "name": "Tsolakidou, Stavroula",
       "pts": 5,
       "fed": "GRE"
@@ -709,11 +714,6 @@
       "name": "Lagno, Kateryna",
       "pts": 5,
       "fed": "RUS"
-     },
-     {
-      "name": "Song, Yuxin",
-      "pts": 5,
-      "fed": "CHN"
      },
      {
       "name": "Tan, Zhongyi",
@@ -742,7 +742,7 @@
      }
     ],
     "inRaceCount": 148,
-    "inTop4": 150
+    "inTop4": 148
    },
    "day": "2026-12-27",
    "upset": {
@@ -852,8 +852,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 32,
-    "of": 150
+    "games": 33,
+    "of": 152
    },
    "recap": {
     "day": "2026-12-27",
@@ -937,5 +937,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T14:18:28.804Z"
+ "updated": "2026-12-27T14:27:30.997Z"
 }
