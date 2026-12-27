@@ -65,6 +65,19 @@
      "rank": 1
     },
     {
+     "name": "Nepomniachtchi, Ian",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2731,
+     "fideId": 4168119,
+     "pts": 6,
+     "games": 9,
+     "w": 4,
+     "d": 4,
+     "l": 1,
+     "rank": 5
+    },
+    {
      "name": "Xiong, Jeffery",
      "title": "GM",
      "fed": "USA",
@@ -104,6 +117,19 @@
      "rank": 5
     },
     {
+     "name": "Shimanov, Aleksandr",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2589,
+     "fideId": 4198603,
+     "pts": 6,
+     "games": 9,
+     "w": 4,
+     "d": 4,
+     "l": 1,
+     "rank": 5
+    },
+    {
      "name": "Pranesh M",
      "title": "GM",
      "fed": "IND",
@@ -115,32 +141,6 @@
      "d": 2,
      "l": 1,
      "rank": 5
-    },
-    {
-     "name": "Ahmad, Khagan",
-     "title": "IM",
-     "fed": "AZE",
-     "rating": 2437,
-     "fideId": 13431552,
-     "pts": 6,
-     "games": 8,
-     "w": 4,
-     "d": 4,
-     "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Nepomniachtchi, Ian",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2731,
-     "fideId": 4168119,
-     "pts": 5.5,
-     "games": 8,
-     "w": 4,
-     "d": 3,
-     "l": 1,
-     "rank": 10
     }
    ],
    "indians": [
@@ -194,7 +194,7 @@
      "w": 3,
      "d": 5,
      "l": 0,
-     "rank": 10
+     "rank": 12
     },
     {
      "name": "Pranav, V",
@@ -207,7 +207,7 @@
      "w": 3,
      "d": 5,
      "l": 0,
-     "rank": 10
+     "rank": 12
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -220,7 +220,7 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 35
+     "rank": 36
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 35
+     "rank": 36
     },
     {
      "name": "Sadhwani, Raunak",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 3,
      "l": 2,
-     "rank": 65
+     "rank": 66
     }
    ],
    "race": {
@@ -276,6 +276,11 @@
       "fed": "USA"
      },
      {
+      "name": "Nepomniachtchi, Ian",
+      "pts": 6,
+      "fed": "RUS"
+     },
+     {
       "name": "Xiong, Jeffery",
       "pts": 6,
       "fed": "USA"
@@ -291,6 +296,11 @@
       "fed": "FRA"
      },
      {
+      "name": "Shimanov, Aleksandr",
+      "pts": 6,
+      "fed": "RUS"
+     },
+     {
       "name": "Pranesh M",
       "pts": 6,
       "fed": "IND"
@@ -301,19 +311,9 @@
       "fed": "AZE"
      },
      {
-      "name": "Nepomniachtchi, Ian",
-      "pts": 5.5,
-      "fed": "RUS"
-     },
-     {
       "name": "Nihal, Sarin",
       "pts": 5.5,
       "fed": "IND"
-     },
-     {
-      "name": "Artemiev, Vladislav",
-      "pts": 5.5,
-      "fed": "RUS"
      }
     ],
     "inRaceCount": 224,
@@ -392,8 +392,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 66,
-    "of": 344
+    "games": 69,
+    "of": 354
    },
    "recap": {
     "day": "2026-12-27",
@@ -621,7 +621,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -634,7 +634,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Savitha Shri B",
@@ -647,7 +647,7 @@
      "w": 4,
      "d": 1,
      "l": 2,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Vantika, Agrawal",
@@ -660,7 +660,7 @@
      "w": 3,
      "d": 2,
      "l": 2,
-     "rank": 43
+     "rank": 45
     },
     {
      "name": "Charvi A",
@@ -673,7 +673,7 @@
      "w": 4,
      "d": 0,
      "l": 3,
-     "rank": 43
+     "rank": 45
     },
     {
      "name": "Gomes, Mary Ann",
@@ -686,7 +686,7 @@
      "w": 2,
      "d": 3,
      "l": 2,
-     "rank": 65
+     "rank": 68
     }
    ],
    "race": {
@@ -868,7 +868,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 44,
-    "of": 227
+    "of": 231
    },
    "recap": {
     "day": "2026-12-27",
@@ -967,5 +967,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-27T15:51:06.135Z"
+ "updated": "2026-12-27T16:00:24.629Z"
 }
