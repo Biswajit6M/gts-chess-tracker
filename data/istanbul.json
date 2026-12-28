@@ -130,16 +130,16 @@
      "rank": 5
     },
     {
-     "name": "Chigaev, Maksim",
+     "name": "Deac, Bogdan-Daniel",
      "title": "GM",
-     "fed": "ESP",
-     "rating": 2587,
-     "fideId": 4108116,
+     "fed": "ROU",
+     "rating": 2609,
+     "fideId": 1226380,
      "pts": 8.5,
      "games": 13,
-     "w": 6,
-     "d": 5,
-     "l": 2,
+     "w": 4,
+     "d": 9,
+     "l": 0,
      "rank": 5
     }
    ],
@@ -207,7 +207,7 @@
      "w": 5,
      "d": 5,
      "l": 2,
-     "rank": 27
+     "rank": 29
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -301,23 +301,23 @@
       "fed": "NED"
      },
      {
+      "name": "Deac, Bogdan-Daniel",
+      "pts": 8.5,
+      "fed": "ROU"
+     },
+     {
       "name": "Chigaev, Maksim",
       "pts": 8.5,
       "fed": "ESP"
      },
      {
-      "name": "Makarian, Rudik",
+      "name": "Bu, Xiangzhi",
       "pts": 8.5,
-      "fed": "FID"
-     },
-     {
-      "name": "Pranesh M",
-      "pts": 8.5,
-      "fed": "IND"
+      "fed": "CHN"
      }
     ],
-    "inRaceCount": 26,
-    "inTop4": 26
+    "inRaceCount": 28,
+    "inTop4": 28
    },
    "day": "2026-12-28",
    "upset": {
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 79,
-    "of": 340
+    "of": 343
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T15:56:35.965Z"
+ "updated": "2026-12-28T16:02:35.791Z"
 }
