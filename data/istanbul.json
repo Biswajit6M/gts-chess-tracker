@@ -194,7 +194,7 @@
      "w": 4,
      "d": 5,
      "l": 1,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Pranesh M",
@@ -207,7 +207,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Karthikeyan, Murali",
@@ -220,7 +220,7 @@
      "w": 4,
      "d": 5,
      "l": 1,
-     "rank": 21
+     "rank": 22
     },
     {
      "name": "Nihal, Sarin",
@@ -233,7 +233,7 @@
      "w": 3,
      "d": 6,
      "l": 1,
-     "rank": 42
+     "rank": 44
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 6,
      "l": 1,
-     "rank": 42
+     "rank": 44
     }
    ],
    "race": {
@@ -311,13 +311,13 @@
       "fed": "AZE"
      },
      {
-      "name": "Abdusattorov, Nodirbek",
+      "name": "Nepomniachtchi, Ian",
       "pts": 7,
-      "fed": "UZB"
+      "fed": "RUS"
      }
     ],
-    "inRaceCount": 163,
-    "inTop4": 163
+    "inRaceCount": 165,
+    "inTop4": 165
    },
    "day": "2026-12-28",
    "upset": {
@@ -403,7 +403,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 32,
-    "of": 116
+    "of": 124
    },
    "recap": {
     "day": "2026-12-28",
@@ -511,6 +511,19 @@
      "rank": 2
     },
     {
+     "name": "Batsiashvili, Nino",
+     "title": "GM",
+     "fed": "GEO",
+     "rating": 2409,
+     "fideId": 13602993,
+     "pts": 7,
+     "games": 10,
+     "w": 6,
+     "d": 2,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Dzagnidze, Nana",
      "title": "GM",
      "fed": "GEO",
@@ -524,6 +537,19 @@
      "rank": 2
     },
     {
+     "name": "Song, Yuxin",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2343,
+     "fideId": 8614300,
+     "pts": 7,
+     "games": 10,
+     "w": 6,
+     "d": 2,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Zhu, Jiner",
      "title": "GM",
      "fed": "CHN",
@@ -534,33 +560,7 @@
      "w": 6,
      "d": 1,
      "l": 2,
-     "rank": 8
-    },
-    {
-     "name": "Muzychuk, Mariya",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2423,
-     "fideId": 14114550,
-     "pts": 6.5,
-     "games": 9,
-     "w": 5,
-     "d": 3,
-     "l": 1,
-     "rank": 8
-    },
-    {
-     "name": "Muzychuk, Anna",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2397,
-     "fideId": 14111330,
-     "pts": 6.5,
-     "games": 9,
-     "w": 4,
-     "d": 5,
-     "l": 0,
-     "rank": 8
+     "rank": 10
     }
    ],
    "indians": [
@@ -588,7 +588,7 @@
      "w": 3,
      "d": 6,
      "l": 0,
-     "rank": 15
+     "rank": 17
     },
     {
      "name": "Dronavalli, Harika",
@@ -706,9 +706,19 @@
       "fed": "FID"
      },
      {
+      "name": "Batsiashvili, Nino",
+      "pts": 7,
+      "fed": "GEO"
+     },
+     {
       "name": "Dzagnidze, Nana",
       "pts": 7,
       "fed": "GEO"
+     },
+     {
+      "name": "Song, Yuxin",
+      "pts": 7,
+      "fed": "CHN"
      },
      {
       "name": "Zhu, Jiner",
@@ -724,16 +734,6 @@
       "name": "Muzychuk, Anna",
       "pts": 6.5,
       "fed": "UKR"
-     },
-     {
-      "name": "Osmak, Yuliia",
-      "pts": 6.5,
-      "fed": "UKR"
-     },
-     {
-      "name": "Mungunzul, Bat-Erdene",
-      "pts": 6.5,
-      "fed": "MGL"
      }
     ],
     "inRaceCount": 43,
@@ -803,7 +803,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 16,
-    "of": 77
+    "of": 80
    },
    "recap": {
     "day": "2026-12-28",
@@ -872,5 +872,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T13:06:45.436Z"
+ "updated": "2026-12-28T13:16:13.341Z"
 }
