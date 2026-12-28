@@ -207,7 +207,7 @@
      "w": 4,
      "d": 5,
      "l": 2,
-     "rank": 39
+     "rank": 40
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -220,7 +220,7 @@
      "w": 3,
      "d": 7,
      "l": 1,
-     "rank": 39
+     "rank": 40
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,7 +233,7 @@
      "w": 4,
      "d": 5,
      "l": 2,
-     "rank": 39
+     "rank": 40
     },
     {
      "name": "Nihal, Sarin",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 6,
      "l": 2,
-     "rank": 74
+     "rank": 76
     }
    ],
    "race": {
@@ -316,8 +316,8 @@
       "fed": "FID"
      }
     ],
-    "inRaceCount": 73,
-    "inTop4": 99
+    "inRaceCount": 75,
+    "inTop4": 100
    },
    "day": "2026-12-28",
    "upset": {
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 57,
-    "of": 226
+    "of": 231
    },
    "recap": {
     "day": "2026-12-28",
@@ -596,7 +596,7 @@
      "w": 4,
      "d": 4,
      "l": 2,
-     "rank": 29
+     "rank": 30
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -609,7 +609,7 @@
      "w": 4,
      "d": 3,
      "l": 3,
-     "rank": 45
+     "rank": 46
     },
     {
      "name": "Gomes, Mary Ann",
@@ -622,7 +622,7 @@
      "w": 3,
      "d": 5,
      "l": 2,
-     "rank": 45
+     "rank": 46
     },
     {
      "name": "Sahithi Varshini M",
@@ -635,7 +635,7 @@
      "w": 5,
      "d": 1,
      "l": 4,
-     "rank": 45
+     "rank": 46
     },
     {
      "name": "Rakshitta Ravi",
@@ -648,7 +648,7 @@
      "w": 5,
      "d": 1,
      "l": 5,
-     "rank": 45
+     "rank": 46
     },
     {
      "name": "Vantika, Agrawal",
@@ -661,7 +661,7 @@
      "w": 3,
      "d": 4,
      "l": 3,
-     "rank": 70
+     "rank": 73
     }
    ],
    "race": {
@@ -702,7 +702,7 @@
      }
     ],
     "inRaceCount": 6,
-    "inTop4": 28
+    "inTop4": 29
    },
    "day": "2026-12-28",
    "upset": {
@@ -767,8 +767,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 28,
-    "of": 153
+    "games": 30,
+    "of": 159
    },
    "recap": {
     "day": "2026-12-28",
@@ -851,5 +851,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T14:33:05.241Z"
+ "updated": "2026-12-28T14:43:31.779Z"
 }
