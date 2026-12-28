@@ -197,6 +197,19 @@
      "rank": 5
     },
     {
+     "name": "Aravindh, Chithambaram VR.",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2612,
+     "fideId": 5072786,
+     "pts": 7.5,
+     "games": 13,
+     "w": 4,
+     "d": 7,
+     "l": 2,
+     "rank": 32
+    },
+    {
      "name": "Karthikeyan, Murali",
      "title": "GM",
      "fed": "IND",
@@ -207,7 +220,7 @@
      "w": 5,
      "d": 5,
      "l": 2,
-     "rank": 31
+     "rank": 32
     },
     {
      "name": "Nihal, Sarin",
@@ -220,20 +233,7 @@
      "w": 4,
      "d": 6,
      "l": 3,
-     "rank": 45
-    },
-    {
-     "name": "Aravindh, Chithambaram VR.",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2612,
-     "fideId": 5072786,
-     "pts": 7,
-     "games": 12,
-     "w": 4,
-     "d": 6,
-     "l": 2,
-     "rank": 45
+     "rank": 50
     },
     {
      "name": "Adhiban, B.",
@@ -246,7 +246,7 @@
      "w": 4,
      "d": 6,
      "l": 3,
-     "rank": 45
+     "rank": 50
     }
    ],
    "race": {
@@ -316,8 +316,8 @@
       "fed": "CHN"
      }
     ],
-    "inRaceCount": 30,
-    "inTop4": 30
+    "inRaceCount": 31,
+    "inTop4": 31
    },
    "day": "2026-12-28",
    "upset": {
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 82,
-    "of": 347
+    "games": 84,
+    "of": 358
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T16:08:24.990Z"
+ "updated": "2026-12-28T16:13:39.419Z"
 }
