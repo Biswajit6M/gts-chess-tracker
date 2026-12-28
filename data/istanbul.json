@@ -207,7 +207,7 @@
      "w": 4,
      "d": 7,
      "l": 2,
-     "rank": 32
+     "rank": 33
     },
     {
      "name": "Karthikeyan, Murali",
@@ -220,7 +220,7 @@
      "w": 5,
      "d": 5,
      "l": 2,
-     "rank": 32
+     "rank": 33
     },
     {
      "name": "Nihal, Sarin",
@@ -233,7 +233,7 @@
      "w": 4,
      "d": 6,
      "l": 3,
-     "rank": 50
+     "rank": 51
     },
     {
      "name": "Adhiban, B.",
@@ -246,7 +246,7 @@
      "w": 4,
      "d": 6,
      "l": 3,
-     "rank": 50
+     "rank": 51
     }
    ],
    "race": {
@@ -316,8 +316,8 @@
       "fed": "CHN"
      }
     ],
-    "inRaceCount": 31,
-    "inTop4": 31
+    "inRaceCount": 32,
+    "inTop4": 32
    },
    "day": "2026-12-28",
    "upset": {
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 84,
-    "of": 358
+    "games": 85,
+    "of": 363
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T16:13:39.419Z"
+ "updated": "2026-12-28T16:16:47.350Z"
 }
