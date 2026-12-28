@@ -316,8 +316,8 @@
       "fed": "UZB"
      }
     ],
-    "inRaceCount": 162,
-    "inTop4": 162
+    "inRaceCount": 163,
+    "inTop4": 163
    },
    "day": "2026-12-28",
    "upset": {
@@ -402,8 +402,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 31,
-    "of": 115
+    "games": 32,
+    "of": 116
    },
    "recap": {
     "day": "2026-12-28",
@@ -588,7 +588,7 @@
      "w": 3,
      "d": 6,
      "l": 0,
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Dronavalli, Harika",
@@ -731,9 +731,9 @@
       "fed": "UKR"
      },
      {
-      "name": "Salimova, Nurgyul",
+      "name": "Mungunzul, Bat-Erdene",
       "pts": 6.5,
-      "fed": "BUL"
+      "fed": "MGL"
      }
     ],
     "inRaceCount": 43,
@@ -803,7 +803,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 16,
-    "of": 75
+    "of": 77
    },
    "recap": {
     "day": "2026-12-28",
@@ -872,5 +872,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T12:59:37.426Z"
+ "updated": "2026-12-28T13:06:45.436Z"
 }
