@@ -207,7 +207,20 @@
      "w": 5,
      "d": 5,
      "l": 2,
-     "rank": 29
+     "rank": 31
+    },
+    {
+     "name": "Nihal, Sarin",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2712,
+     "fideId": 25092340,
+     "pts": 7,
+     "games": 13,
+     "w": 4,
+     "d": 6,
+     "l": 3,
+     "rank": 45
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -234,19 +247,6 @@
      "d": 6,
      "l": 3,
      "rank": 45
-    },
-    {
-     "name": "Sadhwani, Raunak",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2597,
-     "fideId": 35093487,
-     "pts": 6.5,
-     "games": 12,
-     "w": 4,
-     "d": 5,
-     "l": 3,
-     "rank": 77
     }
    ],
    "race": {
@@ -316,8 +316,8 @@
       "fed": "CHN"
      }
     ],
-    "inRaceCount": 28,
-    "inTop4": 28
+    "inRaceCount": 30,
+    "inTop4": 30
    },
    "day": "2026-12-28",
    "upset": {
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 79,
-    "of": 343
+    "games": 82,
+    "of": 347
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T16:02:35.791Z"
+ "updated": "2026-12-28T16:08:24.990Z"
 }
