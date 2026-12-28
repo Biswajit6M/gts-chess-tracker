@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 10,
-   "inPlay": 11,
+   "complete": 11,
+   "inPlay": null,
    "players": 228,
    "top": [
     {
@@ -250,7 +250,7 @@
     }
    ],
    "race": {
-    "left": 3,
+    "left": 2,
     "lead": 8.5,
     "fourth": 8,
     "leaders": 2,
@@ -316,8 +316,8 @@
       "fed": "FRA"
      }
     ],
-    "inRaceCount": 136,
-    "inTop4": 156
+    "inRaceCount": 73,
+    "inTop4": 99
    },
    "day": "2026-12-28",
    "upset": {
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 55,
-    "of": 221
+    "games": 56,
+    "of": 224
    },
    "recap": {
     "day": "2026-12-28",
@@ -423,8 +423,8 @@
   "rapid-women": {
    "label": "Rapid · Women",
    "rounds": 11,
-   "complete": 9,
-   "inPlay": 10,
+   "complete": 10,
+   "inPlay": 11,
    "players": 150,
    "top": [
     {
@@ -609,7 +609,7 @@
      "w": 4,
      "d": 3,
      "l": 3,
-     "rank": 43
+     "rank": 44
     },
     {
      "name": "Gomes, Mary Ann",
@@ -622,7 +622,7 @@
      "w": 3,
      "d": 5,
      "l": 2,
-     "rank": 43
+     "rank": 44
     },
     {
      "name": "Sahithi Varshini M",
@@ -635,7 +635,7 @@
      "w": 5,
      "d": 1,
      "l": 4,
-     "rank": 43
+     "rank": 44
     },
     {
      "name": "Vantika, Agrawal",
@@ -648,7 +648,7 @@
      "w": 3,
      "d": 4,
      "l": 3,
-     "rank": 67
+     "rank": 68
     },
     {
      "name": "Savitha Shri B",
@@ -661,11 +661,11 @@
      "w": 4,
      "d": 2,
      "l": 4,
-     "rank": 67
+     "rank": 68
     }
    ],
    "race": {
-    "left": 2,
+    "left": 1,
     "lead": 8.5,
     "fourth": 7.5,
     "leaders": 1,
@@ -699,40 +699,10 @@
       "name": "Shuvalova, Polina",
       "pts": 7.5,
       "fed": "FID"
-     },
-     {
-      "name": "Tan, Zhongyi",
-      "pts": 7,
-      "fed": "CHN"
-     },
-     {
-      "name": "Goryachkina, Aleksandra",
-      "pts": 7,
-      "fed": "FID"
-     },
-     {
-      "name": "Muzychuk, Mariya",
-      "pts": 7,
-      "fed": "UKR"
-     },
-     {
-      "name": "Batsiashvili, Nino",
-      "pts": 7,
-      "fed": "GEO"
-     },
-     {
-      "name": "Muzychuk, Anna",
-      "pts": 7,
-      "fed": "UKR"
-     },
-     {
-      "name": "Dzagnidze, Nana",
-      "pts": 7,
-      "fed": "GEO"
      }
     ],
-    "inRaceCount": 28,
-    "inTop4": 66
+    "inRaceCount": 6,
+    "inTop4": 28
    },
    "day": "2026-12-28",
    "upset": {
@@ -797,8 +767,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 26,
-    "of": 149
+    "games": 27,
+    "of": 150
    },
    "recap": {
     "day": "2026-12-28",
@@ -881,5 +851,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T13:44:58.930Z"
+ "updated": "2026-12-28T13:53:24.380Z"
 }
