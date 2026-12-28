@@ -13,6 +13,19 @@
    "players": 228,
    "top": [
     {
+     "name": "Abdusattorov, Nodirbek",
+     "title": "GM",
+     "fed": "UZB",
+     "rating": 2701,
+     "fideId": 14204118,
+     "pts": 9,
+     "games": 12,
+     "w": 7,
+     "d": 4,
+     "l": 1,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -23,7 +36,7 @@
      "w": 6,
      "d": 5,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Praggnanandhaa, R",
@@ -36,7 +49,7 @@
      "w": 7,
      "d": 3,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Erigaisi, Arjun",
@@ -49,20 +62,7 @@
      "w": 6,
      "d": 4,
      "l": 1,
-     "rank": 3
-    },
-    {
-     "name": "Abdusattorov, Nodirbek",
-     "title": "GM",
-     "fed": "UZB",
-     "rating": 2701,
-     "fideId": 14204118,
-     "pts": 8,
-     "games": 11,
-     "w": 6,
-     "d": 4,
-     "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Caruana, Fabiano",
@@ -75,7 +75,7 @@
      "w": 6,
      "d": 4,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Vachier-Lagrave, Maxime",
@@ -88,7 +88,7 @@
      "w": 6,
      "d": 4,
      "l": 2,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Sarana, Alexey",
@@ -101,7 +101,7 @@
      "w": 6,
      "d": 4,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Ma, Qun",
@@ -114,7 +114,7 @@
      "w": 6,
      "d": 4,
      "l": 2,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Pranav, V",
@@ -127,7 +127,7 @@
      "w": 5,
      "d": 6,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Maurizzi, MarcAndria",
@@ -136,11 +136,11 @@
      "rating": 2591,
      "fideId": 36083534,
      "pts": 8,
-     "games": 11,
+     "games": 12,
      "w": 7,
      "d": 2,
-     "l": 2,
-     "rank": 3
+     "l": 3,
+     "rank": 4
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 7,
      "d": 3,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Erigaisi, Arjun",
@@ -168,7 +168,7 @@
      "w": 6,
      "d": 4,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Pranav, V",
@@ -181,7 +181,7 @@
      "w": 5,
      "d": 6,
      "l": 0,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Pranesh M",
@@ -207,7 +207,7 @@
      "w": 4,
      "d": 5,
      "l": 2,
-     "rank": 40
+     "rank": 43
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -216,11 +216,11 @@
      "rating": 2548,
      "fideId": 35028561,
      "pts": 6.5,
-     "games": 11,
+     "games": 12,
      "w": 3,
      "d": 7,
-     "l": 1,
-     "rank": 40
+     "l": 2,
+     "rank": 43
     },
     {
      "name": "Karthikeyan, Murali",
@@ -233,28 +233,33 @@
      "w": 4,
      "d": 5,
      "l": 2,
-     "rank": 40
+     "rank": 43
     },
     {
-     "name": "Nihal, Sarin",
-     "title": "GM",
+     "name": "Goutham Krishna H",
+     "title": "IM",
      "fed": "IND",
-     "rating": 2712,
-     "fideId": 25092340,
-     "pts": 6,
-     "games": 11,
-     "w": 3,
-     "d": 6,
-     "l": 2,
-     "rank": 76
+     "rating": 2482,
+     "fideId": 25983504,
+     "pts": 6.5,
+     "games": 12,
+     "w": 4,
+     "d": 5,
+     "l": 3,
+     "rank": 43
     }
    ],
    "race": {
     "left": 2,
-    "lead": 8.5,
+    "lead": 9,
     "fourth": 8,
-    "leaders": 2,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Abdusattorov, Nodirbek",
+      "pts": 9,
+      "fed": "UZB"
+     },
      {
       "name": "Carlsen, Magnus",
       "pts": 8.5,
@@ -269,11 +274,6 @@
       "name": "Erigaisi, Arjun",
       "pts": 8,
       "fed": "IND"
-     },
-     {
-      "name": "Abdusattorov, Nodirbek",
-      "pts": 8,
-      "fed": "UZB"
      },
      {
       "name": "Caruana, Fabiano",
@@ -316,8 +316,8 @@
       "fed": "FID"
      }
     ],
-    "inRaceCount": 75,
-    "inTop4": 100
+    "inRaceCount": 42,
+    "inTop4": 109
    },
    "day": "2026-12-28",
    "upset": {
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 57,
-    "of": 231
+    "games": 59,
+    "of": 248
    },
    "recap": {
     "day": "2026-12-28",
@@ -454,6 +454,19 @@
      "rank": 2
     },
     {
+     "name": "Song, Yuxin",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2343,
+     "fideId": 8614300,
+     "pts": 8,
+     "games": 11,
+     "w": 7,
+     "d": 2,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Zhu, Jiner",
      "title": "GM",
      "fed": "CHN",
@@ -464,7 +477,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Koneru, Humpy",
@@ -477,7 +490,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Kosteniuk, Alexandra",
@@ -490,7 +503,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Shuvalova, Polina",
@@ -503,7 +516,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Tan, Zhongyi",
@@ -516,7 +529,7 @@
      "w": 6,
      "d": 2,
      "l": 2,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Goryachkina, Aleksandra",
@@ -529,7 +542,7 @@
      "w": 5,
      "d": 4,
      "l": 1,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Muzychuk, Mariya",
@@ -542,20 +555,7 @@
      "w": 5,
      "d": 4,
      "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Batsiashvili, Nino",
-     "title": "GM",
-     "fed": "GEO",
-     "rating": 2409,
-     "fideId": 13602993,
-     "pts": 7,
-     "games": 10,
-     "w": 6,
-     "d": 2,
-     "l": 2,
-     "rank": 7
+     "rank": 8
     }
    ],
    "indians": [
@@ -570,7 +570,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "Velpula Sarayu",
@@ -609,7 +609,7 @@
      "w": 4,
      "d": 3,
      "l": 3,
-     "rank": 46
+     "rank": 47
     },
     {
      "name": "Gomes, Mary Ann",
@@ -622,7 +622,7 @@
      "w": 3,
      "d": 5,
      "l": 2,
-     "rank": 46
+     "rank": 47
     },
     {
      "name": "Sahithi Varshini M",
@@ -635,7 +635,7 @@
      "w": 5,
      "d": 1,
      "l": 4,
-     "rank": 46
+     "rank": 47
     },
     {
      "name": "Rakshitta Ravi",
@@ -648,7 +648,7 @@
      "w": 5,
      "d": 1,
      "l": 5,
-     "rank": 46
+     "rank": 47
     },
     {
      "name": "Vantika, Agrawal",
@@ -661,7 +661,7 @@
      "w": 3,
      "d": 4,
      "l": 3,
-     "rank": 73
+     "rank": 74
     }
    ],
    "race": {
@@ -677,6 +677,11 @@
      },
      {
       "name": "Lei, Tingjie",
+      "pts": 8,
+      "fed": "CHN"
+     },
+     {
+      "name": "Song, Yuxin",
       "pts": 8,
       "fed": "CHN"
      },
@@ -701,7 +706,7 @@
       "fed": "FID"
      }
     ],
-    "inRaceCount": 6,
+    "inRaceCount": 7,
     "inTop4": 29
    },
    "day": "2026-12-28",
@@ -767,8 +772,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 30,
-    "of": 159
+    "games": 33,
+    "of": 165
    },
    "recap": {
     "day": "2026-12-28",
@@ -851,5 +856,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T14:43:31.779Z"
+ "updated": "2026-12-28T14:50:41.198Z"
 }
