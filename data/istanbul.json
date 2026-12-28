@@ -194,7 +194,7 @@
      "w": 4,
      "d": 5,
      "l": 1,
-     "rank": 19
+     "rank": 20
     },
     {
      "name": "Pranesh M",
@@ -207,7 +207,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 19
+     "rank": 20
     },
     {
      "name": "Karthikeyan, Murali",
@@ -220,7 +220,7 @@
      "w": 4,
      "d": 5,
      "l": 1,
-     "rank": 19
+     "rank": 20
     },
     {
      "name": "Nihal, Sarin",
@@ -229,11 +229,11 @@
      "rating": 2712,
      "fideId": 25092340,
      "pts": 6,
-     "games": 9,
+     "games": 10,
      "w": 3,
      "d": 6,
-     "l": 0,
-     "rank": 39
+     "l": 1,
+     "rank": 42
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 6,
      "l": 1,
-     "rank": 39
+     "rank": 42
     }
    ],
    "race": {
@@ -402,8 +402,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 29,
-    "of": 108
+    "games": 30,
+    "of": 110
    },
    "recap": {
     "day": "2026-12-28",
@@ -604,6 +604,19 @@
      "rank": 26
     },
     {
+     "name": "Vaishali, Rameshbabu",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2391,
+     "fideId": 5091756,
+     "pts": 5.5,
+     "games": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "rank": 26
+    },
+    {
      "name": "Savitha Shri B",
      "title": "IM",
      "fed": "IND",
@@ -614,7 +627,7 @@
      "w": 4,
      "d": 2,
      "l": 3,
-     "rank": 43
+     "rank": 44
     },
     {
      "name": "Charvi A",
@@ -627,20 +640,7 @@
      "w": 4,
      "d": 2,
      "l": 3,
-     "rank": 43
-    },
-    {
-     "name": "Vaishali, Rameshbabu",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2391,
-     "fideId": 5091756,
-     "pts": 4.5,
-     "games": 8,
-     "w": 3,
-     "d": 3,
-     "l": 2,
-     "rank": 63
+     "rank": 44
     },
     {
      "name": "Vantika, Agrawal",
@@ -653,7 +653,7 @@
      "w": 3,
      "d": 3,
      "l": 3,
-     "rank": 63
+     "rank": 64
     },
     {
      "name": "Gomes, Mary Ann",
@@ -666,7 +666,7 @@
      "w": 2,
      "d": 5,
      "l": 2,
-     "rank": 63
+     "rank": 64
     }
    ],
    "race": {
@@ -803,7 +803,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 16,
-    "of": 72
+    "of": 73
    },
    "recap": {
     "day": "2026-12-28",
@@ -872,5 +872,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T12:07:03.313Z"
+ "updated": "2026-12-28T12:16:40.525Z"
 }
