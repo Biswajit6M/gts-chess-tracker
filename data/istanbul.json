@@ -223,6 +223,19 @@
      "rank": 45
     },
     {
+     "name": "Adhiban, B.",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2523,
+     "fideId": 5018471,
+     "pts": 7,
+     "games": 13,
+     "w": 4,
+     "d": 6,
+     "l": 3,
+     "rank": 45
+    },
+    {
      "name": "Sadhwani, Raunak",
      "title": "GM",
      "fed": "IND",
@@ -233,20 +246,7 @@
      "w": 4,
      "d": 5,
      "l": 3,
-     "rank": 76
-    },
-    {
-     "name": "Mendonca, Leon Luke",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2548,
-     "fideId": 35028561,
-     "pts": 6.5,
-     "games": 12,
-     "w": 3,
-     "d": 7,
-     "l": 2,
-     "rank": 76
+     "rank": 77
     }
    ],
    "race": {
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 79,
-    "of": 339
+    "of": 340
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T15:50:41.567Z"
+ "updated": "2026-12-28T15:56:35.965Z"
 }
