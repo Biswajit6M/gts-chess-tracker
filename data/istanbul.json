@@ -13,6 +13,19 @@
    "players": 228,
    "top": [
     {
+     "name": "Sarana, Alexey",
+     "title": "GM",
+     "fed": "SRB",
+     "rating": 2681,
+     "fideId": 24133795,
+     "pts": 9.5,
+     "games": 13,
+     "w": 7,
+     "d": 5,
+     "l": 1,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -23,7 +36,7 @@
      "w": 6,
      "d": 6,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Praggnanandhaa, R",
@@ -36,7 +49,7 @@
      "w": 7,
      "d": 4,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Abdusattorov, Nodirbek",
@@ -49,7 +62,7 @@
      "w": 7,
      "d": 4,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Pranav, V",
@@ -62,7 +75,7 @@
      "w": 6,
      "d": 6,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Erigaisi, Arjun",
@@ -75,7 +88,7 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Aronian, Levon",
@@ -88,7 +101,7 @@
      "w": 7,
      "d": 3,
      "l": 2,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Caruana, Fabiano",
@@ -101,20 +114,20 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
-     "name": "Sarana, Alexey",
+     "name": "Xiong, Jeffery",
      "title": "GM",
-     "fed": "SRB",
-     "rating": 2681,
-     "fideId": 24133795,
+     "fed": "USA",
+     "rating": 2694,
+     "fideId": 2047640,
      "pts": 8.5,
-     "games": 12,
-     "w": 6,
-     "d": 5,
+     "games": 13,
+     "w": 5,
+     "d": 7,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Giri, Anish",
@@ -127,20 +140,7 @@
      "w": 7,
      "d": 3,
      "l": 2,
-     "rank": 5
-    },
-    {
-     "name": "Deac, Bogdan-Daniel",
-     "title": "GM",
-     "fed": "ROU",
-     "rating": 2609,
-     "fideId": 1226380,
-     "pts": 8.5,
-     "games": 13,
-     "w": 4,
-     "d": 9,
-     "l": 0,
-     "rank": 5
+     "rank": 6
     }
    ],
    "indians": [
@@ -155,7 +155,7 @@
      "w": 7,
      "d": 4,
      "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Pranav, V",
@@ -168,7 +168,7 @@
      "w": 6,
      "d": 6,
      "l": 0,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Erigaisi, Arjun",
@@ -181,7 +181,7 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Pranesh M",
@@ -194,7 +194,7 @@
      "w": 7,
      "d": 3,
      "l": 2,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -207,7 +207,7 @@
      "w": 4,
      "d": 7,
      "l": 2,
-     "rank": 33
+     "rank": 34
     },
     {
      "name": "Karthikeyan, Murali",
@@ -220,7 +220,7 @@
      "w": 5,
      "d": 5,
      "l": 2,
-     "rank": 33
+     "rank": 34
     },
     {
      "name": "Nihal, Sarin",
@@ -233,7 +233,7 @@
      "w": 4,
      "d": 6,
      "l": 3,
-     "rank": 51
+     "rank": 54
     },
     {
      "name": "Adhiban, B.",
@@ -246,15 +246,20 @@
      "w": 4,
      "d": 6,
      "l": 3,
-     "rank": 51
+     "rank": 54
     }
    ],
    "race": {
     "left": 1,
-    "lead": 9,
+    "lead": 9.5,
     "fourth": 9,
-    "leaders": 4,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Sarana, Alexey",
+      "pts": 9.5,
+      "fed": "SRB"
+     },
      {
       "name": "Carlsen, Magnus",
       "pts": 9,
@@ -291,9 +296,9 @@
       "fed": "USA"
      },
      {
-      "name": "Sarana, Alexey",
+      "name": "Xiong, Jeffery",
       "pts": 8.5,
-      "fed": "SRB"
+      "fed": "USA"
      },
      {
       "name": "Giri, Anish",
@@ -306,18 +311,13 @@
       "fed": "ROU"
      },
      {
-      "name": "Chigaev, Maksim",
+      "name": "Maurizzi, MarcAndria",
       "pts": 8.5,
-      "fed": "ESP"
-     },
-     {
-      "name": "Bu, Xiangzhi",
-      "pts": 8.5,
-      "fed": "CHN"
+      "fed": "FRA"
      }
     ],
-    "inRaceCount": 32,
-    "inTop4": 32
+    "inRaceCount": 17,
+    "inTop4": 33
    },
    "day": "2026-12-28",
    "upset": {
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 85,
-    "of": 363
+    "games": 90,
+    "of": 378
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T16:16:47.350Z"
+ "updated": "2026-12-28T16:22:35.239Z"
 }
