@@ -78,6 +78,19 @@
      "rank": 3
     },
     {
+     "name": "Vachier-Lagrave, Maxime",
+     "title": "GM",
+     "fed": "FRA",
+     "rating": 2695,
+     "fideId": 623539,
+     "pts": 8,
+     "games": 12,
+     "w": 6,
+     "d": 4,
+     "l": 2,
+     "rank": 3
+    },
+    {
      "name": "Sarana, Alexey",
      "title": "GM",
      "fed": "SRB",
@@ -88,6 +101,19 @@
      "w": 6,
      "d": 4,
      "l": 1,
+     "rank": 3
+    },
+    {
+     "name": "Ma, Qun",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2597,
+     "fideId": 8603154,
+     "pts": 8,
+     "games": 12,
+     "w": 6,
+     "d": 4,
+     "l": 2,
      "rank": 3
     },
     {
@@ -114,32 +140,6 @@
      "w": 7,
      "d": 2,
      "l": 2,
-     "rank": 3
-    },
-    {
-     "name": "Bu, Xiangzhi",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2581,
-     "fideId": 8601445,
-     "pts": 8,
-     "games": 11,
-     "w": 5,
-     "d": 6,
-     "l": 0,
-     "rank": 3
-    },
-    {
-     "name": "Makarian, Rudik",
-     "title": "GM",
-     "fed": "FID",
-     "rating": 2566,
-     "fideId": 44105681,
-     "pts": 8,
-     "games": 11,
-     "w": 6,
-     "d": 4,
-     "l": 1,
      "rank": 3
     }
    ],
@@ -194,7 +194,7 @@
      "w": 6,
      "d": 3,
      "l": 2,
-     "rank": 11
+     "rank": 13
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -281,9 +281,19 @@
       "fed": "USA"
      },
      {
+      "name": "Vachier-Lagrave, Maxime",
+      "pts": 8,
+      "fed": "FRA"
+     },
+     {
       "name": "Sarana, Alexey",
       "pts": 8,
       "fed": "SRB"
+     },
+     {
+      "name": "Ma, Qun",
+      "pts": 8,
+      "fed": "CHN"
      },
      {
       "name": "Pranav, V",
@@ -304,16 +314,6 @@
       "name": "Makarian, Rudik",
       "pts": 8,
       "fed": "FID"
-     },
-     {
-      "name": "Aronian, Levon",
-      "pts": 7.5,
-      "fed": "USA"
-     },
-     {
-      "name": "Vachier-Lagrave, Maxime",
-      "pts": 7.5,
-      "fed": "FRA"
      }
     ],
     "inRaceCount": 73,
@@ -382,8 +382,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 56,
-    "of": 224
+    "games": 57,
+    "of": 226
    },
    "recap": {
     "day": "2026-12-28",
@@ -609,7 +609,7 @@
      "w": 4,
      "d": 3,
      "l": 3,
-     "rank": 44
+     "rank": 45
     },
     {
      "name": "Gomes, Mary Ann",
@@ -622,7 +622,7 @@
      "w": 3,
      "d": 5,
      "l": 2,
-     "rank": 44
+     "rank": 45
     },
     {
      "name": "Sahithi Varshini M",
@@ -635,7 +635,20 @@
      "w": 5,
      "d": 1,
      "l": 4,
-     "rank": 44
+     "rank": 45
+    },
+    {
+     "name": "Rakshitta Ravi",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 2133,
+     "fideId": 25073230,
+     "pts": 5.5,
+     "games": 11,
+     "w": 5,
+     "d": 1,
+     "l": 5,
+     "rank": 45
     },
     {
      "name": "Vantika, Agrawal",
@@ -648,20 +661,7 @@
      "w": 3,
      "d": 4,
      "l": 3,
-     "rank": 68
-    },
-    {
-     "name": "Savitha Shri B",
-     "title": "IM",
-     "fed": "IND",
-     "rating": 2305,
-     "fideId": 35061887,
-     "pts": 5,
-     "games": 10,
-     "w": 4,
-     "d": 2,
-     "l": 4,
-     "rank": 68
+     "rank": 70
     }
    ],
    "race": {
@@ -767,8 +767,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 27,
-    "of": 150
+    "games": 28,
+    "of": 153
    },
    "recap": {
     "day": "2026-12-28",
@@ -851,5 +851,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T14:06:49.752Z"
+ "updated": "2026-12-28T14:33:05.241Z"
 }
