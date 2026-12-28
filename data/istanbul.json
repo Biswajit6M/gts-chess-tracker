@@ -215,12 +215,12 @@
      "fed": "IND",
      "rating": 2612,
      "fideId": 5072786,
-     "pts": 6.5,
-     "games": 11,
+     "pts": 7,
+     "games": 12,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 2,
-     "rank": 69
+     "rank": 45
     },
     {
      "name": "Sadhwani, Raunak",
@@ -233,7 +233,7 @@
      "w": 4,
      "d": 5,
      "l": 3,
-     "rank": 69
+     "rank": 72
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 7,
      "l": 2,
-     "rank": 69
+     "rank": 72
     }
    ],
    "race": {
@@ -316,8 +316,8 @@
       "fed": "FRA"
      }
     ],
-    "inRaceCount": 68,
-    "inTop4": 99
+    "inRaceCount": 71,
+    "inTop4": 100
    },
    "day": "2026-12-28",
    "upset": {
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 78,
-    "of": 327
+    "of": 331
    },
    "recap": {
     "day": "2026-12-28",
@@ -437,8 +437,8 @@
   "rapid-women": {
    "label": "Rapid · Women",
    "rounds": 11,
-   "complete": 10,
-   "inPlay": 11,
+   "complete": 11,
+   "inPlay": null,
    "players": 150,
    "top": [
     {
@@ -546,6 +546,19 @@
      "rank": 3
     },
     {
+     "name": "Tan, Zhongyi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2502,
+     "fideId": 8603642,
+     "pts": 7.5,
+     "games": 11,
+     "w": 6,
+     "d": 3,
+     "l": 2,
+     "rank": 9
+    },
+    {
      "name": "Goryachkina, Aleksandra",
      "title": "GM",
      "fed": "FID",
@@ -556,19 +569,6 @@
      "w": 5,
      "d": 5,
      "l": 1,
-     "rank": 9
-    },
-    {
-     "name": "Muzychuk, Anna",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2397,
-     "fideId": 14111330,
-     "pts": 7.5,
-     "games": 11,
-     "w": 4,
-     "d": 7,
-     "l": 0,
      "rank": 9
     }
    ],
@@ -597,7 +597,7 @@
      "w": 5,
      "d": 4,
      "l": 2,
-     "rank": 18
+     "rank": 20
     },
     {
      "name": "Velpula Sarayu",
@@ -679,7 +679,7 @@
     }
    ],
    "race": {
-    "left": 1,
+    "left": 0,
     "lead": 9,
     "fourth": 8,
     "leaders": 1,
@@ -688,45 +688,10 @@
       "name": "Lei, Tingjie",
       "pts": 9,
       "fed": "CHN"
-     },
-     {
-      "name": "Lagno, Kateryna",
-      "pts": 8.5,
-      "fed": "RUS"
-     },
-     {
-      "name": "Zhu, Jiner",
-      "pts": 8,
-      "fed": "CHN"
-     },
-     {
-      "name": "Koneru, Humpy",
-      "pts": 8,
-      "fed": "IND"
-     },
-     {
-      "name": "Kosteniuk, Alexandra",
-      "pts": 8,
-      "fed": "SUI"
-     },
-     {
-      "name": "Muzychuk, Mariya",
-      "pts": 8,
-      "fed": "UKR"
-     },
-     {
-      "name": "Shuvalova, Polina",
-      "pts": 8,
-      "fed": "FID"
-     },
-     {
-      "name": "Song, Yuxin",
-      "pts": 8,
-      "fed": "CHN"
      }
     ],
-    "inRaceCount": 8,
-    "inTop4": 28
+    "inRaceCount": 1,
+    "inTop4": 8
    },
    "day": "2026-12-28",
    "upset": {
@@ -782,7 +747,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 49,
-    "of": 222
+    "of": 224
    },
    "recap": {
     "day": "2026-12-28",
@@ -826,8 +791,8 @@
       "opening": "King's Indian Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-11/3RxG9nCA/WfqrIl8j",
       "facts": [
-       "Lei thought 5:18 on 17.Bxc5",
-       "Lagno had 0 s left at the end"
+       "Lei's big mistake: 38.Kh2",
+       "Lei thought 5:18 on 17.Bxc5"
       ]
      }
     ]
@@ -880,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T15:10:41.023Z"
+ "updated": "2026-12-28T15:19:29.870Z"
 }
