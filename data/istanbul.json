@@ -403,7 +403,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 30,
-    "of": 110
+    "of": 111
    },
    "recap": {
     "day": "2026-12-28",
@@ -428,8 +428,8 @@
   "rapid-women": {
    "label": "Rapid · Women",
    "rounds": 11,
-   "complete": 8,
-   "inPlay": 9,
+   "complete": 9,
+   "inPlay": null,
    "players": 150,
    "top": [
     {
@@ -588,7 +588,7 @@
      "w": 3,
      "d": 6,
      "l": 0,
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Dronavalli, Harika",
@@ -601,7 +601,7 @@
      "w": 4,
      "d": 3,
      "l": 2,
-     "rank": 26
+     "rank": 27
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -614,7 +614,7 @@
      "w": 4,
      "d": 3,
      "l": 2,
-     "rank": 26
+     "rank": 27
     },
     {
      "name": "Savitha Shri B",
@@ -653,7 +653,7 @@
      "w": 3,
      "d": 3,
      "l": 3,
-     "rank": 64
+     "rank": 65
     },
     {
      "name": "Gomes, Mary Ann",
@@ -666,11 +666,11 @@
      "w": 2,
      "d": 5,
      "l": 2,
-     "rank": 64
+     "rank": 65
     }
    ],
    "race": {
-    "left": 3,
+    "left": 2,
     "lead": 7.5,
     "fourth": 7,
     "leaders": 1,
@@ -726,18 +726,18 @@
       "fed": "UKR"
      },
      {
+      "name": "Osmak, Yuliia",
+      "pts": 6.5,
+      "fed": "UKR"
+     },
+     {
       "name": "Salimova, Nurgyul",
       "pts": 6.5,
       "fed": "BUL"
-     },
-     {
-      "name": "Goryachkina, Aleksandra",
-      "pts": 6,
-      "fed": "FID"
      }
     ],
-    "inRaceCount": 86,
-    "inTop4": 109
+    "inRaceCount": 43,
+    "inTop4": 64
    },
    "day": "2026-12-28",
    "upset": {
@@ -803,7 +803,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 16,
-    "of": 73
+    "of": 75
    },
    "recap": {
     "day": "2026-12-28",
@@ -872,5 +872,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T12:16:40.525Z"
+ "updated": "2026-12-28T12:25:31.530Z"
 }
