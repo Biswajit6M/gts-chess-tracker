@@ -52,6 +52,19 @@
      "rank": 1
     },
     {
+     "name": "Aronian, Levon",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2727,
+     "fideId": 13300474,
+     "pts": 7.5,
+     "games": 11,
+     "w": 6,
+     "d": 3,
+     "l": 2,
+     "rank": 1
+    },
+    {
      "name": "Caruana, Fabiano",
      "title": "GM",
      "fed": "USA",
@@ -74,6 +87,32 @@
      "games": 10,
      "w": 5,
      "d": 5,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Dubov, Daniil",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2677,
+     "fideId": 24126055,
+     "pts": 7.5,
+     "games": 11,
+     "w": 5,
+     "d": 5,
+     "l": 1,
+     "rank": 1
+    },
+    {
+     "name": "Deac, Bogdan-Daniel",
+     "title": "GM",
+     "fed": "ROU",
+     "rating": 2609,
+     "fideId": 1226380,
+     "pts": 7.5,
+     "games": 11,
+     "w": 4,
+     "d": 7,
      "l": 0,
      "rank": 1
     },
@@ -102,45 +141,6 @@
      "d": 5,
      "l": 0,
      "rank": 1
-    },
-    {
-     "name": "Ahmad, Khagan",
-     "title": "IM",
-     "fed": "AZE",
-     "rating": 2437,
-     "fideId": 13431552,
-     "pts": 7.5,
-     "games": 10,
-     "w": 5,
-     "d": 5,
-     "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Abdusattorov, Nodirbek",
-     "title": "GM",
-     "fed": "UZB",
-     "rating": 2701,
-     "fideId": 14204118,
-     "pts": 7,
-     "games": 10,
-     "w": 5,
-     "d": 4,
-     "l": 1,
-     "rank": 9
-    },
-    {
-     "name": "Vachier-Lagrave, Maxime",
-     "title": "GM",
-     "fed": "FRA",
-     "rating": 2695,
-     "fideId": 623539,
-     "pts": 7,
-     "games": 10,
-     "w": 6,
-     "d": 2,
-     "l": 2,
-     "rank": 9
     }
    ],
    "indians": [
@@ -181,7 +181,7 @@
      "w": 4,
      "d": 6,
      "l": 0,
-     "rank": 9
+     "rank": 12
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -194,7 +194,7 @@
      "w": 4,
      "d": 5,
      "l": 1,
-     "rank": 20
+     "rank": 21
     },
     {
      "name": "Pranesh M",
@@ -207,7 +207,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 20
+     "rank": 21
     },
     {
      "name": "Karthikeyan, Murali",
@@ -220,7 +220,7 @@
      "w": 4,
      "d": 5,
      "l": 1,
-     "rank": 20
+     "rank": 21
     },
     {
      "name": "Nihal, Sarin",
@@ -253,7 +253,7 @@
     "left": 3,
     "lead": 7.5,
     "fourth": 7.5,
-    "leaders": 8,
+    "leaders": 11,
     "inRace": [
      {
       "name": "Carlsen, Magnus",
@@ -271,6 +271,11 @@
       "fed": "IND"
      },
      {
+      "name": "Aronian, Levon",
+      "pts": 7.5,
+      "fed": "USA"
+     },
+     {
       "name": "Caruana, Fabiano",
       "pts": 7.5,
       "fed": "USA"
@@ -279,6 +284,16 @@
       "name": "Xiong, Jeffery",
       "pts": 7.5,
       "fed": "USA"
+     },
+     {
+      "name": "Dubov, Daniil",
+      "pts": 7.5,
+      "fed": "RUS"
+     },
+     {
+      "name": "Deac, Bogdan-Daniel",
+      "pts": 7.5,
+      "fed": "ROU"
      },
      {
       "name": "Maurizzi, MarcAndria",
@@ -299,21 +314,6 @@
       "name": "Abdusattorov, Nodirbek",
       "pts": 7,
       "fed": "UZB"
-     },
-     {
-      "name": "Vachier-Lagrave, Maxime",
-      "pts": 7,
-      "fed": "FRA"
-     },
-     {
-      "name": "Sarana, Alexey",
-      "pts": 7,
-      "fed": "SRB"
-     },
-     {
-      "name": "Dubov, Daniil",
-      "pts": 7,
-      "fed": "RUS"
      }
     ],
     "inRaceCount": 162,
@@ -402,8 +402,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 30,
-    "of": 112
+    "games": 31,
+    "of": 115
    },
    "recap": {
     "day": "2026-12-28",
@@ -872,5 +872,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T12:39:19.781Z"
+ "updated": "2026-12-28T12:59:37.426Z"
 }
