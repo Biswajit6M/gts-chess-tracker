@@ -233,7 +233,7 @@
      "w": 3,
      "d": 6,
      "l": 0,
-     "rank": 37
+     "rank": 39
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 6,
      "l": 1,
-     "rank": 37
+     "rank": 39
     }
    ],
    "race": {
@@ -316,8 +316,8 @@
       "fed": "RUS"
      }
     ],
-    "inRaceCount": 207,
-    "inTop4": 207
+    "inRaceCount": 208,
+    "inTop4": 208
    },
    "day": "2026-12-28",
    "upset": {
@@ -403,7 +403,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 29,
-    "of": 98
+    "of": 108
    },
    "recap": {
     "day": "2026-12-28",
@@ -550,16 +550,16 @@
      "rank": 8
     },
     {
-     "name": "Salimova, Nurgyul",
-     "title": "IM",
-     "fed": "BUL",
-     "rating": 2321,
-     "fideId": 2915138,
+     "name": "Muzychuk, Anna",
+     "title": "GM",
+     "fed": "UKR",
+     "rating": 2397,
+     "fideId": 14111330,
      "pts": 6.5,
      "games": 9,
-     "w": 6,
-     "d": 1,
-     "l": 2,
+     "w": 4,
+     "d": 5,
+     "l": 0,
      "rank": 8
     }
    ],
@@ -588,7 +588,7 @@
      "w": 3,
      "d": 6,
      "l": 0,
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Dronavalli, Harika",
@@ -601,7 +601,7 @@
      "w": 4,
      "d": 3,
      "l": 2,
-     "rank": 25
+     "rank": 26
     },
     {
      "name": "Savitha Shri B",
@@ -721,6 +721,11 @@
       "fed": "UKR"
      },
      {
+      "name": "Muzychuk, Anna",
+      "pts": 6.5,
+      "fed": "UKR"
+     },
+     {
       "name": "Salimova, Nurgyul",
       "pts": 6.5,
       "fed": "BUL"
@@ -729,15 +734,10 @@
       "name": "Goryachkina, Aleksandra",
       "pts": 6,
       "fed": "FID"
-     },
-     {
-      "name": "Tsolakidou, Stavroula",
-      "pts": 6,
-      "fed": "GRE"
      }
     ],
-    "inRaceCount": 85,
-    "inTop4": 106
+    "inRaceCount": 86,
+    "inTop4": 109
    },
    "day": "2026-12-28",
    "upset": {
@@ -803,7 +803,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 16,
-    "of": 69
+    "of": 72
    },
    "recap": {
     "day": "2026-12-28",
@@ -872,5 +872,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T12:00:30.053Z"
+ "updated": "2026-12-28T12:07:03.313Z"
 }
