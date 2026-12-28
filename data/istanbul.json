@@ -233,7 +233,7 @@
      "w": 4,
      "d": 5,
      "l": 3,
-     "rank": 72
+     "rank": 76
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -246,7 +246,7 @@
      "w": 3,
      "d": 7,
      "l": 2,
-     "rank": 72
+     "rank": 76
     }
    ],
    "race": {
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 79,
-    "of": 333
+    "of": 338
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T15:31:38.797Z"
+ "updated": "2026-12-28T15:44:47.907Z"
 }
