@@ -8,8 +8,8 @@
   "rapid-open": {
    "label": "Rapid · Open",
    "rounds": 13,
-   "complete": 11,
-   "inPlay": 12,
+   "complete": 12,
+   "inPlay": 13,
    "players": 228,
    "top": [
     {
@@ -23,6 +23,19 @@
      "w": 6,
      "d": 6,
      "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": 25059530,
+     "pts": 9,
+     "games": 12,
+     "w": 7,
+     "d": 4,
+     "l": 1,
      "rank": 1
     },
     {
@@ -62,20 +75,7 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 4
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2728,
-     "fideId": 25059530,
-     "pts": 8.5,
-     "games": 11,
-     "w": 7,
-     "d": 3,
-     "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Aronian, Levon",
@@ -88,7 +88,7 @@
      "w": 7,
      "d": 3,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Caruana, Fabiano",
@@ -101,7 +101,20 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 4
+     "rank": 5
+    },
+    {
+     "name": "Sarana, Alexey",
+     "title": "GM",
+     "fed": "SRB",
+     "rating": 2681,
+     "fideId": 24133795,
+     "pts": 8.5,
+     "games": 12,
+     "w": 6,
+     "d": 5,
+     "l": 1,
+     "rank": 5
     },
     {
      "name": "Giri, Anish",
@@ -114,7 +127,7 @@
      "w": 7,
      "d": 3,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Makarian, Rudik",
@@ -127,23 +140,23 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 4
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2552,
-     "fideId": 35028600,
-     "pts": 8.5,
-     "games": 12,
-     "w": 7,
-     "d": 3,
-     "l": 2,
-     "rank": 4
+     "rank": 5
     }
    ],
    "indians": [
+    {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": 25059530,
+     "pts": 9,
+     "games": 12,
+     "w": 7,
+     "d": 4,
+     "l": 1,
+     "rank": 1
+    },
     {
      "name": "Pranav, V",
      "title": "GM",
@@ -168,20 +181,7 @@
      "w": 6,
      "d": 5,
      "l": 1,
-     "rank": 4
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2728,
-     "fideId": 25059530,
-     "pts": 8.5,
-     "games": 11,
-     "w": 7,
-     "d": 3,
-     "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Pranesh M",
@@ -194,7 +194,7 @@
      "w": 7,
      "d": 3,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Karthikeyan, Murali",
@@ -250,15 +250,20 @@
     }
    ],
    "race": {
-    "left": 2,
+    "left": 1,
     "lead": 9,
-    "fourth": 8.5,
-    "leaders": 3,
+    "fourth": 9,
+    "leaders": 4,
     "inRace": [
      {
       "name": "Carlsen, Magnus",
       "pts": 9,
       "fed": "NOR"
+     },
+     {
+      "name": "Praggnanandhaa, R",
+      "pts": 9,
+      "fed": "IND"
      },
      {
       "name": "Abdusattorov, Nodirbek",
@@ -276,11 +281,6 @@
       "fed": "IND"
      },
      {
-      "name": "Praggnanandhaa, R",
-      "pts": 8.5,
-      "fed": "IND"
-     },
-     {
       "name": "Aronian, Levon",
       "pts": 8.5,
       "fed": "USA"
@@ -289,6 +289,11 @@
       "name": "Caruana, Fabiano",
       "pts": 8.5,
       "fed": "USA"
+     },
+     {
+      "name": "Sarana, Alexey",
+      "pts": 8.5,
+      "fed": "SRB"
      },
      {
       "name": "Giri, Anish",
@@ -309,15 +314,10 @@
       "name": "Nepomniachtchi, Ian",
       "pts": 8,
       "fed": "RUS"
-     },
-     {
-      "name": "Vachier-Lagrave, Maxime",
-      "pts": 8,
-      "fed": "FRA"
      }
     ],
-    "inRaceCount": 71,
-    "inTop4": 100
+    "inRaceCount": 25,
+    "inTop4": 25
    },
    "day": "2026-12-28",
    "upset": {
@@ -383,7 +383,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 79,
-    "of": 332
+    "of": 333
    },
    "recap": {
     "day": "2026-12-28",
@@ -845,5 +845,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T15:26:33.616Z"
+ "updated": "2026-12-28T15:31:38.797Z"
 }
