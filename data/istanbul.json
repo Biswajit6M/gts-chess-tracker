@@ -13,6 +13,45 @@
    "players": 228,
    "top": [
     {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": 25059530,
+     "pts": 7.5,
+     "games": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "rank": 1
+    },
+    {
+     "name": "Caruana, Fabiano",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2701,
+     "fideId": 2020009,
+     "pts": 7.5,
+     "games": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "rank": 1
+    },
+    {
+     "name": "Bu, Xiangzhi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2581,
+     "fideId": 8601445,
+     "pts": 7.5,
+     "games": 10,
+     "w": 5,
+     "d": 5,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -23,7 +62,7 @@
      "w": 5,
      "d": 4,
      "l": 0,
-     "rank": 1
+     "rank": 4
     },
     {
      "name": "Erigaisi, Arjun",
@@ -36,33 +75,7 @@
      "w": 6,
      "d": 2,
      "l": 1,
-     "rank": 1
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2728,
-     "fideId": 25059530,
-     "pts": 7,
-     "games": 9,
-     "w": 6,
-     "d": 2,
-     "l": 1,
-     "rank": 1
-    },
-    {
-     "name": "Caruana, Fabiano",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2701,
-     "fideId": 2020009,
-     "pts": 7,
-     "games": 9,
-     "w": 6,
-     "d": 2,
-     "l": 1,
-     "rank": 1
+     "rank": 4
     },
     {
      "name": "Maurizzi, MarcAndria",
@@ -75,7 +88,7 @@
      "w": 7,
      "d": 0,
      "l": 2,
-     "rank": 1
+     "rank": 4
     },
     {
      "name": "Ahmad, Khagan",
@@ -88,7 +101,7 @@
      "w": 5,
      "d": 4,
      "l": 0,
-     "rank": 1
+     "rank": 4
     },
     {
      "name": "Abdusattorov, Nodirbek",
@@ -101,7 +114,7 @@
      "w": 5,
      "d": 3,
      "l": 1,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Xiong, Jeffery",
@@ -114,7 +127,7 @@
      "w": 4,
      "d": 5,
      "l": 0,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Sarana, Alexey",
@@ -127,23 +140,23 @@
      "w": 5,
      "d": 3,
      "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Deac, Bogdan-Daniel",
-     "title": "GM",
-     "fed": "ROU",
-     "rating": 2609,
-     "fideId": 1226380,
-     "pts": 6.5,
-     "games": 9,
-     "w": 4,
-     "d": 5,
-     "l": 0,
-     "rank": 7
+     "rank": 8
     }
    ],
    "indians": [
+    {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2728,
+     "fideId": 25059530,
+     "pts": 7.5,
+     "games": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "rank": 1
+    },
     {
      "name": "Erigaisi, Arjun",
      "title": "GM",
@@ -155,20 +168,7 @@
      "w": 6,
      "d": 2,
      "l": 1,
-     "rank": 1
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2728,
-     "fideId": 25059530,
-     "pts": 7,
-     "games": 9,
-     "w": 6,
-     "d": 2,
-     "l": 1,
-     "rank": 1
+     "rank": 4
     },
     {
      "name": "Pranav, V",
@@ -181,7 +181,7 @@
      "w": 4,
      "d": 5,
      "l": 0,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Nihal, Sarin",
@@ -220,7 +220,7 @@
      "w": 3,
      "d": 5,
      "l": 1,
-     "rank": 37
+     "rank": 39
     },
     {
      "name": "Sadhwani, Raunak",
@@ -233,7 +233,7 @@
      "w": 4,
      "d": 3,
      "l": 2,
-     "rank": 37
+     "rank": 39
     },
     {
      "name": "Karthikeyan, Murali",
@@ -246,15 +246,30 @@
      "w": 3,
      "d": 5,
      "l": 1,
-     "rank": 37
+     "rank": 39
     }
    ],
    "race": {
     "left": 4,
-    "lead": 7,
+    "lead": 7.5,
     "fourth": 7,
-    "leaders": 6,
+    "leaders": 3,
     "inRace": [
+     {
+      "name": "Praggnanandhaa, R",
+      "pts": 7.5,
+      "fed": "IND"
+     },
+     {
+      "name": "Caruana, Fabiano",
+      "pts": 7.5,
+      "fed": "USA"
+     },
+     {
+      "name": "Bu, Xiangzhi",
+      "pts": 7.5,
+      "fed": "CHN"
+     },
      {
       "name": "Carlsen, Magnus",
       "pts": 7,
@@ -264,16 +279,6 @@
       "name": "Erigaisi, Arjun",
       "pts": 7,
       "fed": "IND"
-     },
-     {
-      "name": "Praggnanandhaa, R",
-      "pts": 7,
-      "fed": "IND"
-     },
-     {
-      "name": "Caruana, Fabiano",
-      "pts": 7,
-      "fed": "USA"
      },
      {
       "name": "Maurizzi, MarcAndria",
@@ -309,156 +314,63 @@
       "name": "Matlakov, Maxim",
       "pts": 6.5,
       "fed": "RUS"
-     },
-     {
-      "name": "Pranav, V",
-      "pts": 6.5,
-      "fed": "IND"
      }
     ],
-    "inRaceCount": 209,
-    "inTop4": 209
+    "inRaceCount": 197,
+    "inTop4": 210
    },
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "upset": {
-    "round": 6,
-    "white": "Karthik Venkataraman",
-    "black": "Yilmaz, Baver",
-    "whiteElo": 2487,
-    "blackElo": 2123,
-    "result": "0-1",
-    "gap": 364,
-    "opening": "English Opening",
-    "eco": "A15",
-    "moves": 49,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-6/ZNfpgTAm/29sz5bYv",
+    "round": 10,
+    "white": "Dau Khuong Duy",
+    "black": "Chanda, Sandipan",
+    "whiteElo": 2378,
+    "blackElo": 2565,
+    "result": "1-0",
+    "gap": 187,
+    "opening": "French Defense",
+    "eco": "C00",
+    "moves": 22,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-31/round-10/W6BWaJ2e/YAOapXf5",
     "clock": [
      [
       1,
-      918,
-      919
+      916,
+      914
      ],
      [
       5,
-      947,
-      935
+      818,
+      839
      ],
      [
       10,
-      851,
-      809
+      716,
+      802
      ],
      [
       15,
-      743,
-      687
+      439,
+      774
      ],
      [
       20,
-      650,
-      581
+      333,
+      736
      ],
      [
-      25,
-      416,
-      258
-     ],
-     [
-      30,
-      365,
-      39
-     ],
-     [
-      35,
-      43,
-      20
-     ],
-     [
-      40,
-      30,
-      25
-     ],
-     [
-      45,
-      19,
-      17
-     ],
-     [
-      49,
-      30,
-      21
+      22,
+      209,
+      null
      ]
     ]
    },
    "opening": {
-    "name": "Sicilian Defense",
-    "games": 88,
-    "of": 452
+    "name": "French Defense",
+    "games": 2,
+    "of": 7
    },
-   "recap": {
-    "day": "2026-12-27",
-    "games": [
-     {
-      "round": 6,
-      "white": "Ansat, Aldiyar",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2484,
-      "blackElo": 2792,
-      "result": "0-1",
-      "moves": 26,
-      "opening": "Rat Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-6/G1U6CbQm/G3ZdKfHI",
-      "facts": [
-       "Ansat's big mistake: 21.exf5",
-       "Ansat thought 3:16 on 12.Ng5"
-      ]
-     },
-     {
-      "round": 7,
-      "white": "Carlsen, Magnus",
-      "black": "Sarana, Alexey",
-      "whiteElo": 2792,
-      "blackElo": 2681,
-      "result": "1/2-1/2",
-      "moves": 51,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-7/K5DSIpsb/rcu9u1lh",
-      "facts": [
-       "Carlsen thought 3:36 on 15.cxb5"
-      ]
-     },
-     {
-      "round": 8,
-      "white": "Carlsen, Magnus",
-      "black": "Chigaev, Maksim",
-      "whiteElo": 2792,
-      "blackElo": 2587,
-      "result": "1-0",
-      "moves": 31,
-      "opening": "Bogo-Indian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-8/HJeQ24fb/OiXcg9l4",
-      "facts": [
-       "Carlsen thought 3:56 on 12.Ne1",
-       "Chigaev had 22 s left at the end"
-      ]
-     },
-     {
-      "round": 9,
-      "white": "Praggnanandhaa, R",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2728,
-      "blackElo": 2792,
-      "result": "1/2-1/2",
-      "moves": 49,
-      "opening": "Queen's Gambit Declined",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-open-boards-1-30/round-9/sAGCqd0u/RwTPAscR",
-      "facts": [
-       "Praggnanandhaa's big mistake: 43.b7",
-       "Carlsen thought 2:20 on 21...Qxc4"
-      ]
-     }
-    ]
-   }
+   "recap": null
   },
   "rapid-women": {
    "label": "Rapid · Women",
@@ -473,10 +385,10 @@
      "fed": "RUS",
      "rating": 2412,
      "fideId": 14109336,
-     "pts": 7,
-     "games": 8,
+     "pts": 7.5,
+     "games": 9,
      "w": 7,
-     "d": 0,
+     "d": 1,
      "l": 1,
      "rank": 1
     },
@@ -486,10 +398,10 @@
      "fed": "IND",
      "rating": 2431,
      "fideId": 5008123,
-     "pts": 6.5,
-     "games": 8,
+     "pts": 7,
+     "games": 9,
      "w": 6,
-     "d": 1,
+     "d": 2,
      "l": 1,
      "rank": 2
     },
@@ -504,7 +416,7 @@
      "w": 5,
      "d": 3,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Shuvalova, Polina",
@@ -517,7 +429,7 @@
      "w": 6,
      "d": 1,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Dzagnidze, Nana",
@@ -530,7 +442,7 @@
      "w": 6,
      "d": 1,
      "l": 1,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Tan, Zhongyi",
@@ -585,16 +497,16 @@
      "rank": 6
     },
     {
-     "name": "Tokhirjonova, Gulrukhbegim",
-     "title": "IM",
-     "fed": "UZB",
-     "rating": 2275,
-     "fideId": 14203626,
+     "name": "Gunina, Valentina",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2309,
+     "fideId": 4167570,
      "pts": 6,
-     "games": 8,
+     "games": 9,
      "w": 5,
      "d": 2,
-     "l": 1,
+     "l": 2,
      "rank": 6
     }
    ],
@@ -605,10 +517,10 @@
      "fed": "IND",
      "rating": 2431,
      "fideId": 5008123,
-     "pts": 6.5,
-     "games": 8,
+     "pts": 7,
+     "games": 9,
      "w": 6,
-     "d": 1,
+     "d": 2,
      "l": 1,
      "rank": 2
     },
@@ -623,7 +535,7 @@
      "w": 3,
      "d": 5,
      "l": 0,
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Savitha Shri B",
@@ -636,7 +548,7 @@
      "w": 4,
      "d": 2,
      "l": 2,
-     "rank": 23
+     "rank": 24
     },
     {
      "name": "Dronavalli, Harika",
@@ -706,18 +618,18 @@
    ],
    "race": {
     "left": 3,
-    "lead": 7,
+    "lead": 7.5,
     "fourth": 6.5,
     "leaders": 1,
     "inRace": [
      {
       "name": "Lagno, Kateryna",
-      "pts": 7,
+      "pts": 7.5,
       "fed": "RUS"
      },
      {
       "name": "Koneru, Humpy",
-      "pts": 6.5,
+      "pts": 7,
       "fed": "IND"
      },
      {
@@ -756,6 +668,11 @@
       "fed": "GEO"
      },
      {
+      "name": "Gunina, Valentina",
+      "pts": 6,
+      "fed": "FID"
+     },
+     {
       "name": "Tokhirjonova, Gulrukhbegim",
       "pts": 6,
       "fed": "UZB"
@@ -764,187 +681,82 @@
       "name": "Zhu, Jiner",
       "pts": 5.5,
       "fed": "CHN"
-     },
-     {
-      "name": "Tsolakidou, Stavroula",
-      "pts": 5.5,
-      "fed": "GRE"
      }
     ],
-    "inRaceCount": 91,
-    "inTop4": 108
+    "inRaceCount": 64,
+    "inTop4": 109
    },
-   "day": "2026-12-27",
+   "day": "2026-12-28",
    "upset": {
-    "round": 6,
-    "white": "Velpula Sarayu",
-    "black": "Mungunzul, Bat-Erdene",
-    "whiteElo": 1986,
-    "blackElo": 2352,
-    "result": "1-0",
-    "gap": 366,
-    "opening": "Pirc Defense",
-    "eco": "B07",
-    "moves": 83,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-6/O1R3xvNS/jKBasWUG",
+    "round": 9,
+    "white": "Safarli, Josefine",
+    "black": "Hryzlova, Sofiia",
+    "whiteElo": 2232,
+    "blackElo": 2092,
+    "result": "0-1",
+    "gap": 140,
+    "opening": "Sicilian Defense",
+    "eco": "B90",
+    "moves": 29,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-9/jy03uqSC/Bvrt1iZQ",
     "clock": [
      [
       1,
-      919,
+      918,
       919
      ],
      [
       5,
-      915,
-      953
+      952,
+      952
      ],
      [
       10,
-      915,
-      976
+      923,
+      921
      ],
      [
       15,
-      779,
-      640
+      908,
+      825
      ],
      [
       20,
-      744,
-      539
+      665,
+      425
      ],
      [
       25,
-      566,
-      407
+      520,
+      183
      ],
      [
-      30,
-      431,
-      217
-     ],
-     [
-      35,
-      391,
-      169
-     ],
-     [
-      40,
-      379,
-      135
-     ],
-     [
-      45,
-      256,
-      117
-     ],
-     [
-      50,
-      195,
-      105
-     ],
-     [
-      55,
-      101,
-      91
-     ],
-     [
-      60,
-      125,
-      57
-     ],
-     [
-      65,
-      64,
-      27
-     ],
-     [
-      70,
-      36,
-      41
-     ],
-     [
-      75,
-      50,
-      56
-     ],
-     [
-      80,
-      68,
-      72
-     ],
-     [
-      83,
-      74,
-      null
+      29,
+      376,
+      178
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 57,
-    "of": 300
+    "games": 2,
+    "of": 6
    },
    "recap": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "games": [
      {
-      "round": 5,
-      "white": "Tan, Zhongyi",
-      "black": "Song, Yuxin",
-      "whiteElo": 2502,
-      "blackElo": 2343,
-      "result": "0-1",
-      "moves": 48,
-      "opening": "Nimzo-Indian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-5/ho3aTQ6M/ghT3jDuV",
+      "round": 9,
+      "white": "Lagno, Kateryna",
+      "black": "Koneru, Humpy",
+      "whiteElo": 2412,
+      "blackElo": 2431,
+      "result": "1/2-1/2",
+      "moves": 20,
+      "opening": "Ruy Lopez",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-9/jy03uqSC/KQRGfAfc",
       "facts": [
-       "Tan thought 5:22 on 16.Be2"
-      ]
-     },
-     {
-      "round": 6,
-      "white": "Dzagnidze, Nana",
-      "black": "Song, Yuxin",
-      "whiteElo": 2391,
-      "blackElo": 2343,
-      "result": "1-0",
-      "moves": 41,
-      "opening": "Nimzo-Indian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-6/O1R3xvNS/T1NwbUvZ",
-      "facts": [
-       "Song's big mistake: 31...Rf6",
-       "Dzagnidze thought 6:23 on 12.dxc5"
-      ]
-     },
-     {
-      "round": 7,
-      "white": "Zhu, Jiner",
-      "black": "Dzagnidze, Nana",
-      "whiteElo": 2444,
-      "blackElo": 2391,
-      "result": "0-1",
-      "moves": 48,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-7/tm1g0PWP/RQsxZ53J",
-      "facts": [
-       "Zhu's big mistake: 32.Re3",
-       "Zhu thought 4:35 on 16.Ne3"
-      ]
-     },
-     {
-      "round": 8,
-      "white": "Dzagnidze, Nana",
-      "black": "Lagno, Kateryna",
-      "whiteElo": 2391,
-      "blackElo": 2412,
-      "result": "0-1",
-      "moves": 38,
-      "opening": "King's Indian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-rapid-women/round-8/t2ltArlh/q4xTZRwv",
-      "facts": [
-       "Dzagnidze's big mistake: 30.Qb1",
-       "Dzagnidze thought 5:23 on 16.Rac1"
+       "Lagno thought 4:56 on 10.Rxe4"
       ]
      }
     ]
@@ -997,5 +809,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-28T10:32:45.880Z"
+ "updated": "2026-12-28T11:41:54.452Z"
 }
