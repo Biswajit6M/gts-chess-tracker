@@ -805,6 +805,19 @@
      "rank": 2
     },
     {
+     "name": "Nihal, Sarin",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2721,
+     "fideId": 25092340,
+     "pts": 9,
+     "games": 13,
+     "w": 7,
+     "d": 4,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Xiong, Jeffery",
      "title": "GM",
      "fed": "USA",
@@ -815,6 +828,19 @@
      "w": 7,
      "d": 4,
      "l": 1,
+     "rank": 2
+    },
+    {
+     "name": "Lu, Shanglei",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2693,
+     "fideId": 8603332,
+     "pts": 9,
+     "games": 13,
+     "w": 5,
+     "d": 8,
+     "l": 0,
      "rank": 2
     },
     {
@@ -831,6 +857,32 @@
      "rank": 2
     },
     {
+     "name": "Andreikin, Dmitry",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2686,
+     "fideId": 4158814,
+     "pts": 9,
+     "games": 13,
+     "w": 6,
+     "d": 6,
+     "l": 1,
+     "rank": 2
+    },
+    {
+     "name": "Murzin, Volodar",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2670,
+     "fideId": 44155573,
+     "pts": 9,
+     "games": 13,
+     "w": 7,
+     "d": 4,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Jobava, Baadur",
      "title": "GM",
      "fed": "GEO",
@@ -842,58 +894,6 @@
      "d": 2,
      "l": 2,
      "rank": 2
-    },
-    {
-     "name": "Gurel, Ediz",
-     "title": "GM",
-     "fed": "TUR",
-     "rating": 2599,
-     "fideId": 44507356,
-     "pts": 9,
-     "games": 12,
-     "w": 9,
-     "d": 0,
-     "l": 3,
-     "rank": 2
-    },
-    {
-     "name": "Yu, Yangyi",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2722,
-     "fideId": 8603820,
-     "pts": 8.5,
-     "games": 12,
-     "w": 7,
-     "d": 3,
-     "l": 2,
-     "rank": 8
-    },
-    {
-     "name": "Nihal, Sarin",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2721,
-     "fideId": 25092340,
-     "pts": 8.5,
-     "games": 12,
-     "w": 7,
-     "d": 3,
-     "l": 2,
-     "rank": 8
-    },
-    {
-     "name": "Duda, Jan-Krzysztof",
-     "title": "GM",
-     "fed": "POL",
-     "rating": 2718,
-     "fideId": 1170546,
-     "pts": 8.5,
-     "games": 12,
-     "w": 8,
-     "d": 1,
-     "l": 3,
-     "rank": 8
     }
    ],
    "indians": [
@@ -911,6 +911,19 @@
      "rank": 2
     },
     {
+     "name": "Nihal, Sarin",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2721,
+     "fideId": 25092340,
+     "pts": 9,
+     "games": 13,
+     "w": 7,
+     "d": 4,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Praggnanandhaa, R",
      "title": "GM",
      "fed": "IND",
@@ -922,19 +935,6 @@
      "d": 2,
      "l": 2,
      "rank": 2
-    },
-    {
-     "name": "Nihal, Sarin",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2721,
-     "fideId": 25092340,
-     "pts": 8.5,
-     "games": 12,
-     "w": 7,
-     "d": 3,
-     "l": 2,
-     "rank": 8
     },
     {
      "name": "Pranav, V",
@@ -986,7 +986,7 @@
      "w": 6,
      "d": 2,
      "l": 4,
-     "rank": 54
+     "rank": 56
     },
     {
      "name": "Mitrabha, Guha",
@@ -999,7 +999,7 @@
      "w": 7,
      "d": 0,
      "l": 5,
-     "rank": 54
+     "rank": 56
     }
    ],
    "race": {
@@ -1024,14 +1024,34 @@
       "fed": "IND"
      },
      {
+      "name": "Nihal, Sarin",
+      "pts": 9,
+      "fed": "IND"
+     },
+     {
       "name": "Xiong, Jeffery",
       "pts": 9,
       "fed": "USA"
      },
      {
+      "name": "Lu, Shanglei",
+      "pts": 9,
+      "fed": "CHN"
+     },
+     {
       "name": "Praggnanandhaa, R",
       "pts": 9,
       "fed": "IND"
+     },
+     {
+      "name": "Andreikin, Dmitry",
+      "pts": 9,
+      "fed": "FID"
+     },
+     {
+      "name": "Murzin, Volodar",
+      "pts": 9,
+      "fed": "FID"
      },
      {
       "name": "Jobava, Baadur",
@@ -1045,26 +1065,6 @@
      },
      {
       "name": "Yu, Yangyi",
-      "pts": 8.5,
-      "fed": "CHN"
-     },
-     {
-      "name": "Nihal, Sarin",
-      "pts": 8.5,
-      "fed": "IND"
-     },
-     {
-      "name": "Duda, Jan-Krzysztof",
-      "pts": 8.5,
-      "fed": "POL"
-     },
-     {
-      "name": "Artemiev, Vladislav",
-      "pts": 8.5,
-      "fed": "RUS"
-     },
-     {
-      "name": "Lu, Shanglei",
       "pts": 8.5,
       "fed": "CHN"
      }
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 305,
-    "of": 1392
+    "games": 306,
+    "of": 1397
    },
    "recap": {
     "day": "2026-12-29",
@@ -1868,5 +1868,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T16:59:40.602Z"
+ "updated": "2026-12-29T17:10:59.651Z"
 }
