@@ -762,7 +762,7 @@
    "label": "Blitz · Open",
    "rounds": 19,
    "complete": 11,
-   "inPlay": null,
+   "inPlay": 12,
    "players": 233,
    "top": [
     {
@@ -1856,5 +1856,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T16:24:40.652Z"
+ "updated": "2026-12-29T16:33:09.899Z"
 }
