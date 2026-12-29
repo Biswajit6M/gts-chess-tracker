@@ -1394,7 +1394,7 @@
      "w": 2,
      "d": 0,
      "l": 1,
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Dronavalli, Harika",
@@ -1407,7 +1407,7 @@
      "w": 1,
      "d": 2,
      "l": 0,
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Rakshitta Ravi",
@@ -1420,7 +1420,7 @@
      "w": 2,
      "d": 0,
      "l": 1,
-     "rank": 24
+     "rank": 26
     },
     {
      "name": "Sahithi Varshini M",
@@ -1433,7 +1433,7 @@
      "w": 1,
      "d": 1,
      "l": 1,
-     "rank": 63
+     "rank": 64
     },
     {
      "name": "Charvi A",
@@ -1446,7 +1446,7 @@
      "w": 1,
      "d": 0,
      "l": 2,
-     "rank": 91
+     "rank": 90
     }
    ],
    "race": {
@@ -1587,8 +1587,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 44,
-    "of": 224
+    "games": 45,
+    "of": 225
    },
    "recap": {
     "day": "2026-12-29",
@@ -1639,5 +1639,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T12:16:47.530Z"
+ "updated": "2026-12-29T12:23:24.027Z"
 }
