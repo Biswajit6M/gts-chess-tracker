@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 8,
-   "inPlay": 9,
+   "complete": 9,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -960,7 +960,7 @@
      "w": 6,
      "d": 0,
      "l": 3,
-     "rank": 19
+     "rank": 20
     },
     {
      "name": "Aronyak Ghosh",
@@ -973,7 +973,7 @@
      "w": 4,
      "d": 4,
      "l": 1,
-     "rank": 19
+     "rank": 20
     },
     {
      "name": "Pranesh M",
@@ -986,24 +986,24 @@
      "w": 4,
      "d": 3,
      "l": 2,
-     "rank": 43
+     "rank": 44
     },
     {
-     "name": "Goutham Krishna H",
-     "title": "IM",
+     "name": "Pranav, V",
+     "title": "GM",
      "fed": "IND",
-     "rating": 2545,
-     "fideId": 25983504,
+     "rating": 2586,
+     "fideId": 25060783,
      "pts": 5.5,
      "games": 9,
-     "w": 3,
-     "d": 5,
-     "l": 1,
-     "rank": 43
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "rank": 44
     }
    ],
    "race": {
-    "left": 11,
+    "left": 10,
     "lead": 8.5,
     "fourth": 7,
     "leaders": 1,
@@ -1151,7 +1151,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 229,
-    "of": 1038
+    "of": 1044
    },
    "recap": {
     "day": "2026-12-29",
@@ -1297,8 +1297,8 @@
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 8,
-   "inPlay": 9,
+   "complete": 9,
+   "inPlay": null,
    "players": 152,
    "top": [
     {
@@ -1535,11 +1535,11 @@
      "w": 4,
      "d": 0,
      "l": 5,
-     "rank": 86
+     "rank": 87
     }
    ],
    "race": {
-    "left": 7,
+    "left": 6,
     "lead": 8,
     "fourth": 7.5,
     "leaders": 1,
@@ -1605,8 +1605,8 @@
       "fed": "CHN"
      }
     ],
-    "inRaceCount": 152,
-    "inTop4": 152
+    "inRaceCount": 149,
+    "inTop4": 150
    },
    "day": "2026-12-29",
    "upset": {
@@ -1676,8 +1676,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 150,
-    "of": 682
+    "games": 151,
+    "of": 684
    },
    "recap": {
     "day": "2026-12-29",
@@ -1812,5 +1812,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T15:16:44.407Z"
+ "updated": "2026-12-29T15:24:55.523Z"
 }
