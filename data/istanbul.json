@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 6,
-   "inPlay": 7,
+   "complete": 7,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -870,11 +870,11 @@
      "rank": 5
     },
     {
-     "name": "Ivanchuk, Vasyl",
+     "name": "Esipenko, Andrey",
      "title": "GM",
-     "fed": "UKR",
-     "rating": 2621,
-     "fideId": 14100010,
+     "fed": "FID",
+     "rating": 2645,
+     "fideId": 24175439,
      "pts": 5.5,
      "games": 7,
      "w": 5,
@@ -883,11 +883,11 @@
      "rank": 5
     },
     {
-     "name": "Hong, Andrew",
+     "name": "Ivanchuk, Vasyl",
      "title": "GM",
-     "fed": "USA",
-     "rating": 2555,
-     "fideId": 2099438,
+     "fed": "UKR",
+     "rating": 2621,
+     "fideId": 14100010,
      "pts": 5.5,
      "games": 7,
      "w": 5,
@@ -947,7 +947,7 @@
      "w": 4,
      "d": 2,
      "l": 1,
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -960,7 +960,7 @@
      "w": 4,
      "d": 2,
      "l": 1,
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Mitrabha, Guha",
@@ -973,7 +973,7 @@
      "w": 5,
      "d": 0,
      "l": 2,
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Pranesh M",
@@ -986,7 +986,7 @@
      "w": 3,
      "d": 3,
      "l": 1,
-     "rank": 35
+     "rank": 36
     },
     {
      "name": "Pranav, V",
@@ -999,11 +999,11 @@
      "w": 4,
      "d": 1,
      "l": 2,
-     "rank": 35
+     "rank": 36
     }
    ],
    "race": {
-    "left": 13,
+    "left": 12,
     "lead": 6.5,
     "fourth": 6,
     "leaders": 2,
@@ -1049,6 +1049,11 @@
       "fed": "POL"
      },
      {
+      "name": "Esipenko, Andrey",
+      "pts": 5.5,
+      "fed": "FID"
+     },
+     {
       "name": "Ivanchuk, Vasyl",
       "pts": 5.5,
       "fed": "UKR"
@@ -1062,11 +1067,6 @@
       "name": "Aronyak Ghosh",
       "pts": 5.5,
       "fed": "IND"
-     },
-     {
-      "name": "Carlsen, Magnus",
-      "pts": 5,
-      "fed": "NOR"
      }
     ],
     "inRaceCount": 233,
@@ -1151,7 +1151,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 178,
-    "of": 811
+    "of": 812
    },
    "recap": {
     "day": "2026-12-29",
@@ -1257,6 +1257,7 @@
       "opening": "Catalan Opening",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-7/bDNumlhe/EgVxk6Ge",
       "facts": [
+       "Carlsen's big mistake: 28.Qc2",
        "Praggnanandhaa had 14 s left at the end"
       ]
      }
@@ -1758,5 +1759,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T14:17:44.468Z"
+ "updated": "2026-12-29T14:23:19.220Z"
 }
