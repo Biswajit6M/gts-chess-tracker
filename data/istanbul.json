@@ -766,6 +766,32 @@
    "players": 233,
    "top": [
     {
+     "name": "Matlakov, Maxim",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2614,
+     "fideId": 4168003,
+     "pts": 2.5,
+     "games": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Grebnev, Aleksey",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2499,
+     "fideId": 34189030,
+     "pts": 2.5,
+     "games": 3,
+     "w": 2,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -776,7 +802,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Erigaisi, Arjun",
@@ -789,7 +815,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Aronian, Levon",
@@ -802,7 +828,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Yu, Yangyi",
@@ -815,7 +841,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Nihal, Sarin",
@@ -828,7 +854,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Duda, Jan-Krzysztof",
@@ -841,7 +867,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Niemann, Hans Moke",
@@ -854,7 +880,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Artemiev, Vladislav",
@@ -867,33 +893,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Giri, Anish",
-     "title": "GM",
-     "fed": "NED",
-     "rating": 2693,
-     "fideId": 24116068,
-     "pts": 2,
-     "games": 2,
-     "w": 2,
-     "d": 0,
-     "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2692,
-     "fideId": 25059530,
-     "pts": 2,
-     "games": 2,
-     "w": 2,
-     "d": 0,
-     "l": 0,
-     "rank": 1
+     "rank": 3
     }
    ],
    "indians": [
@@ -908,7 +908,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Nihal, Sarin",
@@ -921,7 +921,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Praggnanandhaa, R",
@@ -934,7 +934,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Sadhwani, Raunak",
@@ -947,7 +947,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Pranesh M",
@@ -960,7 +960,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Pranav, V",
@@ -973,7 +973,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Mitrabha, Guha",
@@ -986,7 +986,7 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Karthikeyan, Murali",
@@ -999,15 +999,25 @@
      "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 1
+     "rank": 3
     }
    ],
    "race": {
     "left": 17,
-    "lead": 2,
+    "lead": 2.5,
     "fourth": 2,
-    "leaders": 39,
+    "leaders": 2,
     "inRace": [
+     {
+      "name": "Matlakov, Maxim",
+      "pts": 2.5,
+      "fed": "RUS"
+     },
+     {
+      "name": "Grebnev, Aleksey",
+      "pts": 2.5,
+      "fed": "FID"
+     },
      {
       "name": "Carlsen, Magnus",
       "pts": 2,
@@ -1057,16 +1067,6 @@
       "name": "Praggnanandhaa, R",
       "pts": 2,
       "fed": "IND"
-     },
-     {
-      "name": "Sadhwani, Raunak",
-      "pts": 2,
-      "fed": "IND"
-     },
-     {
-      "name": "Esipenko, Andrey",
-      "pts": 2,
-      "fed": "FID"
      }
     ],
     "inRaceCount": 233,
@@ -1151,7 +1151,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 54,
-    "of": 232
+    "of": 234
    },
    "recap": {
     "day": "2026-12-29",
@@ -1612,5 +1612,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T12:01:44.753Z"
+ "updated": "2026-12-29T12:05:49.871Z"
 }
