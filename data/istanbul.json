@@ -779,6 +779,32 @@
      "rank": 1
     },
     {
+     "name": "Xiong, Jeffery",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2703,
+     "fideId": 2047640,
+     "pts": 9,
+     "games": 12,
+     "w": 7,
+     "d": 4,
+     "l": 1,
+     "rank": 2
+    },
+    {
+     "name": "Jobava, Baadur",
+     "title": "GM",
+     "fed": "GEO",
+     "rating": 2610,
+     "fideId": 13601520,
+     "pts": 9,
+     "games": 12,
+     "w": 8,
+     "d": 2,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -789,7 +815,7 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 4
     },
     {
      "name": "Erigaisi, Arjun",
@@ -802,20 +828,20 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 4
     },
     {
-     "name": "Xiong, Jeffery",
+     "name": "Artemiev, Vladislav",
      "title": "GM",
-     "fed": "USA",
-     "rating": 2703,
-     "fideId": 2047640,
+     "fed": "RUS",
+     "rating": 2693,
+     "fideId": 24101605,
      "pts": 8.5,
-     "games": 11,
-     "w": 7,
-     "d": 3,
+     "games": 12,
+     "w": 6,
+     "d": 5,
      "l": 1,
-     "rank": 2
+     "rank": 4
     },
     {
      "name": "Praggnanandhaa, R",
@@ -828,20 +854,20 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 4
     },
     {
-     "name": "Jobava, Baadur",
+     "name": "Tsydypov, Zhamsaran",
      "title": "GM",
-     "fed": "GEO",
-     "rating": 2610,
-     "fideId": 13601520,
+     "fed": "RUS",
+     "rating": 2591,
+     "fideId": 4108566,
      "pts": 8.5,
-     "games": 11,
-     "w": 8,
-     "d": 1,
+     "games": 12,
+     "w": 7,
+     "d": 3,
      "l": 2,
-     "rank": 2
+     "rank": 4
     },
     {
      "name": "Yu, Yangyi",
@@ -854,46 +880,20 @@
      "w": 7,
      "d": 2,
      "l": 2,
-     "rank": 7
+     "rank": 9
     },
     {
-     "name": "Grischuk, Alexander",
+     "name": "Bu, Xiangzhi",
      "title": "GM",
-     "fed": "RUS",
-     "rating": 2697,
-     "fideId": 4126025,
+     "fed": "CHN",
+     "rating": 2714,
+     "fideId": 8601445,
      "pts": 8,
-     "games": 11,
+     "games": 12,
      "w": 6,
      "d": 4,
-     "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Artemiev, Vladislav",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2693,
-     "fideId": 24101605,
-     "pts": 8,
-     "games": 11,
-     "w": 6,
-     "d": 4,
-     "l": 1,
-     "rank": 7
-    },
-    {
-     "name": "Sarana, Alexey",
-     "title": "GM",
-     "fed": "SRB",
-     "rating": 2669,
-     "fideId": 24133795,
-     "pts": 8,
-     "games": 11,
-     "w": 7,
-     "d": 2,
      "l": 2,
-     "rank": 7
+     "rank": 9
     }
    ],
    "indians": [
@@ -908,7 +908,7 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 4
     },
     {
      "name": "Praggnanandhaa, R",
@@ -921,7 +921,7 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 4
     },
     {
      "name": "Nihal, Sarin",
@@ -934,7 +934,7 @@
      "w": 6,
      "d": 3,
      "l": 2,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Pranav, V",
@@ -1014,6 +1014,16 @@
       "fed": "USA"
      },
      {
+      "name": "Xiong, Jeffery",
+      "pts": 9,
+      "fed": "USA"
+     },
+     {
+      "name": "Jobava, Baadur",
+      "pts": 9,
+      "fed": "GEO"
+     },
+     {
       "name": "Carlsen, Magnus",
       "pts": 8.5,
       "fed": "NOR"
@@ -1024,9 +1034,9 @@
       "fed": "IND"
      },
      {
-      "name": "Xiong, Jeffery",
+      "name": "Artemiev, Vladislav",
       "pts": 8.5,
-      "fed": "USA"
+      "fed": "RUS"
      },
      {
       "name": "Praggnanandhaa, R",
@@ -1034,12 +1044,17 @@
       "fed": "IND"
      },
      {
-      "name": "Jobava, Baadur",
+      "name": "Tsydypov, Zhamsaran",
       "pts": 8.5,
-      "fed": "GEO"
+      "fed": "RUS"
      },
      {
       "name": "Yu, Yangyi",
+      "pts": 8,
+      "fed": "CHN"
+     },
+     {
+      "name": "Bu, Xiangzhi",
       "pts": 8,
       "fed": "CHN"
      },
@@ -1049,24 +1064,9 @@
       "fed": "RUS"
      },
      {
-      "name": "Artemiev, Vladislav",
-      "pts": 8,
-      "fed": "RUS"
-     },
-     {
       "name": "Sarana, Alexey",
       "pts": 8,
       "fed": "SRB"
-     },
-     {
-      "name": "Gurel, Ediz",
-      "pts": 8,
-      "fed": "TUR"
-     },
-     {
-      "name": "Madaminov, Mukhiddin",
-      "pts": 8,
-      "fed": "UZB"
      }
     ],
     "inRaceCount": 230,
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 283,
-    "of": 1276
+    "games": 285,
+    "of": 1284
    },
    "recap": {
     "day": "2026-12-29",
@@ -1856,5 +1856,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T16:33:09.899Z"
+ "updated": "2026-12-29T16:39:23.434Z"
 }
