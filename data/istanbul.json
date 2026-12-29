@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 10,
-   "inPlay": 11,
+   "complete": 11,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -818,6 +818,19 @@
      "rank": 2
     },
     {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2692,
+     "fideId": 25059530,
+     "pts": 8.5,
+     "games": 11,
+     "w": 8,
+     "d": 1,
+     "l": 2,
+     "rank": 2
+    },
+    {
      "name": "Jobava, Baadur",
      "title": "GM",
      "fed": "GEO",
@@ -841,7 +854,7 @@
      "w": 7,
      "d": 2,
      "l": 2,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Grischuk, Alexander",
@@ -854,7 +867,7 @@
      "w": 6,
      "d": 4,
      "l": 1,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Artemiev, Vladislav",
@@ -867,7 +880,7 @@
      "w": 6,
      "d": 4,
      "l": 1,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Sarana, Alexey",
@@ -880,20 +893,7 @@
      "w": 7,
      "d": 2,
      "l": 2,
-     "rank": 6
-    },
-    {
-     "name": "Gurel, Ediz",
-     "title": "GM",
-     "fed": "TUR",
-     "rating": 2599,
-     "fideId": 44507356,
-     "pts": 8,
-     "games": 11,
-     "w": 8,
-     "d": 0,
-     "l": 3,
-     "rank": 6
+     "rank": 7
     }
    ],
    "indians": [
@@ -903,6 +903,19 @@
      "fed": "IND",
      "rating": 2788,
      "fideId": 35009192,
+     "pts": 8.5,
+     "games": 11,
+     "w": 8,
+     "d": 1,
+     "l": 2,
+     "rank": 2
+    },
+    {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2692,
+     "fideId": 25059530,
      "pts": 8.5,
      "games": 11,
      "w": 8,
@@ -921,20 +934,7 @@
      "w": 6,
      "d": 3,
      "l": 2,
-     "rank": 13
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2692,
-     "fideId": 25059530,
-     "pts": 7.5,
-     "games": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "rank": 13
+     "rank": 14
     },
     {
      "name": "Pranav, V",
@@ -947,7 +947,7 @@
      "w": 5,
      "d": 4,
      "l": 2,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Mitrabha, Guha",
@@ -960,7 +960,7 @@
      "w": 7,
      "d": 0,
      "l": 4,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Goutham Krishna H",
@@ -973,7 +973,7 @@
      "w": 4,
      "d": 6,
      "l": 1,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Aronyak Ghosh",
@@ -986,7 +986,7 @@
      "w": 5,
      "d": 4,
      "l": 2,
-     "rank": 28
+     "rank": 30
     },
     {
      "name": "Ilamparthi A R",
@@ -999,11 +999,11 @@
      "w": 5,
      "d": 4,
      "l": 2,
-     "rank": 28
+     "rank": 30
     }
    ],
    "race": {
-    "left": 9,
+    "left": 8,
     "lead": 9.5,
     "fourth": 8.5,
     "leaders": 1,
@@ -1027,6 +1027,11 @@
       "name": "Xiong, Jeffery",
       "pts": 8.5,
       "fed": "USA"
+     },
+     {
+      "name": "Praggnanandhaa, R",
+      "pts": 8.5,
+      "fed": "IND"
      },
      {
       "name": "Jobava, Baadur",
@@ -1062,15 +1067,10 @@
       "name": "Madaminov, Mukhiddin",
       "pts": 8,
       "fed": "UZB"
-     },
-     {
-      "name": "Tsydypov, Zhamsaran",
-      "pts": 8,
-      "fed": "RUS"
      }
     ],
-    "inRaceCount": 231,
-    "inTop4": 233
+    "inRaceCount": 230,
+    "inTop4": 231
    },
    "day": "2026-12-29",
    "upset": {
@@ -1151,7 +1151,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 283,
-    "of": 1268
+    "of": 1276
    },
    "recap": {
     "day": "2026-12-29",
@@ -1856,5 +1856,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T16:15:28.539Z"
+ "updated": "2026-12-29T16:24:40.652Z"
 }
