@@ -766,11 +766,11 @@
    "players": 233,
    "top": [
     {
-     "name": "Bellahcene, Bilel",
+     "name": "Erigaisi, Arjun",
      "title": "GM",
-     "fed": "ALG",
-     "rating": 2558,
-     "fideId": 696358,
+     "fed": "IND",
+     "rating": 2788,
+     "fideId": 35009192,
      "pts": 2,
      "games": 2,
      "w": 2,
@@ -779,121 +779,121 @@
      "rank": 1
     },
     {
-     "name": "Lu, Shanglei",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2693,
-     "fideId": 8603332,
-     "pts": 1.5,
-     "games": 2,
-     "w": 1,
-     "d": 1,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Sargsyan, Shant",
-     "title": "GM",
-     "fed": "ARM",
-     "rating": 2578,
-     "fideId": 13306766,
-     "pts": 1.5,
-     "games": 2,
-     "w": 1,
-     "d": 1,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Begmuratov, Khumoyun",
-     "title": "GM",
-     "fed": "UZB",
-     "rating": 2430,
-     "fideId": 14210207,
-     "pts": 1.5,
-     "games": 2,
-     "w": 1,
-     "d": 1,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Carlsen, Magnus",
-     "title": "GM",
-     "fed": "NOR",
-     "rating": 2867,
-     "fideId": 1503014,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Erigaisi, Arjun",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2788,
-     "fideId": 35009192,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Abdusattorov, Nodirbek",
-     "title": "GM",
-     "fed": "UZB",
-     "rating": 2787,
-     "fideId": 14204118,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Dubov, Daniil",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2779,
-     "fideId": 24126055,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 5
-    },
-    {
      "name": "Aronian, Levon",
      "title": "GM",
      "fed": "USA",
      "rating": 2752,
      "fideId": 13300474,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
+     "rank": 1
     },
     {
-     "name": "Nepomniachtchi, Ian",
+     "name": "Yu, Yangyi",
      "title": "GM",
-     "fed": "RUS",
-     "rating": 2734,
-     "fideId": 4168119,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "fed": "CHN",
+     "rating": 2722,
+     "fideId": 8603820,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
+     "rank": 1
+    },
+    {
+     "name": "Nihal, Sarin",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2721,
+     "fideId": 25092340,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Duda, Jan-Krzysztof",
+     "title": "GM",
+     "fed": "POL",
+     "rating": 2718,
+     "fideId": 1170546,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Niemann, Hans Moke",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2712,
+     "fideId": 2093596,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Artemiev, Vladislav",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2693,
+     "fideId": 24101605,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Giri, Anish",
+     "title": "GM",
+     "fed": "NED",
+     "rating": 2693,
+     "fideId": 24116068,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Sadhwani, Raunak",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2678,
+     "fideId": 35093487,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Esipenko, Andrey",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2645,
+     "fideId": 24175439,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
     }
    ],
    "indians": [
@@ -903,12 +903,12 @@
      "fed": "IND",
      "rating": 2788,
      "fideId": 35009192,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
+     "rank": 1
     },
     {
      "name": "Nihal, Sarin",
@@ -916,25 +916,12 @@
      "fed": "IND",
      "rating": 2721,
      "fideId": 25092340,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Praggnanandhaa, R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2692,
-     "fideId": 25059530,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 5
+     "rank": 1
     },
     {
      "name": "Sadhwani, Raunak",
@@ -942,12 +929,12 @@
      "fed": "IND",
      "rating": 2678,
      "fideId": 35093487,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
+     "rank": 1
     },
     {
      "name": "Pranesh M",
@@ -955,12 +942,12 @@
      "fed": "IND",
      "rating": 2589,
      "fideId": 35028600,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
+     "rank": 1
     },
     {
      "name": "Pranav, V",
@@ -968,105 +955,118 @@
      "fed": "IND",
      "rating": 2586,
      "fideId": 25060783,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 5
+     "rank": 1
     },
     {
-     "name": "Mitrabha, Guha",
+     "name": "Aravindh, Chithambaram VR.",
      "title": "GM",
      "fed": "IND",
-     "rating": 2558,
-     "fideId": 5057000,
-     "pts": 1,
-     "games": 1,
+     "rating": 2562,
+     "fideId": 5072786,
+     "pts": 1.5,
+     "games": 2,
      "w": 1,
-     "d": 0,
+     "d": 1,
      "l": 0,
-     "rank": 5
+     "rank": 28
     },
     {
-     "name": "Bharath Subramaniyam H",
+     "name": "Aronyak Ghosh",
      "title": "GM",
      "fed": "IND",
-     "rating": 2546,
-     "fideId": 46634827,
-     "pts": 1,
-     "games": 1,
+     "rating": 2501,
+     "fideId": 25072846,
+     "pts": 1.5,
+     "games": 2,
      "w": 1,
-     "d": 0,
+     "d": 1,
      "l": 0,
-     "rank": 5
+     "rank": 28
+    },
+    {
+     "name": "Pranav Anand",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2481,
+     "fideId": 46626786,
+     "pts": 1.5,
+     "games": 2,
+     "w": 1,
+     "d": 1,
+     "l": 0,
+     "rank": 28
     }
    ],
    "race": {
     "left": 18,
     "lead": 2,
-    "fourth": 1.5,
-    "leaders": 1,
+    "fourth": 2,
+    "leaders": 27,
     "inRace": [
      {
-      "name": "Bellahcene, Bilel",
-      "pts": 2,
-      "fed": "ALG"
-     },
-     {
-      "name": "Lu, Shanglei",
-      "pts": 1.5,
-      "fed": "CHN"
-     },
-     {
-      "name": "Sargsyan, Shant",
-      "pts": 1.5,
-      "fed": "ARM"
-     },
-     {
-      "name": "Begmuratov, Khumoyun",
-      "pts": 1.5,
-      "fed": "UZB"
-     },
-     {
-      "name": "Carlsen, Magnus",
-      "pts": 1,
-      "fed": "NOR"
-     },
-     {
       "name": "Erigaisi, Arjun",
-      "pts": 1,
+      "pts": 2,
       "fed": "IND"
      },
      {
-      "name": "Abdusattorov, Nodirbek",
-      "pts": 1,
-      "fed": "UZB"
-     },
-     {
-      "name": "Dubov, Daniil",
-      "pts": 1,
-      "fed": "RUS"
-     },
-     {
       "name": "Aronian, Levon",
-      "pts": 1,
+      "pts": 2,
       "fed": "USA"
      },
      {
-      "name": "Nepomniachtchi, Ian",
-      "pts": 1,
-      "fed": "RUS"
-     },
-     {
       "name": "Yu, Yangyi",
-      "pts": 1,
+      "pts": 2,
       "fed": "CHN"
      },
      {
       "name": "Nihal, Sarin",
-      "pts": 1,
+      "pts": 2,
       "fed": "IND"
+     },
+     {
+      "name": "Duda, Jan-Krzysztof",
+      "pts": 2,
+      "fed": "POL"
+     },
+     {
+      "name": "Niemann, Hans Moke",
+      "pts": 2,
+      "fed": "USA"
+     },
+     {
+      "name": "Artemiev, Vladislav",
+      "pts": 2,
+      "fed": "RUS"
+     },
+     {
+      "name": "Giri, Anish",
+      "pts": 2,
+      "fed": "NED"
+     },
+     {
+      "name": "Sadhwani, Raunak",
+      "pts": 2,
+      "fed": "IND"
+     },
+     {
+      "name": "Esipenko, Andrey",
+      "pts": 2,
+      "fed": "FID"
+     },
+     {
+      "name": "Matlakov, Maxim",
+      "pts": 2,
+      "fed": "RUS"
+     },
+     {
+      "name": "Jobava, Baadur",
+      "pts": 2,
+      "fed": "GEO"
      }
     ],
     "inRaceCount": 233,
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 27,
-    "of": 121
+    "games": 46,
+    "of": 201
    },
    "recap": {
     "day": "2026-12-29",
@@ -1183,43 +1183,17 @@
    "players": 152,
    "top": [
     {
-     "name": "Kuznetsova, Marina",
-     "title": "WIM",
-     "fed": "FID",
-     "rating": 2060,
-     "fideId": 44173270,
-     "pts": 1.5,
-     "games": 2,
-     "w": 1,
-     "d": 1,
-     "l": 0,
-     "rank": 1
-    },
-    {
      "name": "Goryachkina, Aleksandra",
      "title": "GM",
      "fed": "FID",
      "rating": 2469,
      "fideId": 4147103,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Lagno, Kateryna",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2429,
-     "fideId": 14109336,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 2
+     "rank": 1
     },
     {
      "name": "Kosteniuk, Alexandra",
@@ -1227,64 +1201,12 @@
      "fed": "SUI",
      "rating": 2422,
      "fideId": 4128125,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Tsolakidou, Stavroula",
-     "title": "IM",
-     "fed": "GRE",
-     "rating": 2421,
-     "fideId": 4264312,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Garifullina, Leya",
-     "title": "IM",
-     "fed": "FID",
-     "rating": 2416,
-     "fideId": 34127035,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Salimova, Nurgyul",
-     "title": "IM",
-     "fed": "BUL",
-     "rating": 2414,
-     "fideId": 2915138,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 2
-    },
-    {
-     "name": "Zhu, Jiner",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2408,
-     "fideId": 8608059,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 2
+     "rank": 1
     },
     {
      "name": "Song, Yuxin",
@@ -1292,28 +1214,119 @@
      "fed": "CHN",
      "rating": 2407,
      "fideId": 8614300,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 1
     },
     {
-     "name": "Lee, Alice",
-     "title": "IM",
-     "fed": "USA",
-     "rating": 2406,
-     "fideId": 30941822,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
+     "name": "Assaubayeva, Bibisara",
+     "title": "GM",
+     "fed": "KAZ",
+     "rating": 2398,
+     "fideId": 13708694,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 1
+    },
+    {
+     "name": "Omonova, Umida",
+     "title": "WGM",
+     "fed": "UZB",
+     "rating": 2382,
+     "fideId": 14210363,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Mungunzul, Bat-Erdene",
+     "title": "WGM",
+     "fed": "MGL",
+     "rating": 2353,
+     "fideId": 4902831,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Arabidze, Meri",
+     "title": "IM",
+     "fed": "GEO",
+     "rating": 2352,
+     "fideId": 13604040,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Munkhzul, Turmunkh",
+     "title": "WGM",
+     "fed": "MGL",
+     "rating": 2318,
+     "fideId": 4901878,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Narva, Mai",
+     "title": "IM",
+     "fed": "EST",
+     "rating": 2318,
+     "fideId": 4500512,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Yip, Carissa",
+     "title": "IM",
+     "fed": "USA",
+     "rating": 2302,
+     "fideId": 2090732,
+     "pts": 2,
+     "games": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "rank": 1
     }
    ],
    "indians": [
+    {
+     "name": "Dronavalli, Harika",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2355,
+     "fideId": 5015197,
+     "pts": 1.5,
+     "games": 2,
+     "w": 1,
+     "d": 1,
+     "l": 0,
+     "rank": 19
+    },
     {
      "name": "Koneru, Humpy",
      "title": "GM",
@@ -1325,20 +1338,20 @@
      "w": 1,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 34
     },
     {
-     "name": "Dronavalli, Harika",
+     "name": "Vaishali, Rameshbabu",
      "title": "GM",
      "fed": "IND",
-     "rating": 2355,
-     "fideId": 5015197,
+     "rating": 2359,
+     "fideId": 5091756,
      "pts": 1,
-     "games": 1,
+     "games": 2,
      "w": 1,
      "d": 0,
-     "l": 0,
-     "rank": 2
+     "l": 1,
+     "rank": 34
     },
     {
      "name": "Vantika, Agrawal",
@@ -1351,7 +1364,7 @@
      "w": 1,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 34
     },
     {
      "name": "Savitha Shri B",
@@ -1364,7 +1377,7 @@
      "w": 1,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 34
     },
     {
      "name": "Rakshitta Ravi",
@@ -1377,7 +1390,7 @@
      "w": 1,
      "d": 0,
      "l": 0,
-     "rank": 2
+     "rank": 34
     },
     {
      "name": "Sahithi Varshini M",
@@ -1386,11 +1399,11 @@
      "rating": 2209,
      "fideId": 45095248,
      "pts": 0.5,
-     "games": 1,
+     "games": 2,
      "w": 0,
      "d": 1,
-     "l": 0,
-     "rank": 68
+     "l": 1,
+     "rank": 100
     },
     {
      "name": "Gomes, Mary Ann",
@@ -1399,91 +1412,78 @@
      "rating": 2028,
      "fideId": 5013623,
      "pts": 0.5,
-     "games": 1,
+     "games": 2,
      "w": 0,
      "d": 1,
-     "l": 0,
-     "rank": 68
-    },
-    {
-     "name": "Vaishali, Rameshbabu",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2359,
-     "fideId": 5091756,
-     "pts": 0,
-     "games": 1,
-     "w": 0,
-     "d": 0,
      "l": 1,
-     "rank": 91
+     "rank": 100
     }
    ],
    "race": {
     "left": 14,
-    "lead": 1.5,
-    "fourth": 1,
-    "leaders": 1,
+    "lead": 2,
+    "fourth": 2,
+    "leaders": 18,
     "inRace": [
      {
-      "name": "Kuznetsova, Marina",
-      "pts": 1.5,
-      "fed": "FID"
-     },
-     {
       "name": "Goryachkina, Aleksandra",
-      "pts": 1,
+      "pts": 2,
       "fed": "FID"
-     },
-     {
-      "name": "Lagno, Kateryna",
-      "pts": 1,
-      "fed": "RUS"
      },
      {
       "name": "Kosteniuk, Alexandra",
-      "pts": 1,
+      "pts": 2,
       "fed": "SUI"
      },
      {
-      "name": "Tsolakidou, Stavroula",
-      "pts": 1,
-      "fed": "GRE"
-     },
-     {
-      "name": "Garifullina, Leya",
-      "pts": 1,
-      "fed": "FID"
-     },
-     {
-      "name": "Salimova, Nurgyul",
-      "pts": 1,
-      "fed": "BUL"
-     },
-     {
-      "name": "Zhu, Jiner",
-      "pts": 1,
-      "fed": "CHN"
-     },
-     {
       "name": "Song, Yuxin",
-      "pts": 1,
+      "pts": 2,
       "fed": "CHN"
-     },
-     {
-      "name": "Lee, Alice",
-      "pts": 1,
-      "fed": "USA"
-     },
-     {
-      "name": "Roebers, Eline",
-      "pts": 1,
-      "fed": "NED"
      },
      {
       "name": "Assaubayeva, Bibisara",
-      "pts": 1,
+      "pts": 2,
       "fed": "KAZ"
+     },
+     {
+      "name": "Omonova, Umida",
+      "pts": 2,
+      "fed": "UZB"
+     },
+     {
+      "name": "Mungunzul, Bat-Erdene",
+      "pts": 2,
+      "fed": "MGL"
+     },
+     {
+      "name": "Arabidze, Meri",
+      "pts": 2,
+      "fed": "GEO"
+     },
+     {
+      "name": "Munkhzul, Turmunkh",
+      "pts": 2,
+      "fed": "MGL"
+     },
+     {
+      "name": "Narva, Mai",
+      "pts": 2,
+      "fed": "EST"
+     },
+     {
+      "name": "Yip, Carissa",
+      "pts": 2,
+      "fed": "USA"
+     },
+     {
+      "name": "Nurman, Alua",
+      "pts": 2,
+      "fed": "KAZ"
+     },
+     {
+      "name": "Safarli, Josefine",
+      "pts": 2,
+      "fed": "GER"
      }
     ],
     "inRaceCount": 152,
@@ -1557,8 +1557,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 16,
-    "of": 79
+    "games": 23,
+    "of": 131
    },
    "recap": {
     "day": "2026-12-29",
@@ -1577,11 +1577,23 @@
        "Voit's big mistake: 16...c6",
        "Voit had 9 s left at the end"
       ]
+     },
+     {
+      "round": 2,
+      "white": "Dudkina, Uliana",
+      "black": "Goryachkina, Aleksandra",
+      "whiteElo": 2264,
+      "blackElo": 2469,
+      "result": "0-1",
+      "moves": 56,
+      "opening": "Queen's Gambit Declined",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-2/PSKhVetG/FZg9TzJm",
+      "facts": []
      }
     ]
    },
    "knockout": []
   }
  },
- "updated": "2026-12-29T11:39:28.796Z"
+ "updated": "2026-12-29T11:43:21.848Z"
 }
