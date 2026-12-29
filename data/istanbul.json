@@ -1238,7 +1238,7 @@
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 4,
+   "complete": 5,
    "inPlay": 6,
    "players": 152,
    "top": [
@@ -1254,6 +1254,19 @@
      "d": 0,
      "l": 0,
      "rank": 1
+    },
+    {
+     "name": "Salimova, Nurgyul",
+     "title": "IM",
+     "fed": "BUL",
+     "rating": 2414,
+     "fideId": 2915138,
+     "pts": 4.5,
+     "games": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "rank": 2
     },
     {
      "name": "Omonova, Umida",
@@ -1278,6 +1291,19 @@
      "games": 5,
      "w": 4,
      "d": 1,
+     "l": 0,
+     "rank": 2
+    },
+    {
+     "name": "Khamdamova, Afruza",
+     "title": "IM",
+     "fed": "UZB",
+     "rating": 2297,
+     "fideId": 14210444,
+     "pts": 4.5,
+     "games": 6,
+     "w": 3,
+     "d": 3,
      "l": 0,
      "rank": 2
     },
@@ -1318,7 +1344,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Tan, Zhongyi",
@@ -1331,20 +1357,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 6
-    },
-    {
-     "name": "Salimova, Nurgyul",
-     "title": "IM",
-     "fed": "BUL",
-     "rating": 2414,
-     "fideId": 2915138,
-     "pts": 4,
-     "games": 5,
-     "w": 3,
-     "d": 2,
-     "l": 0,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Assaubayeva, Bibisara",
@@ -1357,20 +1370,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 6
-    },
-    {
-     "name": "Muzychuk, Mariya",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2370,
-     "fideId": 14114550,
-     "pts": 4,
-     "games": 5,
-     "w": 4,
-     "d": 0,
-     "l": 1,
-     "rank": 6
+     "rank": 8
     }
    ],
    "indians": [
@@ -1385,7 +1385,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Dronavalli, Harika",
@@ -1398,7 +1398,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Vantika, Agrawal",
@@ -1411,7 +1411,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 6
+     "rank": 8
     },
     {
      "name": "Koneru, Humpy",
@@ -1463,7 +1463,7 @@
      "w": 2,
      "d": 1,
      "l": 2,
-     "rank": 66
+     "rank": 67
     },
     {
      "name": "Kalyani Sirin",
@@ -1476,11 +1476,11 @@
      "w": 2,
      "d": 1,
      "l": 2,
-     "rank": 66
+     "rank": 67
     }
    ],
    "race": {
-    "left": 11,
+    "left": 10,
     "lead": 5,
     "fourth": 4.5,
     "leaders": 1,
@@ -1491,6 +1491,11 @@
       "fed": "CHN"
      },
      {
+      "name": "Salimova, Nurgyul",
+      "pts": 4.5,
+      "fed": "BUL"
+     },
+     {
       "name": "Omonova, Umida",
       "pts": 4.5,
       "fed": "UZB"
@@ -1499,6 +1504,11 @@
       "name": "Maltsevskaya, Aleksandra",
       "pts": 4.5,
       "fed": "POL"
+     },
+     {
+      "name": "Khamdamova, Afruza",
+      "pts": 4.5,
+      "fed": "UZB"
      },
      {
       "name": "Nurman, Alua",
@@ -1521,11 +1531,6 @@
       "fed": "CHN"
      },
      {
-      "name": "Salimova, Nurgyul",
-      "pts": 4,
-      "fed": "BUL"
-     },
-     {
       "name": "Assaubayeva, Bibisara",
       "pts": 4,
       "fed": "KAZ"
@@ -1537,11 +1542,6 @@
      },
      {
       "name": "Vaishali, Rameshbabu",
-      "pts": 4,
-      "fed": "IND"
-     },
-     {
-      "name": "Dronavalli, Harika",
       "pts": 4,
       "fed": "IND"
      }
@@ -1618,7 +1618,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 84,
-    "of": 376
+    "of": 378
    },
    "recap": {
     "day": "2026-12-29",
@@ -1699,5 +1699,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T13:30:23.804Z"
+ "updated": "2026-12-29T13:38:43.585Z"
 }
