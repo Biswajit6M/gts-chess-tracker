@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 7,
-   "inPlay": 8,
+   "complete": 8,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -883,16 +883,16 @@
      "rank": 7
     },
     {
-     "name": "Gurel, Ediz",
+     "name": "Sarana, Alexey",
      "title": "GM",
-     "fed": "TUR",
-     "rating": 2599,
-     "fideId": 44507356,
+     "fed": "SRB",
+     "rating": 2669,
+     "fideId": 24133795,
      "pts": 6,
      "games": 8,
-     "w": 6,
-     "d": 0,
-     "l": 2,
+     "w": 5,
+     "d": 2,
+     "l": 1,
      "rank": 7
     }
    ],
@@ -947,7 +947,7 @@
      "w": 4,
      "d": 3,
      "l": 1,
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Aronyak Ghosh",
@@ -960,7 +960,7 @@
      "w": 4,
      "d": 3,
      "l": 1,
-     "rank": 13
+     "rank": 15
     },
     {
      "name": "Pranav, V",
@@ -973,7 +973,7 @@
      "w": 4,
      "d": 2,
      "l": 2,
-     "rank": 38
+     "rank": 40
     },
     {
      "name": "Mitrabha, Guha",
@@ -982,11 +982,11 @@
      "rating": 2558,
      "fideId": 5057000,
      "pts": 5,
-     "games": 7,
+     "games": 8,
      "w": 5,
      "d": 0,
-     "l": 2,
-     "rank": 38
+     "l": 3,
+     "rank": 40
     },
     {
      "name": "Mendonca, Leon Luke",
@@ -999,11 +999,11 @@
      "w": 3,
      "d": 4,
      "l": 1,
-     "rank": 38
+     "rank": 40
     }
    ],
    "race": {
-    "left": 12,
+    "left": 11,
     "lead": 7.5,
     "fourth": 6.5,
     "leaders": 2,
@@ -1054,19 +1054,19 @@
       "fed": "IND"
      },
      {
+      "name": "Sarana, Alexey",
+      "pts": 6,
+      "fed": "SRB"
+     },
+     {
       "name": "Gurel, Ediz",
       "pts": 6,
       "fed": "TUR"
      },
      {
-      "name": "Maurizzi, MarcAndria",
+      "name": "Hakobyan, Aram",
       "pts": 6,
-      "fed": "FRA"
-     },
-     {
-      "name": "Movahed, Sina",
-      "pts": 6,
-      "fed": "IRI"
+      "fed": "ARM"
      }
     ],
     "inRaceCount": 233,
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 201,
-    "of": 925
+    "games": 202,
+    "of": 928
    },
    "recap": {
     "day": "2026-12-29",
@@ -1785,5 +1785,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T14:47:48.806Z"
+ "updated": "2026-12-29T14:53:18.441Z"
 }
