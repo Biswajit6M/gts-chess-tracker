@@ -805,6 +805,19 @@
      "rank": 1
     },
     {
+     "name": "Jobava, Baadur",
+     "title": "GM",
+     "fed": "GEO",
+     "rating": 2610,
+     "fideId": 13601520,
+     "pts": 5.5,
+     "games": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Carlsen, Magnus",
      "title": "GM",
      "fed": "NOR",
@@ -815,7 +828,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Erigaisi, Arjun",
@@ -828,7 +841,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Dubov, Daniil",
@@ -841,7 +854,7 @@
      "w": 4,
      "d": 2,
      "l": 0,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Praggnanandhaa, R",
@@ -854,7 +867,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Jacobson, Brandon",
@@ -867,7 +880,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Aronyak Ghosh",
@@ -880,20 +893,7 @@
      "w": 4,
      "d": 2,
      "l": 0,
-     "rank": 4
-    },
-    {
-     "name": "Abdusattorov, Nodirbek",
-     "title": "GM",
-     "fed": "UZB",
-     "rating": 2787,
-     "fideId": 14204118,
-     "pts": 4.5,
-     "games": 6,
-     "w": 3,
-     "d": 3,
-     "l": 0,
-     "rank": 10
+     "rank": 5
     }
    ],
    "indians": [
@@ -908,7 +908,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Praggnanandhaa, R",
@@ -921,7 +921,7 @@
      "w": 5,
      "d": 0,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Aronyak Ghosh",
@@ -934,7 +934,7 @@
      "w": 4,
      "d": 2,
      "l": 0,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -943,11 +943,11 @@
      "rating": 2562,
      "fideId": 5072786,
      "pts": 4.5,
-     "games": 5,
+     "games": 6,
      "w": 4,
      "d": 1,
-     "l": 0,
-     "rank": 10
+     "l": 1,
+     "rank": 11
     },
     {
      "name": "Nihal, Sarin",
@@ -960,7 +960,20 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 21
+     "rank": 28
+    },
+    {
+     "name": "Pranesh M",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2589,
+     "fideId": 35028600,
+     "pts": 4,
+     "games": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "rank": 28
     },
     {
      "name": "Mitrabha, Guha",
@@ -973,20 +986,7 @@
      "w": 4,
      "d": 0,
      "l": 2,
-     "rank": 21
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2589,
-     "fideId": 35028600,
-     "pts": 3.5,
-     "games": 5,
-     "w": 3,
-     "d": 1,
-     "l": 1,
-     "rank": 51
+     "rank": 28
     },
     {
      "name": "Pranav, V",
@@ -999,14 +999,14 @@
      "w": 3,
      "d": 1,
      "l": 2,
-     "rank": 51
+     "rank": 60
     }
    ],
    "race": {
     "left": 14,
     "lead": 5.5,
-    "fourth": 5,
-    "leaders": 3,
+    "fourth": 5.5,
+    "leaders": 4,
     "inRace": [
      {
       "name": "Yu, Yangyi",
@@ -1022,6 +1022,11 @@
       "name": "Niemann, Hans Moke",
       "pts": 5.5,
       "fed": "USA"
+     },
+     {
+      "name": "Jobava, Baadur",
+      "pts": 5.5,
+      "fed": "GEO"
      },
      {
       "name": "Carlsen, Magnus",
@@ -1059,14 +1064,9 @@
       "fed": "UZB"
      },
      {
-      "name": "Ponomariov, Ruslan",
+      "name": "Lu, Shanglei",
       "pts": 4.5,
-      "fed": "UKR"
-     },
-     {
-      "name": "Ivanchuk, Vasyl",
-      "pts": 4.5,
-      "fed": "UKR"
+      "fed": "CHN"
      }
     ],
     "inRaceCount": 233,
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 150,
-    "of": 670
+    "games": 155,
+    "of": 695
    },
    "recap": {
     "day": "2026-12-29",
@@ -1253,8 +1253,8 @@
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 5,
-   "inPlay": 6,
+   "complete": 6,
+   "inPlay": null,
    "players": 152,
    "top": [
     {
@@ -1323,6 +1323,19 @@
      "rank": 4
     },
     {
+     "name": "Sivanandan, Bodhana",
+     "title": "IM",
+     "fed": "ENG",
+     "rating": 2343,
+     "fideId": 497592,
+     "pts": 5,
+     "games": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "rank": 4
+    },
+    {
      "name": "Salimova, Nurgyul",
      "title": "IM",
      "fed": "BUL",
@@ -1333,7 +1346,7 @@
      "w": 3,
      "d": 3,
      "l": 0,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Roebers, Eline",
@@ -1346,7 +1359,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Koneru, Humpy",
@@ -1359,7 +1372,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Muzychuk, Mariya",
@@ -1372,20 +1385,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 6
-    },
-    {
-     "name": "Vaishali, Rameshbabu",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2359,
-     "fideId": 5091756,
-     "pts": 4.5,
-     "games": 6,
-     "w": 4,
-     "d": 1,
-     "l": 1,
-     "rank": 6
+     "rank": 7
     }
    ],
    "indians": [
@@ -1400,7 +1400,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -1413,7 +1413,7 @@
      "w": 4,
      "d": 1,
      "l": 1,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Dronavalli, Harika",
@@ -1426,7 +1426,7 @@
      "w": 3,
      "d": 3,
      "l": 0,
-     "rank": 6
+     "rank": 7
     },
     {
      "name": "Vantika, Agrawal",
@@ -1439,7 +1439,7 @@
      "w": 4,
      "d": 0,
      "l": 2,
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Savitha Shri B",
@@ -1452,7 +1452,7 @@
      "w": 3,
      "d": 2,
      "l": 1,
-     "rank": 22
+     "rank": 23
     },
     {
      "name": "Kalyani Sirin",
@@ -1465,7 +1465,7 @@
      "w": 3,
      "d": 1,
      "l": 2,
-     "rank": 41
+     "rank": 42
     },
     {
      "name": "Charvi A",
@@ -1478,7 +1478,7 @@
      "w": 3,
      "d": 0,
      "l": 3,
-     "rank": 62
+     "rank": 66
     },
     {
      "name": "Rakshitta Ravi",
@@ -1491,11 +1491,11 @@
      "w": 3,
      "d": 0,
      "l": 3,
-     "rank": 62
+     "rank": 66
     }
    ],
    "race": {
-    "left": 10,
+    "left": 9,
     "lead": 6,
     "fourth": 5,
     "leaders": 1,
@@ -1526,6 +1526,11 @@
       "fed": "KAZ"
      },
      {
+      "name": "Sivanandan, Bodhana",
+      "pts": 5,
+      "fed": "ENG"
+     },
+     {
       "name": "Salimova, Nurgyul",
       "pts": 4.5,
       "fed": "BUL"
@@ -1554,11 +1559,6 @@
       "name": "Maltsevskaya, Aleksandra",
       "pts": 4.5,
       "fed": "POL"
-     },
-     {
-      "name": "Dronavalli, Harika",
-      "pts": 4.5,
-      "fed": "IND"
      }
     ],
     "inRaceCount": 152,
@@ -1632,8 +1632,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 99,
-    "of": 446
+    "games": 100,
+    "of": 456
    },
    "recap": {
     "day": "2026-12-29",
@@ -1720,6 +1720,7 @@
       "opening": "French Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-6/KU0X9hxf/FJkLYW5j",
       "facts": [
+       "Maltsevskaya's big mistake: 25...Bd7",
        "Song had 20 s left at the end"
       ]
      }
@@ -1728,5 +1729,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T13:43:57.743Z"
+ "updated": "2026-12-29T13:50:39.420Z"
 }
