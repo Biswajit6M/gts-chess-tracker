@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 0,
-   "inPlay": 1,
+   "complete": 1,
+   "inPlay": null,
    "players": 232,
    "top": [
     {
@@ -1003,13 +1003,74 @@
     }
    ],
    "race": {
-    "left": 19,
+    "left": 18,
     "lead": 1,
     "fourth": 1,
-    "leaders": 94,
-    "inRace": [],
-    "inRaceCount": 0,
-    "inTop4": 0
+    "leaders": 95,
+    "inRace": [
+     {
+      "name": "Carlsen, Magnus",
+      "pts": 1,
+      "fed": "NOR"
+     },
+     {
+      "name": "Erigaisi, Arjun",
+      "pts": 1,
+      "fed": "IND"
+     },
+     {
+      "name": "Abdusattorov, Nodirbek",
+      "pts": 1,
+      "fed": "UZB"
+     },
+     {
+      "name": "Dubov, Daniil",
+      "pts": 1,
+      "fed": "RUS"
+     },
+     {
+      "name": "Aronian, Levon",
+      "pts": 1,
+      "fed": "USA"
+     },
+     {
+      "name": "Nepomniachtchi, Ian",
+      "pts": 1,
+      "fed": "RUS"
+     },
+     {
+      "name": "Yu, Yangyi",
+      "pts": 1,
+      "fed": "CHN"
+     },
+     {
+      "name": "Nihal, Sarin",
+      "pts": 1,
+      "fed": "IND"
+     },
+     {
+      "name": "Duda, Jan-Krzysztof",
+      "pts": 1,
+      "fed": "POL"
+     },
+     {
+      "name": "Bu, Xiangzhi",
+      "pts": 1,
+      "fed": "CHN"
+     },
+     {
+      "name": "Niemann, Hans Moke",
+      "pts": 1,
+      "fed": "USA"
+     },
+     {
+      "name": "Xiong, Jeffery",
+      "pts": 1,
+      "fed": "USA"
+     }
+    ],
+    "inRaceCount": 232,
+    "inTop4": 232
    },
    "day": "2026-12-29",
    "upset": {
@@ -1090,7 +1151,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 25,
-    "of": 115
+    "of": 116
    },
    "recap": {
     "day": "2026-12-29",
@@ -1117,8 +1178,8 @@
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 0,
-   "inPlay": 1,
+   "complete": 1,
+   "inPlay": null,
    "players": 152,
    "top": [
     {
@@ -1355,17 +1416,78 @@
      "w": 0,
      "d": 0,
      "l": 1,
-     "rank": 87
+     "rank": 89
     }
    ],
    "race": {
-    "left": 15,
+    "left": 14,
     "lead": 1,
     "fourth": 1,
     "leaders": 64,
-    "inRace": [],
-    "inRaceCount": 0,
-    "inTop4": 0
+    "inRace": [
+     {
+      "name": "Goryachkina, Aleksandra",
+      "pts": 1,
+      "fed": "FID"
+     },
+     {
+      "name": "Lagno, Kateryna",
+      "pts": 1,
+      "fed": "RUS"
+     },
+     {
+      "name": "Kosteniuk, Alexandra",
+      "pts": 1,
+      "fed": "SUI"
+     },
+     {
+      "name": "Tsolakidou, Stavroula",
+      "pts": 1,
+      "fed": "GRE"
+     },
+     {
+      "name": "Garifullina, Leya",
+      "pts": 1,
+      "fed": "FID"
+     },
+     {
+      "name": "Salimova, Nurgyul",
+      "pts": 1,
+      "fed": "BUL"
+     },
+     {
+      "name": "Zhu, Jiner",
+      "pts": 1,
+      "fed": "CHN"
+     },
+     {
+      "name": "Song, Yuxin",
+      "pts": 1,
+      "fed": "CHN"
+     },
+     {
+      "name": "Lee, Alice",
+      "pts": 1,
+      "fed": "USA"
+     },
+     {
+      "name": "Roebers, Eline",
+      "pts": 1,
+      "fed": "NED"
+     },
+     {
+      "name": "Assaubayeva, Bibisara",
+      "pts": 1,
+      "fed": "KAZ"
+     },
+     {
+      "name": "Koneru, Humpy",
+      "pts": 1,
+      "fed": "IND"
+     }
+    ],
+    "inRaceCount": 152,
+    "inTop4": 152
    },
    "day": "2026-12-29",
    "upset": {
@@ -1436,7 +1558,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 14,
-    "of": 75
+    "of": 76
    },
    "recap": {
     "day": "2026-12-29",
@@ -1461,5 +1583,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T11:20:14.873Z"
+ "updated": "2026-12-29T11:25:21.996Z"
 }
