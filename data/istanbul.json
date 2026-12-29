@@ -766,6 +766,19 @@
    "players": 233,
    "top": [
     {
+     "name": "Yu, Yangyi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2722,
+     "fideId": 8603820,
+     "pts": 5,
+     "games": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Duda, Jan-Krzysztof",
      "title": "GM",
      "fed": "POL",
@@ -789,7 +802,7 @@
      "w": 4,
      "d": 1,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Jobava, Baadur",
@@ -802,7 +815,7 @@
      "w": 4,
      "d": 1,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -815,7 +828,7 @@
      "w": 4,
      "d": 1,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Carlsen, Magnus",
@@ -828,7 +841,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Erigaisi, Arjun",
@@ -841,7 +854,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Dubov, Daniil",
@@ -854,20 +867,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 5
-    },
-    {
-     "name": "Yu, Yangyi",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2722,
-     "fideId": 8603820,
-     "pts": 4,
-     "games": 4,
-     "w": 4,
-     "d": 0,
-     "l": 0,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Nihal, Sarin",
@@ -880,7 +880,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Artemiev, Vladislav",
@@ -893,7 +893,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 5
+     "rank": 6
     }
    ],
    "indians": [
@@ -908,7 +908,7 @@
      "w": 4,
      "d": 1,
      "l": 0,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Erigaisi, Arjun",
@@ -921,7 +921,7 @@
      "w": 4,
      "d": 0,
      "l": 1,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Nihal, Sarin",
@@ -934,7 +934,7 @@
      "w": 3,
      "d": 2,
      "l": 0,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Praggnanandhaa, R",
@@ -943,11 +943,24 @@
      "rating": 2692,
      "fideId": 25059530,
      "pts": 4,
-     "games": 4,
+     "games": 5,
      "w": 4,
      "d": 0,
+     "l": 1,
+     "rank": 6
+    },
+    {
+     "name": "Aronyak Ghosh",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2501,
+     "fideId": 25072846,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
      "l": 0,
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "Pranesh M",
@@ -960,7 +973,7 @@
      "w": 3,
      "d": 1,
      "l": 1,
-     "rank": 21
+     "rank": 25
     },
     {
      "name": "Mitrabha, Guha",
@@ -973,7 +986,7 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 45
+     "rank": 54
     },
     {
      "name": "Bharath Subramaniyam H",
@@ -986,28 +999,20 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 45
-    },
-    {
-     "name": "Goutham Krishna H",
-     "title": "IM",
-     "fed": "IND",
-     "rating": 2545,
-     "fideId": 25983504,
-     "pts": 3,
-     "games": 4,
-     "w": 2,
-     "d": 2,
-     "l": 0,
-     "rank": 45
+     "rank": 54
     }
    ],
    "race": {
     "left": 15,
     "lead": 5,
     "fourth": 4.5,
-    "leaders": 1,
+    "leaders": 2,
     "inRace": [
+     {
+      "name": "Yu, Yangyi",
+      "pts": 5,
+      "fed": "CHN"
+     },
      {
       "name": "Duda, Jan-Krzysztof",
       "pts": 5,
@@ -1042,11 +1047,6 @@
       "name": "Dubov, Daniil",
       "pts": 4,
       "fed": "RUS"
-     },
-     {
-      "name": "Yu, Yangyi",
-      "pts": 4,
-      "fed": "CHN"
      },
      {
       "name": "Nihal, Sarin",
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 121,
-    "of": 564
+    "games": 122,
+    "of": 578
    },
    "recap": {
     "day": "2026-12-29",
@@ -1227,6 +1227,7 @@
       "opening": "Sicilian Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-5/5eN0Yh82/mt9wBnDz",
       "facts": [
+       "Turning point: 33...Rxb8",
        "Muradli had 3 s left at the end"
       ]
      }
@@ -1436,7 +1437,7 @@
      "w": 3,
      "d": 0,
      "l": 2,
-     "rank": 35
+     "rank": 36
     },
     {
      "name": "Savitha Shri B",
@@ -1444,12 +1445,12 @@
      "fed": "IND",
      "rating": 2231,
      "fideId": 35061887,
-     "pts": 2.5,
-     "games": 4,
+     "pts": 3,
+     "games": 5,
      "w": 2,
-     "d": 1,
+     "d": 2,
      "l": 1,
-     "rank": 63
+     "rank": 36
     },
     {
      "name": "Sahithi Varshini M",
@@ -1462,7 +1463,7 @@
      "w": 2,
      "d": 1,
      "l": 2,
-     "rank": 63
+     "rank": 66
     },
     {
      "name": "Kalyani Sirin",
@@ -1475,7 +1476,7 @@
      "w": 2,
      "d": 1,
      "l": 2,
-     "rank": 63
+     "rank": 66
     }
    ],
    "race": {
@@ -1616,8 +1617,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 82,
-    "of": 372
+    "games": 84,
+    "of": 376
    },
    "recap": {
     "day": "2026-12-29",
@@ -1690,7 +1691,7 @@
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-5/CdcIjFMx/LSWPX7MS",
       "facts": [
        "Muzychuk's big mistake: 30.Rcc7",
-       "Muzychuk had 9 s left at the end"
+       "Muzychuk had 11 s left at the end"
       ]
      }
     ]
@@ -1698,5 +1699,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T13:16:25.439Z"
+ "updated": "2026-12-29T13:25:25.145Z"
 }
