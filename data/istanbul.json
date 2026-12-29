@@ -762,8 +762,8 @@
    "label": "Blitz · Open",
    "rounds": 19,
    "complete": 1,
-   "inPlay": null,
-   "players": 232,
+   "inPlay": 2,
+   "players": 233,
    "top": [
     {
      "name": "Carlsen, Magnus",
@@ -1069,8 +1069,8 @@
       "fed": "USA"
      }
     ],
-    "inRaceCount": 232,
-    "inTop4": 232
+    "inRaceCount": 233,
+    "inTop4": 233
    },
    "day": "2026-12-29",
    "upset": {
@@ -1179,7 +1179,7 @@
    "label": "Blitz · Women",
    "rounds": 15,
    "complete": 1,
-   "inPlay": null,
+   "inPlay": 2,
    "players": 152,
    "top": [
     {
@@ -1583,5 +1583,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T11:25:21.996Z"
+ "updated": "2026-12-29T11:31:27.149Z"
 }
