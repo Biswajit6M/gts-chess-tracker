@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 9,
-   "inPlay": 10,
+   "complete": 10,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -772,10 +772,10 @@
      "rating": 2712,
      "fideId": 2093596,
      "pts": 8.5,
-     "games": 9,
+     "games": 10,
      "w": 8,
      "d": 1,
-     "l": 0,
+     "l": 1,
      "rank": 1
     },
     {
@@ -790,6 +790,19 @@
      "d": 1,
      "l": 1,
      "rank": 1
+    },
+    {
+     "name": "Yu, Yangyi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2722,
+     "fideId": 8603820,
+     "pts": 8,
+     "games": 10,
+     "w": 7,
+     "d": 2,
+     "l": 1,
+     "rank": 3
     },
     {
      "name": "Sarana, Alexey",
@@ -815,7 +828,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Erigaisi, Arjun",
@@ -828,7 +841,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Duda, Jan-Krzysztof",
@@ -841,7 +854,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Xiong, Jeffery",
@@ -854,7 +867,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Praggnanandhaa, R",
@@ -867,7 +880,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Ivanchuk, Vasyl",
@@ -880,20 +893,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
-    },
-    {
-     "name": "Tsydypov, Zhamsaran",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2591,
-     "fideId": 4108566,
-     "pts": 7.5,
-     "games": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "rank": 4
+     "rank": 5
     }
    ],
    "indians": [
@@ -908,7 +908,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Praggnanandhaa, R",
@@ -921,7 +921,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "Aronyak Ghosh",
@@ -934,7 +934,7 @@
      "w": 5,
      "d": 4,
      "l": 1,
-     "rank": 11
+     "rank": 12
     },
     {
      "name": "Nihal, Sarin",
@@ -947,7 +947,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 20
+     "rank": 23
     },
     {
      "name": "Pranesh M",
@@ -960,7 +960,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 20
+     "rank": 23
     },
     {
      "name": "Pranav, V",
@@ -973,7 +973,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 20
+     "rank": 23
     },
     {
      "name": "Aravindh, Chithambaram VR.",
@@ -986,7 +986,7 @@
      "w": 5,
      "d": 3,
      "l": 2,
-     "rank": 20
+     "rank": 23
     },
     {
      "name": "Mitrabha, Guha",
@@ -999,13 +999,13 @@
      "w": 6,
      "d": 0,
      "l": 4,
-     "rank": 40
+     "rank": 48
     }
    ],
    "race": {
-    "left": 10,
+    "left": 9,
     "lead": 8.5,
-    "fourth": 7.5,
+    "fourth": 8,
     "leaders": 2,
     "inRace": [
      {
@@ -1017,6 +1017,11 @@
       "name": "Jobava, Baadur",
       "pts": 8.5,
       "fed": "GEO"
+     },
+     {
+      "name": "Yu, Yangyi",
+      "pts": 8,
+      "fed": "CHN"
      },
      {
       "name": "Sarana, Alexey",
@@ -1060,11 +1065,6 @@
      },
      {
       "name": "Dubov, Daniil",
-      "pts": 7,
-      "fed": "RUS"
-     },
-     {
-      "name": "Nepomniachtchi, Ian",
       "pts": 7,
       "fed": "RUS"
      }
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 254,
-    "of": 1140
+    "games": 257,
+    "of": 1160
    },
    "recap": {
     "day": "2026-12-29",
@@ -1312,8 +1312,8 @@
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 9,
-   "inPlay": 10,
+   "complete": 10,
+   "inPlay": null,
    "players": 152,
    "top": [
     {
@@ -1395,6 +1395,19 @@
      "rank": 4
     },
     {
+     "name": "Zhu, Jiner",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2408,
+     "fideId": 8608059,
+     "pts": 7.5,
+     "games": 10,
+     "w": 6,
+     "d": 3,
+     "l": 1,
+     "rank": 4
+    },
+    {
      "name": "Koneru, Humpy",
      "title": "GM",
      "fed": "IND",
@@ -1432,19 +1445,6 @@
      "d": 1,
      "l": 2,
      "rank": 4
-    },
-    {
-     "name": "Muzychuk, Anna",
-     "title": "GM",
-     "fed": "UKR",
-     "rating": 2440,
-     "fideId": 14111330,
-     "pts": 7,
-     "games": 10,
-     "w": 7,
-     "d": 0,
-     "l": 3,
-     "rank": 10
     }
    ],
    "indians": [
@@ -1485,7 +1485,7 @@
      "w": 5,
      "d": 4,
      "l": 1,
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "Vantika, Agrawal",
@@ -1498,7 +1498,7 @@
      "w": 7,
      "d": 0,
      "l": 3,
-     "rank": 10
+     "rank": 11
     },
     {
      "name": "Charvi A",
@@ -1524,7 +1524,7 @@
      "w": 4,
      "d": 2,
      "l": 4,
-     "rank": 63
+     "rank": 66
     },
     {
      "name": "Rakshitta Ravi",
@@ -1537,7 +1537,7 @@
      "w": 5,
      "d": 0,
      "l": 5,
-     "rank": 63
+     "rank": 66
     },
     {
      "name": "Kalyani Sirin",
@@ -1550,11 +1550,11 @@
      "w": 4,
      "d": 2,
      "l": 4,
-     "rank": 63
+     "rank": 66
     }
    ],
    "race": {
-    "left": 6,
+    "left": 5,
     "lead": 9,
     "fourth": 7.5,
     "leaders": 1,
@@ -1590,6 +1590,11 @@
       "fed": "FID"
      },
      {
+      "name": "Zhu, Jiner",
+      "pts": 7.5,
+      "fed": "CHN"
+     },
+     {
       "name": "Koneru, Humpy",
       "pts": 7.5,
       "fed": "IND"
@@ -1613,15 +1618,10 @@
       "name": "Kosteniuk, Alexandra",
       "pts": 7,
       "fed": "SUI"
-     },
-     {
-      "name": "Tsolakidou, Stavroula",
-      "pts": 7,
-      "fed": "GRE"
      }
     ],
-    "inRaceCount": 143,
-    "inTop4": 151
+    "inRaceCount": 124,
+    "inTop4": 146
    },
    "day": "2026-12-29",
    "upset": {
@@ -1692,7 +1692,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 173,
-    "of": 756
+    "of": 760
    },
    "recap": {
     "day": "2026-12-29",
@@ -1833,6 +1833,7 @@
       "opening": "Ruy Lopez",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-10/JGUxrNtu/ISwn2KK1",
       "facts": [
+       "Turning point: 77...Rf2",
        "Song had 11 s left at the end"
       ]
      }
@@ -1841,5 +1842,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T15:45:40.572Z"
+ "updated": "2026-12-29T15:52:55.905Z"
 }
