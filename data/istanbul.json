@@ -1496,7 +1496,7 @@
      "w": 4,
      "d": 2,
      "l": 3,
-     "rank": 46
+     "rank": 48
     },
     {
      "name": "Savitha Shri B",
@@ -1509,7 +1509,7 @@
      "w": 4,
      "d": 2,
      "l": 3,
-     "rank": 46
+     "rank": 48
     },
     {
      "name": "Kalyani Sirin",
@@ -1518,11 +1518,11 @@
      "rating": 2051,
      "fideId": 33323500,
      "pts": 5,
-     "games": 9,
+     "games": 10,
      "w": 4,
      "d": 2,
-     "l": 3,
-     "rank": 46
+     "l": 4,
+     "rank": 48
     },
     {
      "name": "Rakshitta Ravi",
@@ -1676,8 +1676,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 151,
-    "of": 684
+    "games": 153,
+    "of": 686
    },
    "recap": {
     "day": "2026-12-29",
@@ -1812,5 +1812,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T15:30:54.595Z"
+ "updated": "2026-12-29T15:38:58.613Z"
 }
