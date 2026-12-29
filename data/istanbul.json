@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 5,
-   "inPlay": 6,
+   "complete": 6,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -1003,7 +1003,7 @@
     }
    ],
    "race": {
-    "left": 14,
+    "left": 13,
     "lead": 5.5,
     "fourth": 5.5,
     "leaders": 4,
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 155,
-    "of": 695
+    "games": 156,
+    "of": 696
    },
    "recap": {
     "day": "2026-12-29",
@@ -1254,7 +1254,7 @@
    "label": "Blitz · Women",
    "rounds": 15,
    "complete": 6,
-   "inPlay": null,
+   "inPlay": 7,
    "players": 152,
    "top": [
     {
@@ -1729,5 +1729,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T13:50:39.420Z"
+ "updated": "2026-12-29T13:55:35.308Z"
 }
