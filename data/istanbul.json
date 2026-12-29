@@ -805,6 +805,19 @@
      "rank": 1
     },
     {
+     "name": "Dubov, Daniil",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2779,
+     "fideId": 24126055,
+     "pts": 1,
+     "games": 1,
+     "w": 1,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Aronian, Levon",
      "title": "GM",
      "fed": "USA",
@@ -881,19 +894,6 @@
      "d": 0,
      "l": 0,
      "rank": 1
-    },
-    {
-     "name": "Niemann, Hans Moke",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2712,
-     "fideId": 2093596,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 1
     }
    ],
    "indians": [
@@ -950,6 +950,19 @@
      "rank": 1
     },
     {
+     "name": "Pranesh M",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2589,
+     "fideId": 35028600,
+     "pts": 1,
+     "games": 1,
+     "w": 1,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Pranav, V",
      "title": "GM",
      "fed": "IND",
@@ -987,26 +1000,13 @@
      "d": 0,
      "l": 0,
      "rank": 1
-    },
-    {
-     "name": "Goutham Krishna H",
-     "title": "IM",
-     "fed": "IND",
-     "rating": 2545,
-     "fideId": 25983504,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 1
     }
    ],
    "race": {
     "left": 19,
     "lead": 1,
     "fourth": 1,
-    "leaders": 86,
+    "leaders": 94,
     "inRace": [],
     "inRaceCount": 0,
     "inTop4": 0
@@ -1089,8 +1089,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 23,
-    "of": 104
+    "games": 25,
+    "of": 115
    },
    "recap": {
     "day": "2026-12-29",
@@ -1174,6 +1174,19 @@
      "rank": 1
     },
     {
+     "name": "Garifullina, Leya",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2416,
+     "fideId": 34127035,
+     "pts": 1,
+     "games": 1,
+     "w": 1,
+     "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Salimova, Nurgyul",
      "title": "IM",
      "fed": "BUL",
@@ -1231,19 +1244,6 @@
      "fed": "NED",
      "rating": 2403,
      "fideId": 1058401,
-     "pts": 1,
-     "games": 1,
-     "w": 1,
-     "d": 0,
-     "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Assaubayeva, Bibisara",
-     "title": "GM",
-     "fed": "KAZ",
-     "rating": 2398,
-     "fideId": 13708694,
      "pts": 1,
      "games": 1,
      "w": 1,
@@ -1329,7 +1329,7 @@
      "w": 0,
      "d": 1,
      "l": 0,
-     "rank": 61
+     "rank": 65
     },
     {
      "name": "Gomes, Mary Ann",
@@ -1342,7 +1342,7 @@
      "w": 0,
      "d": 1,
      "l": 0,
-     "rank": 61
+     "rank": 65
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -1355,14 +1355,14 @@
      "w": 0,
      "d": 0,
      "l": 1,
-     "rank": 81
+     "rank": 87
     }
    ],
    "race": {
     "left": 15,
     "lead": 1,
     "fourth": 1,
-    "leaders": 60,
+    "leaders": 64,
     "inRace": [],
     "inRaceCount": 0,
     "inTop4": 0
@@ -1435,8 +1435,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 13,
-    "of": 70
+    "games": 14,
+    "of": 75
    },
    "recap": {
     "day": "2026-12-29",
@@ -1461,5 +1461,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T11:14:48.558Z"
+ "updated": "2026-12-29T11:20:14.873Z"
 }
