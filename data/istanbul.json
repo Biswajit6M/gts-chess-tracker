@@ -762,7 +762,7 @@
    "label": "Blitz · Open",
    "rounds": 19,
    "complete": 8,
-   "inPlay": null,
+   "inPlay": 9,
    "players": 233,
    "top": [
     {
@@ -1283,7 +1283,7 @@
    "label": "Blitz · Women",
    "rounds": 15,
    "complete": 8,
-   "inPlay": null,
+   "inPlay": 9,
    "players": 152,
    "top": [
     {
@@ -1785,5 +1785,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T14:53:18.441Z"
+ "updated": "2026-12-29T15:02:25.059Z"
 }
