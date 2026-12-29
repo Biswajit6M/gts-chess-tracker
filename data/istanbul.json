@@ -766,6 +766,19 @@
    "players": 233,
    "top": [
     {
+     "name": "Dubov, Daniil",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2779,
+     "fideId": 24126055,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Yu, Yangyi",
      "title": "GM",
      "fed": "CHN",
@@ -801,6 +814,19 @@
      "games": 4,
      "w": 4,
      "d": 0,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Lu, Shanglei",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2693,
+     "fideId": 8603332,
+     "pts": 4,
+     "games": 5,
+     "w": 3,
+     "d": 2,
      "l": 0,
      "rank": 1
     },
@@ -844,19 +870,6 @@
      "rank": 1
     },
     {
-     "name": "Dubov, Daniil",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2779,
-     "fideId": 24126055,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 7
-    },
-    {
      "name": "Aronian, Levon",
      "title": "GM",
      "fed": "USA",
@@ -867,7 +880,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 7
+     "rank": 9
     },
     {
      "name": "Artemiev, Vladislav",
@@ -880,20 +893,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 7
-    },
-    {
-     "name": "Lu, Shanglei",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2693,
-     "fideId": 8603332,
-     "pts": 3.5,
-     "games": 4,
-     "w": 3,
-     "d": 1,
-     "l": 0,
-     "rank": 7
+     "rank": 9
     }
    ],
    "indians": [
@@ -921,7 +921,7 @@
      "w": 3,
      "d": 1,
      "l": 0,
-     "rank": 7
+     "rank": 9
     },
     {
      "name": "Erigaisi, Arjun",
@@ -934,7 +934,7 @@
      "w": 3,
      "d": 0,
      "l": 1,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Nihal, Sarin",
@@ -947,7 +947,20 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
+    },
+    {
+     "name": "Bharath Subramaniyam H",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2546,
+     "fideId": 46634827,
+     "pts": 3,
+     "games": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "rank": 16
     },
     {
      "name": "Goutham Krishna H",
@@ -960,7 +973,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Aronyak Ghosh",
@@ -973,7 +986,7 @@
      "w": 2,
      "d": 2,
      "l": 0,
-     "rank": 14
+     "rank": 16
     },
     {
      "name": "Sadhwani, Raunak",
@@ -986,28 +999,20 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 50
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2589,
-     "fideId": 35028600,
-     "pts": 2.5,
-     "games": 4,
-     "w": 2,
-     "d": 1,
-     "l": 1,
-     "rank": 50
+     "rank": 53
     }
    ],
    "race": {
     "left": 15,
     "lead": 4,
     "fourth": 4,
-    "leaders": 6,
+    "leaders": 8,
     "inRace": [
+     {
+      "name": "Dubov, Daniil",
+      "pts": 4,
+      "fed": "RUS"
+     },
      {
       "name": "Yu, Yangyi",
       "pts": 4,
@@ -1022,6 +1027,11 @@
       "name": "Niemann, Hans Moke",
       "pts": 4,
       "fed": "USA"
+     },
+     {
+      "name": "Lu, Shanglei",
+      "pts": 4,
+      "fed": "CHN"
      },
      {
       "name": "Praggnanandhaa, R",
@@ -1039,11 +1049,6 @@
       "fed": "GEO"
      },
      {
-      "name": "Dubov, Daniil",
-      "pts": 3.5,
-      "fed": "RUS"
-     },
-     {
       "name": "Aronian, Levon",
       "pts": 3.5,
       "fed": "USA"
@@ -1054,19 +1059,14 @@
       "fed": "RUS"
      },
      {
-      "name": "Lu, Shanglei",
+      "name": "Deac, Bogdan-Daniel",
       "pts": 3.5,
-      "fed": "CHN"
+      "fed": "ROU"
      },
      {
       "name": "Matlakov, Maxim",
       "pts": 3.5,
       "fed": "RUS"
-     },
-     {
-      "name": "Aravindh, Chithambaram VR.",
-      "pts": 3.5,
-      "fed": "IND"
      }
     ],
     "inRaceCount": 233,
@@ -1150,8 +1150,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 96,
-    "of": 464
+    "games": 99,
+    "of": 469
    },
    "recap": {
     "day": "2026-12-29",
@@ -1228,6 +1228,32 @@
    "players": 152,
    "top": [
     {
+     "name": "Omonova, Umida",
+     "title": "WGM",
+     "fed": "UZB",
+     "rating": 2382,
+     "fideId": 14210363,
+     "pts": 4.5,
+     "games": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
+     "name": "Maltsevskaya, Aleksandra",
+     "title": "IM",
+     "fed": "POL",
+     "rating": 2356,
+     "fideId": 24174041,
+     "pts": 4.5,
+     "games": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "rank": 1
+    },
+    {
      "name": "Song, Yuxin",
      "title": "IM",
      "fed": "CHN",
@@ -1238,20 +1264,7 @@
      "w": 4,
      "d": 0,
      "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Omonova, Umida",
-     "title": "WGM",
-     "fed": "UZB",
-     "rating": 2382,
-     "fideId": 14210363,
-     "pts": 4,
-     "games": 4,
-     "w": 4,
-     "d": 0,
-     "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Muzychuk, Mariya",
@@ -1264,20 +1277,7 @@
      "w": 4,
      "d": 0,
      "l": 0,
-     "rank": 1
-    },
-    {
-     "name": "Maltsevskaya, Aleksandra",
-     "title": "IM",
-     "fed": "POL",
-     "rating": 2356,
-     "fideId": 24174041,
-     "pts": 4,
-     "games": 4,
-     "w": 4,
-     "d": 0,
-     "l": 0,
-     "rank": 1
+     "rank": 3
     },
     {
      "name": "Tan, Zhongyi",
@@ -1422,7 +1422,7 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 37
+     "rank": 38
     },
     {
      "name": "Sahithi Varshini M",
@@ -1435,7 +1435,7 @@
      "w": 2,
      "d": 1,
      "l": 1,
-     "rank": 37
+     "rank": 38
     },
     {
      "name": "Charvi A",
@@ -1448,7 +1448,7 @@
      "w": 2,
      "d": 0,
      "l": 2,
-     "rank": 61
+     "rank": 62
     },
     {
      "name": "Rakshitta Ravi",
@@ -1461,34 +1461,34 @@
      "w": 2,
      "d": 0,
      "l": 2,
-     "rank": 61
+     "rank": 62
     }
    ],
    "race": {
     "left": 11,
-    "lead": 4,
+    "lead": 4.5,
     "fourth": 4,
-    "leaders": 4,
+    "leaders": 2,
     "inRace": [
+     {
+      "name": "Omonova, Umida",
+      "pts": 4.5,
+      "fed": "UZB"
+     },
+     {
+      "name": "Maltsevskaya, Aleksandra",
+      "pts": 4.5,
+      "fed": "POL"
+     },
      {
       "name": "Song, Yuxin",
       "pts": 4,
       "fed": "CHN"
      },
      {
-      "name": "Omonova, Umida",
-      "pts": 4,
-      "fed": "UZB"
-     },
-     {
       "name": "Muzychuk, Mariya",
       "pts": 4,
       "fed": "UKR"
-     },
-     {
-      "name": "Maltsevskaya, Aleksandra",
-      "pts": 4,
-      "fed": "POL"
      },
      {
       "name": "Tan, Zhongyi",
@@ -1602,8 +1602,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 63,
-    "of": 304
+    "games": 65,
+    "of": 309
    },
    "recap": {
     "day": "2026-12-29",
@@ -1669,5 +1669,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-29T13:04:22.540Z"
+ "updated": "2026-12-29T13:11:30.702Z"
 }
