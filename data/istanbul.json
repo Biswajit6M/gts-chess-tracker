@@ -1662,14 +1662,14 @@
      "stage": "Final",
      "a": "Sivanandan, Bodhana",
      "b": "Zhu, Jiner",
-     "pa": 0.5,
-     "pb": 1.5,
-     "games": 2,
+     "pa": 1,
+     "pb": 2,
+     "games": 3,
      "live": true,
      "first": 20
     }
    ]
   }
  },
- "updated": "2026-12-30T17:12:34.977Z"
+ "updated": "2026-12-30T17:17:57.662Z"
 }
