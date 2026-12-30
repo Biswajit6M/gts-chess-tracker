@@ -761,8 +761,8 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 13,
-   "inPlay": 14,
+   "complete": 14,
+   "inPlay": null,
    "players": 233,
    "top": [
     {
@@ -1003,7 +1003,7 @@
     }
    ],
    "race": {
-    "left": 6,
+    "left": 5,
     "lead": 11.5,
     "fourth": 10,
     "leaders": 1,
@@ -1069,8 +1069,8 @@
       "fed": "UZB"
      }
     ],
-    "inRaceCount": 195,
-    "inTop4": 226
+    "inRaceCount": 159,
+    "inTop4": 214
    },
    "day": "2026-12-30",
    "upset": {
@@ -1156,7 +1156,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 21,
-    "of": 114
+    "of": 115
    },
    "recap": {
     "day": "2026-12-30",
@@ -1611,5 +1611,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-30T11:21:04.213Z"
+ "updated": "2026-12-30T11:25:45.309Z"
 }
