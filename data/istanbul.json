@@ -771,9 +771,9 @@
      "fed": "USA",
      "rating": 2712,
      "fideId": 2093596,
-     "pts": 10.5,
-     "games": 13,
-     "w": 9,
+     "pts": 11.5,
+     "games": 14,
+     "w": 10,
      "d": 3,
      "l": 1,
      "rank": 1
@@ -784,24 +784,11 @@
      "fed": "USA",
      "rating": 2703,
      "fideId": 2047640,
-     "pts": 10,
-     "games": 13,
+     "pts": 10.5,
+     "games": 14,
      "w": 8,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "rank": 2
-    },
-    {
-     "name": "Gurel, Ediz",
-     "title": "GM",
-     "fed": "TUR",
-     "rating": 2599,
-     "fideId": 44507356,
-     "pts": 10,
-     "games": 13,
-     "w": 10,
-     "d": 0,
-     "l": 3,
      "rank": 2
     },
     {
@@ -810,12 +797,12 @@
      "fed": "NOR",
      "rating": 2867,
      "fideId": 1503014,
-     "pts": 9.5,
-     "games": 13,
+     "pts": 10,
+     "games": 14,
      "w": 8,
-     "d": 3,
+     "d": 4,
      "l": 2,
-     "rank": 4
+     "rank": 3
     },
     {
      "name": "Erigaisi, Arjun",
@@ -823,38 +810,12 @@
      "fed": "IND",
      "rating": 2788,
      "fideId": 35009192,
-     "pts": 9.5,
-     "games": 13,
+     "pts": 10,
+     "games": 14,
      "w": 8,
-     "d": 3,
-     "l": 2,
-     "rank": 4
-    },
-    {
-     "name": "Abdusattorov, Nodirbek",
-     "title": "GM",
-     "fed": "UZB",
-     "rating": 2787,
-     "fideId": 14204118,
-     "pts": 9,
-     "games": 13,
-     "w": 7,
      "d": 4,
      "l": 2,
-     "rank": 6
-    },
-    {
-     "name": "Nepomniachtchi, Ian",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2734,
-     "fideId": 4168119,
-     "pts": 9,
-     "games": 13,
-     "w": 6,
-     "d": 6,
-     "l": 1,
-     "rank": 6
+     "rank": 3
     },
     {
      "name": "Yu, Yangyi",
@@ -862,25 +823,12 @@
      "fed": "CHN",
      "rating": 2722,
      "fideId": 8603820,
-     "pts": 9,
-     "games": 13,
-     "w": 7,
+     "pts": 10,
+     "games": 14,
+     "w": 8,
      "d": 4,
      "l": 2,
-     "rank": 6
-    },
-    {
-     "name": "Nihal, Sarin",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2721,
-     "fideId": 25092340,
-     "pts": 9,
-     "games": 13,
-     "w": 7,
-     "d": 4,
-     "l": 2,
-     "rank": 6
+     "rank": 3
     },
     {
      "name": "Duda, Jan-Krzysztof",
@@ -888,12 +836,64 @@
      "fed": "POL",
      "rating": 2718,
      "fideId": 1170546,
-     "pts": 9,
-     "games": 13,
-     "w": 8,
+     "pts": 10,
+     "games": 14,
+     "w": 9,
      "d": 2,
      "l": 3,
-     "rank": 6
+     "rank": 3
+    },
+    {
+     "name": "Artemiev, Vladislav",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2693,
+     "fideId": 24101605,
+     "pts": 10,
+     "games": 14,
+     "w": 7,
+     "d": 6,
+     "l": 1,
+     "rank": 3
+    },
+    {
+     "name": "Praggnanandhaa, R",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2692,
+     "fideId": 25059530,
+     "pts": 10,
+     "games": 14,
+     "w": 9,
+     "d": 2,
+     "l": 3,
+     "rank": 3
+    },
+    {
+     "name": "Gurel, Ediz",
+     "title": "GM",
+     "fed": "TUR",
+     "rating": 2599,
+     "fideId": 44507356,
+     "pts": 10,
+     "games": 14,
+     "w": 10,
+     "d": 0,
+     "l": 4,
+     "rank": 3
+    },
+    {
+     "name": "Tsydypov, Zhamsaran",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2591,
+     "fideId": 4108566,
+     "pts": 10,
+     "games": 14,
+     "w": 8,
+     "d": 4,
+     "l": 2,
+     "rank": 3
     }
    ],
    "indians": [
@@ -903,25 +903,12 @@
      "fed": "IND",
      "rating": 2788,
      "fideId": 35009192,
-     "pts": 9.5,
-     "games": 13,
+     "pts": 10,
+     "games": 14,
      "w": 8,
-     "d": 3,
-     "l": 2,
-     "rank": 4
-    },
-    {
-     "name": "Nihal, Sarin",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2721,
-     "fideId": 25092340,
-     "pts": 9,
-     "games": 13,
-     "w": 7,
      "d": 4,
      "l": 2,
-     "rank": 6
+     "rank": 3
     },
     {
      "name": "Praggnanandhaa, R",
@@ -929,12 +916,51 @@
      "fed": "IND",
      "rating": 2692,
      "fideId": 25059530,
-     "pts": 9,
-     "games": 13,
-     "w": 8,
+     "pts": 10,
+     "games": 14,
+     "w": 9,
      "d": 2,
      "l": 3,
-     "rank": 6
+     "rank": 3
+    },
+    {
+     "name": "Nihal, Sarin",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2721,
+     "fideId": 25092340,
+     "pts": 9.5,
+     "games": 14,
+     "w": 7,
+     "d": 5,
+     "l": 2,
+     "rank": 12
+    },
+    {
+     "name": "Sadhwani, Raunak",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2678,
+     "fideId": 35093487,
+     "pts": 9,
+     "games": 14,
+     "w": 8,
+     "d": 2,
+     "l": 4,
+     "rank": 20
+    },
+    {
+     "name": "Pranesh M",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2589,
+     "fideId": 35028600,
+     "pts": 9,
+     "games": 14,
+     "w": 7,
+     "d": 4,
+     "l": 3,
+     "rank": 20
     },
     {
      "name": "Pranav, V",
@@ -943,37 +969,24 @@
      "rating": 2586,
      "fideId": 25060783,
      "pts": 9,
-     "games": 13,
+     "games": 14,
      "w": 7,
-     "d": 4,
-     "l": 2,
-     "rank": 6
-    },
-    {
-     "name": "Sadhwani, Raunak",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2678,
-     "fideId": 35093487,
-     "pts": 8,
-     "games": 13,
-     "w": 7,
-     "d": 2,
-     "l": 4,
-     "rank": 32
-    },
-    {
-     "name": "Pranesh M",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2589,
-     "fideId": 35028600,
-     "pts": 8,
-     "games": 13,
-     "w": 6,
      "d": 4,
      "l": 3,
-     "rank": 32
+     "rank": 20
+    },
+    {
+     "name": "Aronyak Ghosh",
+     "title": "GM",
+     "fed": "IND",
+     "rating": 2501,
+     "fideId": 25072846,
+     "pts": 8.5,
+     "games": 14,
+     "w": 6,
+     "d": 5,
+     "l": 3,
+     "rank": 35
     },
     {
      "name": "Goutham Krishna H",
@@ -986,37 +999,54 @@
      "w": 5,
      "d": 6,
      "l": 3,
-     "rank": 32
-    },
-    {
-     "name": "Aronyak Ghosh",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2501,
-     "fideId": 25072846,
-     "pts": 8,
-     "games": 13,
-     "w": 6,
-     "d": 4,
-     "l": 3,
-     "rank": 32
+     "rank": 59
     }
    ],
    "race": {
     "left": 6,
-    "lead": 10.5,
-    "fourth": 9.5,
+    "lead": 11.5,
+    "fourth": 10,
     "leaders": 1,
     "inRace": [
      {
       "name": "Niemann, Hans Moke",
-      "pts": 10.5,
+      "pts": 11.5,
       "fed": "USA"
      },
      {
       "name": "Xiong, Jeffery",
-      "pts": 10,
+      "pts": 10.5,
       "fed": "USA"
+     },
+     {
+      "name": "Carlsen, Magnus",
+      "pts": 10,
+      "fed": "NOR"
+     },
+     {
+      "name": "Erigaisi, Arjun",
+      "pts": 10,
+      "fed": "IND"
+     },
+     {
+      "name": "Yu, Yangyi",
+      "pts": 10,
+      "fed": "CHN"
+     },
+     {
+      "name": "Duda, Jan-Krzysztof",
+      "pts": 10,
+      "fed": "POL"
+     },
+     {
+      "name": "Artemiev, Vladislav",
+      "pts": 10,
+      "fed": "RUS"
+     },
+     {
+      "name": "Praggnanandhaa, R",
+      "pts": 10,
+      "fed": "IND"
      },
      {
       "name": "Gurel, Ediz",
@@ -1024,113 +1054,136 @@
       "fed": "TUR"
      },
      {
-      "name": "Carlsen, Magnus",
-      "pts": 9.5,
-      "fed": "NOR"
+      "name": "Tsydypov, Zhamsaran",
+      "pts": 10,
+      "fed": "RUS"
      },
      {
-      "name": "Erigaisi, Arjun",
-      "pts": 9.5,
-      "fed": "IND"
+      "name": "Movahed, Sina",
+      "pts": 10,
+      "fed": "IRI"
      },
      {
       "name": "Abdusattorov, Nodirbek",
-      "pts": 9,
+      "pts": 9.5,
       "fed": "UZB"
-     },
-     {
-      "name": "Nepomniachtchi, Ian",
-      "pts": 9,
-      "fed": "RUS"
-     },
-     {
-      "name": "Yu, Yangyi",
-      "pts": 9,
-      "fed": "CHN"
-     },
-     {
-      "name": "Nihal, Sarin",
-      "pts": 9,
-      "fed": "IND"
-     },
-     {
-      "name": "Duda, Jan-Krzysztof",
-      "pts": 9,
-      "fed": "POL"
-     },
-     {
-      "name": "Artemiev, Vladislav",
-      "pts": 9,
-      "fed": "RUS"
-     },
-     {
-      "name": "Lu, Shanglei",
-      "pts": 9,
-      "fed": "CHN"
      }
     ],
-    "inRaceCount": 216,
-    "inTop4": 228
+    "inRaceCount": 195,
+    "inTop4": 226
    },
    "day": "2026-12-30",
    "upset": {
     "round": 14,
-    "white": "Volokitin, Andrei",
-    "black": "Bellahcene, Bilel",
-    "whiteElo": 2478,
-    "blackElo": 2558,
+    "white": "Markov, Mikhail",
+    "black": "Zverev, Lev",
+    "whiteElo": 2285,
+    "blackElo": 2516,
     "result": "1-0",
-    "gap": 80,
-    "opening": "Sicilian Defense",
-    "eco": "B30",
-    "moves": 22,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-31/round-14/aZn1jBuJ/kFmQMNS8",
+    "gap": 231,
+    "opening": "English Opening",
+    "eco": "A15",
+    "moves": 60,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-31/round-14/aZn1jBuJ/Y9P52YPz",
     "clock": [
      [
       1,
-      183,
-      184
+      182,
+      182
      ],
      [
       5,
-      177,
-      180
+      161,
+      178
      ],
      [
       10,
-      157,
-      122
+      146,
+      166
      ],
      [
       15,
-      52,
-      121
+      110,
+      160
      ],
      [
       20,
-      24,
-      78
+      89,
+      123
      ],
      [
-      22,
-      24,
+      25,
+      62,
+      69
+     ],
+     [
+      30,
+      47,
+      46
+     ],
+     [
+      35,
+      20,
+      26
+     ],
+     [
+      40,
+      11,
+      20
+     ],
+     [
+      45,
+      11,
+      8
+     ],
+     [
+      50,
+      13,
+      6
+     ],
+     [
+      55,
+      16,
+      5
+     ],
+     [
+      60,
+      17,
       null
      ]
     ]
    },
    "opening": {
-    "name": "Alekhine Defense",
-    "games": 1,
-    "of": 5
+    "name": "Sicilian Defense",
+    "games": 21,
+    "of": 114
    },
-   "recap": null,
+   "recap": {
+    "day": "2026-12-30",
+    "games": [
+     {
+      "round": 14,
+      "white": "Xiong, Jeffery",
+      "black": "Carlsen, Magnus",
+      "whiteElo": 2703,
+      "blackElo": 2867,
+      "result": "1/2-1/2",
+      "moves": 39,
+      "opening": "Queen's Gambit Declined",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-14/YiFS46J5/lBQe4ABJ",
+      "facts": [
+       "Carlsen's big mistake: 30...Rb8"
+      ]
+     }
+    ]
+   },
    "knockout": []
   },
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 10,
-   "inPlay": 11,
+   "complete": 11,
+   "inPlay": null,
    "players": 152,
    "top": [
     {
@@ -1147,6 +1200,32 @@
      "rank": 1
     },
     {
+     "name": "Lu, Miaoyi",
+     "title": "IM",
+     "fed": "CHN",
+     "rating": 2197,
+     "fideId": 8618020,
+     "pts": 9,
+     "games": 11,
+     "w": 8,
+     "d": 2,
+     "l": 1,
+     "rank": 1
+    },
+    {
+     "name": "Tan, Zhongyi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2424,
+     "fideId": 8603642,
+     "pts": 8.5,
+     "games": 11,
+     "w": 7,
+     "d": 3,
+     "l": 1,
+     "rank": 3
+    },
+    {
      "name": "Garifullina, Leya",
      "title": "IM",
      "fed": "FID",
@@ -1157,7 +1236,20 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 3
+    },
+    {
+     "name": "Zhu, Jiner",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2408,
+     "fideId": 8608059,
+     "pts": 8.5,
+     "games": 11,
+     "w": 7,
+     "d": 3,
+     "l": 1,
+     "rank": 3
     },
     {
      "name": "Omonova, Umida",
@@ -1170,7 +1262,7 @@
      "w": 8,
      "d": 1,
      "l": 2,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Sivanandan, Bodhana",
@@ -1179,89 +1271,50 @@
      "rating": 2343,
      "fideId": 497592,
      "pts": 8.5,
-     "games": 10,
+     "games": 11,
      "w": 7,
      "d": 3,
-     "l": 0,
-     "rank": 2
+     "l": 1,
+     "rank": 3
     },
     {
-     "name": "Lu, Miaoyi",
-     "title": "IM",
-     "fed": "CHN",
-     "rating": 2197,
-     "fideId": 8618020,
+     "name": "Muzychuk, Anna",
+     "title": "GM",
+     "fed": "UKR",
+     "rating": 2440,
+     "fideId": 14111330,
      "pts": 8,
-     "games": 10,
+     "games": 11,
+     "w": 8,
+     "d": 0,
+     "l": 3,
+     "rank": 8
+    },
+    {
+     "name": "Kosteniuk, Alexandra",
+     "title": "GM",
+     "fed": "SUI",
+     "rating": 2422,
+     "fideId": 4128125,
+     "pts": 8,
+     "games": 11,
      "w": 7,
      "d": 2,
-     "l": 1,
-     "rank": 5
-    },
-    {
-     "name": "Goryachkina, Aleksandra",
-     "title": "GM",
-     "fed": "FID",
-     "rating": 2469,
-     "fideId": 4147103,
-     "pts": 7.5,
-     "games": 11,
-     "w": 6,
-     "d": 3,
      "l": 2,
-     "rank": 6
+     "rank": 8
     },
     {
-     "name": "Lei, Tingjie",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2430,
-     "fideId": 8605114,
-     "pts": 7.5,
-     "games": 11,
-     "w": 6,
-     "d": 3,
-     "l": 2,
-     "rank": 6
-    },
-    {
-     "name": "Lagno, Kateryna",
-     "title": "GM",
-     "fed": "RUS",
-     "rating": 2429,
-     "fideId": 14109336,
-     "pts": 7.5,
+     "name": "Tsolakidou, Stavroula",
+     "title": "IM",
+     "fed": "GRE",
+     "rating": 2421,
+     "fideId": 4264312,
+     "pts": 8,
      "games": 11,
      "w": 7,
-     "d": 1,
-     "l": 3,
-     "rank": 6
-    },
-    {
-     "name": "Tan, Zhongyi",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2424,
-     "fideId": 8603642,
-     "pts": 7.5,
-     "games": 10,
-     "w": 6,
-     "d": 3,
-     "l": 1,
-     "rank": 6
-    },
-    {
-     "name": "Zhu, Jiner",
-     "title": "GM",
-     "fed": "CHN",
-     "rating": 2408,
-     "fideId": 8608059,
-     "pts": 7.5,
-     "games": 10,
-     "w": 6,
-     "d": 3,
-     "l": 1,
-     "rank": 6
+     "d": 2,
+     "l": 2,
+     "rank": 8
     }
    ],
    "indians": [
@@ -1272,11 +1325,11 @@
      "rating": 2386,
      "fideId": 5008123,
      "pts": 7.5,
-     "games": 10,
+     "games": 11,
      "w": 7,
      "d": 1,
-     "l": 2,
-     "rank": 6
+     "l": 3,
+     "rank": 11
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -1285,11 +1338,11 @@
      "rating": 2359,
      "fideId": 5091756,
      "pts": 7.5,
-     "games": 10,
+     "games": 11,
      "w": 7,
      "d": 1,
-     "l": 2,
-     "rank": 6
+     "l": 3,
+     "rank": 11
     },
     {
      "name": "Dronavalli, Harika",
@@ -1298,11 +1351,24 @@
      "rating": 2355,
      "fideId": 5015197,
      "pts": 7,
-     "games": 10,
+     "games": 11,
      "w": 5,
      "d": 4,
-     "l": 1,
-     "rank": 14
+     "l": 2,
+     "rank": 19
+    },
+    {
+     "name": "Charvi A",
+     "title": "FM",
+     "fed": "IND",
+     "rating": 2333,
+     "fideId": 25165518,
+     "pts": 7,
+     "games": 11,
+     "w": 6,
+     "d": 2,
+     "l": 3,
+     "rank": 19
     },
     {
      "name": "Vantika, Agrawal",
@@ -1311,24 +1377,24 @@
      "rating": 2330,
      "fideId": 25050389,
      "pts": 7,
-     "games": 10,
+     "games": 11,
      "w": 7,
      "d": 0,
-     "l": 3,
-     "rank": 14
+     "l": 4,
+     "rank": 19
     },
     {
-     "name": "Charvi A",
-     "title": "FM",
+     "name": "Savitha Shri B",
+     "title": "IM",
      "fed": "IND",
-     "rating": 2333,
-     "fideId": 25165518,
+     "rating": 2231,
+     "fideId": 35061887,
      "pts": 6,
-     "games": 10,
+     "games": 11,
      "w": 5,
      "d": 2,
-     "l": 3,
-     "rank": 36
+     "l": 4,
+     "rank": 48
     },
     {
      "name": "Rakshitta Ravi",
@@ -1341,20 +1407,7 @@
      "w": 6,
      "d": 0,
      "l": 5,
-     "rank": 36
-    },
-    {
-     "name": "Savitha Shri B",
-     "title": "IM",
-     "fed": "IND",
-     "rating": 2231,
-     "fideId": 35061887,
-     "pts": 5,
-     "games": 10,
-     "w": 4,
-     "d": 2,
-     "l": 4,
-     "rank": 74
+     "rank": 48
     },
     {
      "name": "Kalyani Sirin",
@@ -1363,18 +1416,18 @@
      "rating": 2051,
      "fideId": 33323500,
      "pts": 5,
-     "games": 10,
+     "games": 11,
      "w": 4,
      "d": 2,
-     "l": 4,
-     "rank": 74
+     "l": 5,
+     "rank": 86
     }
    ],
    "race": {
-    "left": 5,
+    "left": 4,
     "lead": 9,
     "fourth": 8.5,
-    "leaders": 1,
+    "leaders": 2,
     "inRace": [
      {
       "name": "Song, Yuxin",
@@ -1382,9 +1435,24 @@
       "fed": "CHN"
      },
      {
+      "name": "Lu, Miaoyi",
+      "pts": 9,
+      "fed": "CHN"
+     },
+     {
+      "name": "Tan, Zhongyi",
+      "pts": 8.5,
+      "fed": "CHN"
+     },
+     {
       "name": "Garifullina, Leya",
       "pts": 8.5,
       "fed": "FID"
+     },
+     {
+      "name": "Zhu, Jiner",
+      "pts": 8.5,
+      "fed": "CHN"
      },
      {
       "name": "Omonova, Umida",
@@ -1397,9 +1465,19 @@
       "fed": "ENG"
      },
      {
-      "name": "Lu, Miaoyi",
+      "name": "Muzychuk, Anna",
       "pts": 8,
-      "fed": "CHN"
+      "fed": "UKR"
+     },
+     {
+      "name": "Kosteniuk, Alexandra",
+      "pts": 8,
+      "fed": "SUI"
+     },
+     {
+      "name": "Tsolakidou, Stavroula",
+      "pts": 8,
+      "fed": "GRE"
      },
      {
       "name": "Goryachkina, Aleksandra",
@@ -1410,96 +1488,106 @@
       "name": "Lei, Tingjie",
       "pts": 7.5,
       "fed": "CHN"
-     },
-     {
-      "name": "Lagno, Kateryna",
-      "pts": 7.5,
-      "fed": "RUS"
-     },
-     {
-      "name": "Tan, Zhongyi",
-      "pts": 7.5,
-      "fed": "CHN"
-     },
-     {
-      "name": "Zhu, Jiner",
-      "pts": 7.5,
-      "fed": "CHN"
-     },
-     {
-      "name": "Koneru, Humpy",
-      "pts": 7.5,
-      "fed": "IND"
-     },
-     {
-      "name": "Vaishali, Rameshbabu",
-      "pts": 7.5,
-      "fed": "IND"
      }
     ],
-    "inRaceCount": 126,
-    "inTop4": 134
+    "inRaceCount": 107,
+    "inTop4": 120
    },
    "day": "2026-12-30",
    "upset": {
     "round": 11,
-    "white": "Pavlidou, Ekaterini",
-    "black": "Nomin-Erdene, Davaademberel",
-    "whiteElo": 2088,
-    "blackElo": 2246,
-    "result": "1-0",
-    "gap": 158,
-    "opening": "Semi-Slav Defense",
-    "eco": "D31",
-    "moves": 33,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-11/W4UutpcF/IdVyreg6",
+    "white": "Narva, Mai",
+    "black": "Yildiz, Elif Zeren",
+    "whiteElo": 2318,
+    "blackElo": 1839,
+    "result": "0-1",
+    "gap": 479,
+    "opening": "Sicilian Defense",
+    "eco": "B51",
+    "moves": 70,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-11/W4UutpcF/bHD6Acm2",
     "clock": [
      [
       1,
-      183,
-      184
+      182,
+      181
      ],
      [
       5,
-      149,
-      189
+      178,
+      143
      ],
      [
       10,
-      121,
-      108
+      75,
+      53
      ],
      [
       15,
-      92,
-      46
+      45,
+      26
      ],
      [
       20,
-      71,
-      9
+      12,
+      10
      ],
      [
       25,
-      55,
-      5
+      8,
+      11
      ],
      [
       30,
-      49,
-      3
+      11,
+      11
      ],
      [
-      33,
-      49,
-      null
+      35,
+      9,
+      10
+     ],
+     [
+      40,
+      8,
+      12
+     ],
+     [
+      45,
+      5,
+      11
+     ],
+     [
+      50,
+      8,
+      7
+     ],
+     [
+      55,
+      7,
+      5
+     ],
+     [
+      60,
+      9,
+      4
+     ],
+     [
+      65,
+      13,
+      8
+     ],
+     [
+      70,
+      7,
+      14
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 4,
-    "of": 27
+    "games": 13,
+    "of": 76
    },
    "recap": {
     "day": "2026-12-30",
@@ -1514,12 +1602,14 @@
       "moves": 57,
       "opening": "Sicilian Defense",
       "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-11/W4UutpcF/CyepeNFa",
-      "facts": []
+      "facts": [
+       "Song's big mistake: 24...Kd8"
+      ]
      }
     ]
    },
    "knockout": []
   }
  },
- "updated": "2026-12-30T11:11:38.527Z"
+ "updated": "2026-12-30T11:21:04.213Z"
 }
