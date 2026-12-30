@@ -1179,7 +1179,7 @@
      "pa": 0.5,
      "pb": 0.5,
      "games": 1,
-     "live": false,
+     "live": true,
      "first": 20
     },
     {
@@ -1189,7 +1189,7 @@
      "pa": 1,
      "pb": 0,
      "games": 1,
-     "live": false,
+     "live": true,
      "first": 20
     }
    ]
@@ -1651,5 +1651,5 @@
    ]
   }
  },
- "updated": "2026-12-30T14:55:01.818Z"
+ "updated": "2026-12-30T15:00:23.218Z"
 }
