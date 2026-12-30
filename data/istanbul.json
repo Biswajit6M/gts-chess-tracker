@@ -762,7 +762,7 @@
    "label": "Blitz · Open",
    "rounds": 19,
    "complete": 13,
-   "inPlay": null,
+   "inPlay": 14,
    "players": 233,
    "top": [
     {
@@ -960,7 +960,7 @@
      "w": 7,
      "d": 2,
      "l": 4,
-     "rank": 31
+     "rank": 32
     },
     {
      "name": "Pranesh M",
@@ -973,7 +973,20 @@
      "w": 6,
      "d": 4,
      "l": 3,
-     "rank": 31
+     "rank": 32
+    },
+    {
+     "name": "Goutham Krishna H",
+     "title": "IM",
+     "fed": "IND",
+     "rating": 2545,
+     "fideId": 25983504,
+     "pts": 8,
+     "games": 14,
+     "w": 5,
+     "d": 6,
+     "l": 3,
+     "rank": 32
     },
     {
      "name": "Aronyak Ghosh",
@@ -986,20 +999,7 @@
      "w": 6,
      "d": 4,
      "l": 3,
-     "rank": 31
-    },
-    {
-     "name": "Ilamparthi A R",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2418,
-     "fideId": 45015775,
-     "pts": 8,
-     "games": 13,
-     "w": 6,
-     "d": 4,
-     "l": 3,
-     "rank": 31
+     "rank": 32
     }
    ],
    "race": {
@@ -1072,19 +1072,19 @@
     "inRaceCount": 216,
     "inTop4": 228
    },
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "upset": {
-    "round": 1,
-    "white": "Cankurt, Arda",
-    "black": "Poltorak, Sebastian",
-    "whiteElo": 1944,
-    "blackElo": 2523,
+    "round": 14,
+    "white": "Volokitin, Andrei",
+    "black": "Bellahcene, Bilel",
+    "whiteElo": 2478,
+    "blackElo": 2558,
     "result": "1-0",
-    "gap": 579,
-    "opening": "Zukertort Opening",
-    "eco": "A04",
-    "moves": 52,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-31/round-1/J5hTt4CV/6w7TCrzV",
+    "gap": 80,
+    "opening": "Sicilian Defense",
+    "eco": "B30",
+    "moves": 22,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-31/round-14/aZn1jBuJ/kFmQMNS8",
     "clock": [
      [
       1,
@@ -1093,267 +1093,44 @@
      ],
      [
       5,
-      187,
-      185
+      177,
+      180
      ],
      [
       10,
-      184,
-      175
+      157,
+      122
      ],
      [
       15,
-      102,
-      144
-     ],
-     [
-      20,
-      61,
-      110
-     ],
-     [
-      25,
-      55,
-      75
-     ],
-     [
-      30,
-      33,
-      47
-     ],
-     [
-      35,
-      20,
-      27
-     ],
-     [
-      40,
-      20,
-      32
-     ],
-     [
-      45,
-      24,
-      32
-     ],
-     [
-      50,
-      27,
-      30
-     ],
-     [
       52,
-      29,
+      121
+     ],
+     [
+      20,
+      24,
+      78
+     ],
+     [
+      22,
+      24,
       null
      ]
     ]
    },
    "opening": {
-    "name": "Sicilian Defense",
-    "games": 329,
-    "of": 1508
+    "name": "Alekhine Defense",
+    "games": 1,
+    "of": 5
    },
-   "recap": {
-    "day": "2026-12-29",
-    "games": [
-     {
-      "round": 1,
-      "white": "Carlsen, Magnus",
-      "black": "Schneider, Ilja",
-      "whiteElo": 2867,
-      "blackElo": 2522,
-      "result": "1-0",
-      "moves": 29,
-      "opening": "Queen's Gambit Accepted",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-1/vHMreyUz/RDN8zN77",
-      "facts": [
-       "Schneider's big mistake: 28...Re8",
-       "Carlsen had 21 s left at the end"
-      ]
-     },
-     {
-      "round": 2,
-      "white": "Shimanov, Aleksandr",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2558,
-      "blackElo": 2867,
-      "result": "0-1",
-      "moves": 60,
-      "opening": "Pirc Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-2/KFNzpmDg/SbMbxtow",
-      "facts": [
-       "Carlsen's big mistake: 58...Rxf4",
-       "Shimanov had 6 s left at the end"
-      ]
-     },
-     {
-      "round": 3,
-      "white": "Carlsen, Magnus",
-      "black": "Pranesh M",
-      "whiteElo": 2867,
-      "blackElo": 2589,
-      "result": "1-0",
-      "moves": 39,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-3/yQmeM0qv/CSdPizhQ",
-      "facts": [
-       "Pranesh M's big mistake: 35...Ne2+",
-       "Carlsen had 28 s left at the end"
-      ]
-     },
-     {
-      "round": 4,
-      "white": "Esipenko, Andrey",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2645,
-      "blackElo": 2867,
-      "result": "1-0",
-      "moves": 66,
-      "opening": "Dutch Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-4/XXIwjCxW/y3ylOfAk",
-      "facts": [
-       "Carlsen's big mistake: 64...Ra1",
-       "Esipenko had 5 s left at the end"
-      ]
-     },
-     {
-      "round": 5,
-      "white": "Carlsen, Magnus",
-      "black": "Muradli, Mahammad",
-      "whiteElo": 2867,
-      "blackElo": 2559,
-      "result": "1-0",
-      "moves": 35,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-5/5eN0Yh82/mt9wBnDz",
-      "facts": [
-       "Turning point: 33...Rxb8",
-       "Muradli had 3 s left at the end"
-      ]
-     },
-     {
-      "round": 6,
-      "white": "Lagarde, Maxime",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2605,
-      "blackElo": 2867,
-      "result": "0-1",
-      "moves": 39,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-6/Hll5OLBD/tj2bxn7N",
-      "facts": [
-       "Lagarde's big mistake: 32.f4",
-       "Lagarde had 4 s left at the end"
-      ]
-     },
-     {
-      "round": 7,
-      "white": "Carlsen, Magnus",
-      "black": "Praggnanandhaa, R",
-      "whiteElo": 2867,
-      "blackElo": 2692,
-      "result": "0-1",
-      "moves": 51,
-      "opening": "Catalan Opening",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-7/bDNumlhe/EgVxk6Ge",
-      "facts": [
-       "Carlsen's big mistake: 28.Qc2",
-       "Praggnanandhaa had 14 s left at the end"
-      ]
-     },
-     {
-      "round": 8,
-      "white": "Amar, Elham",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2584,
-      "blackElo": 2867,
-      "result": "1/2-1/2",
-      "moves": 27,
-      "opening": "Pirc Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-8/dvLnnFvO/aFKLwbSw",
-      "facts": [
-       "Amar's big mistake: 27.Qd2"
-      ]
-     },
-     {
-      "round": 9,
-      "white": "Carlsen, Magnus",
-      "black": "Sargsyan, Shant",
-      "whiteElo": 2867,
-      "blackElo": 2578,
-      "result": "1-0",
-      "moves": 33,
-      "opening": "Ruy Lopez",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-9/bIRIahFC/j5yfTv4d",
-      "facts": [
-       "Turning point: 32...Qf6",
-       "Sargsyan had 3 s left at the end"
-      ]
-     },
-     {
-      "round": 10,
-      "white": "Usov, Aleksandr E.",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2604,
-      "blackElo": 2867,
-      "result": "0-1",
-      "moves": 42,
-      "opening": "Trompowsky Attack",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-10/SDejJZIU/ZSRkrqfv",
-      "facts": [
-       "Turning point: 42.Ke2",
-       "Usov had 4 s left at the end"
-      ]
-     },
-     {
-      "round": 11,
-      "white": "Carlsen, Magnus",
-      "black": "Jobava, Baadur",
-      "whiteElo": 2867,
-      "blackElo": 2610,
-      "result": "1-0",
-      "moves": 29,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-11/GT6OIftN/3avgf6YI",
-      "facts": [
-       "Carlsen had 13 s left at the end"
-      ]
-     },
-     {
-      "round": 12,
-      "white": "Erigaisi, Arjun",
-      "black": "Carlsen, Magnus",
-      "whiteElo": 2788,
-      "blackElo": 2867,
-      "result": "1/2-1/2",
-      "moves": 25,
-      "opening": "Queen's Gambit Declined",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-12/szEbiBoK/GRL0DIym",
-      "facts": []
-     },
-     {
-      "round": 13,
-      "white": "Carlsen, Magnus",
-      "black": "Niemann, Hans Moke",
-      "whiteElo": 2867,
-      "blackElo": 2712,
-      "result": "1/2-1/2",
-      "moves": 65,
-      "opening": "Ruy Lopez",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-open-boards-1-30/round-13/CH3adY7P/9VRmcKVs",
-      "facts": [
-       "Carlsen's big mistake: 29.Re3"
-      ]
-     }
-    ]
-   },
+   "recap": null,
    "knockout": []
   },
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
    "complete": 10,
-   "inPlay": null,
+   "inPlay": 11,
    "players": 152,
    "top": [
     {
@@ -1363,11 +1140,37 @@
      "rating": 2407,
      "fideId": 8614300,
      "pts": 9,
-     "games": 10,
+     "games": 11,
      "w": 8,
      "d": 2,
-     "l": 0,
+     "l": 1,
      "rank": 1
+    },
+    {
+     "name": "Garifullina, Leya",
+     "title": "IM",
+     "fed": "FID",
+     "rating": 2416,
+     "fideId": 34127035,
+     "pts": 8.5,
+     "games": 11,
+     "w": 8,
+     "d": 1,
+     "l": 2,
+     "rank": 2
+    },
+    {
+     "name": "Omonova, Umida",
+     "title": "WGM",
+     "fed": "UZB",
+     "rating": 2382,
+     "fideId": 14210363,
+     "pts": 8.5,
+     "games": 11,
+     "w": 8,
+     "d": 1,
+     "l": 2,
+     "rank": 2
     },
     {
      "name": "Sivanandan, Bodhana",
@@ -1393,7 +1196,20 @@
      "w": 7,
      "d": 2,
      "l": 1,
-     "rank": 3
+     "rank": 5
+    },
+    {
+     "name": "Goryachkina, Aleksandra",
+     "title": "GM",
+     "fed": "FID",
+     "rating": 2469,
+     "fideId": 4147103,
+     "pts": 7.5,
+     "games": 11,
+     "w": 6,
+     "d": 3,
+     "l": 2,
+     "rank": 6
     },
     {
      "name": "Lei, Tingjie",
@@ -1402,11 +1218,24 @@
      "rating": 2430,
      "fideId": 8605114,
      "pts": 7.5,
-     "games": 10,
+     "games": 11,
      "w": 6,
      "d": 3,
-     "l": 1,
-     "rank": 4
+     "l": 2,
+     "rank": 6
+    },
+    {
+     "name": "Lagno, Kateryna",
+     "title": "GM",
+     "fed": "RUS",
+     "rating": 2429,
+     "fideId": 14109336,
+     "pts": 7.5,
+     "games": 11,
+     "w": 7,
+     "d": 1,
+     "l": 3,
+     "rank": 6
     },
     {
      "name": "Tan, Zhongyi",
@@ -1419,20 +1248,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 4
-    },
-    {
-     "name": "Garifullina, Leya",
-     "title": "IM",
-     "fed": "FID",
-     "rating": 2416,
-     "fideId": 34127035,
-     "pts": 7.5,
-     "games": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Zhu, Jiner",
@@ -1445,46 +1261,7 @@
      "w": 6,
      "d": 3,
      "l": 1,
-     "rank": 4
-    },
-    {
-     "name": "Koneru, Humpy",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2386,
-     "fideId": 5008123,
-     "pts": 7.5,
-     "games": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "rank": 4
-    },
-    {
-     "name": "Omonova, Umida",
-     "title": "WGM",
-     "fed": "UZB",
-     "rating": 2382,
-     "fideId": 14210363,
-     "pts": 7.5,
-     "games": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "rank": 4
-    },
-    {
-     "name": "Vaishali, Rameshbabu",
-     "title": "GM",
-     "fed": "IND",
-     "rating": 2359,
-     "fideId": 5091756,
-     "pts": 7.5,
-     "games": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "rank": 4
+     "rank": 6
     }
    ],
    "indians": [
@@ -1499,7 +1276,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Vaishali, Rameshbabu",
@@ -1512,7 +1289,7 @@
      "w": 7,
      "d": 1,
      "l": 2,
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "Dronavalli, Harika",
@@ -1525,7 +1302,7 @@
      "w": 5,
      "d": 4,
      "l": 1,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Vantika, Agrawal",
@@ -1538,7 +1315,7 @@
      "w": 7,
      "d": 0,
      "l": 3,
-     "rank": 11
+     "rank": 14
     },
     {
      "name": "Charvi A",
@@ -1551,7 +1328,20 @@
      "w": 5,
      "d": 2,
      "l": 3,
-     "rank": 30
+     "rank": 36
+    },
+    {
+     "name": "Rakshitta Ravi",
+     "title": "WGM",
+     "fed": "IND",
+     "rating": 2229,
+     "fideId": 25073230,
+     "pts": 6,
+     "games": 11,
+     "w": 6,
+     "d": 0,
+     "l": 5,
+     "rank": 36
     },
     {
      "name": "Savitha Shri B",
@@ -1564,20 +1354,7 @@
      "w": 4,
      "d": 2,
      "l": 4,
-     "rank": 66
-    },
-    {
-     "name": "Rakshitta Ravi",
-     "title": "WGM",
-     "fed": "IND",
-     "rating": 2229,
-     "fideId": 25073230,
-     "pts": 5,
-     "games": 10,
-     "w": 5,
-     "d": 0,
-     "l": 5,
-     "rank": 66
+     "rank": 74
     },
     {
      "name": "Kalyani Sirin",
@@ -1590,19 +1367,29 @@
      "w": 4,
      "d": 2,
      "l": 4,
-     "rank": 66
+     "rank": 74
     }
    ],
    "race": {
     "left": 5,
     "lead": 9,
-    "fourth": 7.5,
+    "fourth": 8.5,
     "leaders": 1,
     "inRace": [
      {
       "name": "Song, Yuxin",
       "pts": 9,
       "fed": "CHN"
+     },
+     {
+      "name": "Garifullina, Leya",
+      "pts": 8.5,
+      "fed": "FID"
+     },
+     {
+      "name": "Omonova, Umida",
+      "pts": 8.5,
+      "fed": "UZB"
      },
      {
       "name": "Sivanandan, Bodhana",
@@ -1615,19 +1402,24 @@
       "fed": "CHN"
      },
      {
+      "name": "Goryachkina, Aleksandra",
+      "pts": 7.5,
+      "fed": "FID"
+     },
+     {
       "name": "Lei, Tingjie",
       "pts": 7.5,
       "fed": "CHN"
      },
      {
+      "name": "Lagno, Kateryna",
+      "pts": 7.5,
+      "fed": "RUS"
+     },
+     {
       "name": "Tan, Zhongyi",
       "pts": 7.5,
       "fed": "CHN"
-     },
-     {
-      "name": "Garifullina, Leya",
-      "pts": 7.5,
-      "fed": "FID"
      },
      {
       "name": "Zhu, Jiner",
@@ -1640,247 +1432,94 @@
       "fed": "IND"
      },
      {
-      "name": "Omonova, Umida",
-      "pts": 7.5,
-      "fed": "UZB"
-     },
-     {
       "name": "Vaishali, Rameshbabu",
       "pts": 7.5,
       "fed": "IND"
-     },
-     {
-      "name": "Muzychuk, Anna",
-      "pts": 7,
-      "fed": "UKR"
-     },
-     {
-      "name": "Kosteniuk, Alexandra",
-      "pts": 7,
-      "fed": "SUI"
      }
     ],
-    "inRaceCount": 124,
-    "inTop4": 146
+    "inRaceCount": 126,
+    "inTop4": 134
    },
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "upset": {
-    "round": 1,
-    "white": "Buyuk, Ecrin Efsa",
-    "black": "Toncheva, Nadya",
-    "whiteElo": 1732,
-    "blackElo": 2223,
+    "round": 11,
+    "white": "Pavlidou, Ekaterini",
+    "black": "Nomin-Erdene, Davaademberel",
+    "whiteElo": 2088,
+    "blackElo": 2246,
     "result": "1-0",
-    "gap": 491,
-    "opening": "Sicilian Defense",
-    "eco": "B23",
-    "moves": 45,
-    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-1/MD0ZWV4s/I2SmBL94",
+    "gap": 158,
+    "opening": "Semi-Slav Defense",
+    "eco": "D31",
+    "moves": 33,
+    "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-11/W4UutpcF/IdVyreg6",
     "clock": [
      [
       1,
-      182,
-      183
+      183,
+      184
      ],
      [
       5,
-      181,
-      177
+      149,
+      189
      ],
      [
       10,
-      113,
-      149
+      121,
+      108
      ],
      [
       15,
-      27,
-      94
+      92,
+      46
      ],
      [
       20,
-      19,
-      29
+      71,
+      9
      ],
      [
       25,
-      17,
-      6
-     ],
-     [
-      30,
-      12,
+      55,
       5
      ],
      [
-      35,
-      9,
+      30,
+      49,
       3
      ],
      [
-      40,
-      10,
-      4
-     ],
-     [
-      45,
-      9,
+      33,
+      49,
       null
      ]
     ]
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 173,
-    "of": 760
+    "games": 4,
+    "of": 27
    },
    "recap": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "games": [
      {
-      "round": 1,
-      "white": "Goryachkina, Aleksandra",
-      "black": "Voit, Daria",
-      "whiteElo": 2469,
-      "blackElo": 2223,
-      "result": "1-0",
-      "moves": 23,
-      "opening": "Queen's Gambit Declined",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-1/MD0ZWV4s/BMB9p88L",
-      "facts": [
-       "Voit's big mistake: 16...c6",
-       "Voit had 9 s left at the end"
-      ]
-     },
-     {
-      "round": 2,
-      "white": "Dudkina, Uliana",
-      "black": "Goryachkina, Aleksandra",
-      "whiteElo": 2264,
-      "blackElo": 2469,
-      "result": "0-1",
-      "moves": 56,
-      "opening": "Queen's Gambit Declined",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-2/PSKhVetG/FZg9TzJm",
-      "facts": [
-       "Goryachkina had 13 s left at the end"
-      ]
-     },
-     {
-      "round": 3,
-      "white": "Goryachkina, Aleksandra",
-      "black": "Munkhzul, Turmunkh",
-      "whiteElo": 2469,
-      "blackElo": 2318,
-      "result": "1/2-1/2",
-      "moves": 43,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-3/rsSEnWXi/QW2CfV8H",
-      "facts": []
-     },
-     {
-      "round": 4,
-      "white": "Maltsevskaya, Aleksandra",
-      "black": "Kosteniuk, Alexandra",
-      "whiteElo": 2356,
-      "blackElo": 2422,
-      "result": "1-0",
-      "moves": 55,
-      "opening": "Caro-Kann Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-4/3BxVk7aC/bodEo4BF",
-      "facts": [
-       "Kosteniuk's big mistake: 49...Ne7",
-       "Maltsevskaya had 6 s left at the end"
-      ]
-     },
-     {
-      "round": 5,
-      "white": "Muzychuk, Mariya",
+      "round": 11,
+      "white": "Garifullina, Leya",
       "black": "Song, Yuxin",
-      "whiteElo": 2370,
+      "whiteElo": 2416,
       "blackElo": 2407,
-      "result": "0-1",
-      "moves": 65,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-5/CdcIjFMx/LSWPX7MS",
-      "facts": [
-       "Muzychuk's big mistake: 30.Rcc7",
-       "Muzychuk had 11 s left at the end"
-      ]
-     },
-     {
-      "round": 6,
-      "white": "Song, Yuxin",
-      "black": "Maltsevskaya, Aleksandra",
-      "whiteElo": 2407,
-      "blackElo": 2356,
       "result": "1-0",
-      "moves": 52,
-      "opening": "French Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-6/KU0X9hxf/FJkLYW5j",
-      "facts": [
-       "Maltsevskaya's big mistake: 25...Bd7",
-       "Song had 20 s left at the end"
-      ]
-     },
-     {
-      "round": 7,
-      "white": "Omonova, Umida",
-      "black": "Song, Yuxin",
-      "whiteElo": 2382,
-      "blackElo": 2407,
-      "result": "0-1",
-      "moves": 34,
+      "moves": 57,
       "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-7/a4FoiWNw/yoEPevg8",
-      "facts": [
-       "Omonova's big mistake: 17.Nb5",
-       "Omonova had 0 s left at the end"
-      ]
-     },
-     {
-      "round": 8,
-      "white": "Song, Yuxin",
-      "black": "Tan, Zhongyi",
-      "whiteElo": 2407,
-      "blackElo": 2424,
-      "result": "1/2-1/2",
-      "moves": 20,
-      "opening": "Ruy Lopez",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-8/GE4SApg7/3VSLRaW0",
+      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-11/W4UutpcF/CyepeNFa",
       "facts": []
-     },
-     {
-      "round": 9,
-      "white": "Sivanandan, Bodhana",
-      "black": "Song, Yuxin",
-      "whiteElo": 2343,
-      "blackElo": 2407,
-      "result": "1/2-1/2",
-      "moves": 54,
-      "opening": "Sicilian Defense",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-9/7sjYGYqO/R3hdY1SG",
-      "facts": []
-     },
-     {
-      "round": 10,
-      "white": "Song, Yuxin",
-      "black": "Vaishali, Rameshbabu",
-      "whiteElo": 2407,
-      "blackElo": 2359,
-      "result": "1-0",
-      "moves": 80,
-      "opening": "Ruy Lopez",
-      "url": "https://lichess.org/broadcast/fide-world-rapid-blitz-championships-2026-blitz-stage-1-women/round-10/JGUxrNtu/ISwn2KK1",
-      "facts": [
-       "Turning point: 77...Rf2",
-       "Song had 11 s left at the end"
-      ]
      }
     ]
    },
    "knockout": []
   }
  },
- "updated": "2026-12-29T17:22:25.251Z"
+ "updated": "2026-12-30T11:11:38.527Z"
 }
