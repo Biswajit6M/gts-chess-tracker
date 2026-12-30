@@ -761,10 +761,23 @@
   "blitz-open": {
    "label": "Blitz · Open",
    "rounds": 19,
-   "complete": 17,
-   "inPlay": 18,
+   "complete": 18,
+   "inPlay": 19,
    "players": 233,
    "top": [
+    {
+     "name": "Niemann, Hans Moke",
+     "title": "GM",
+     "fed": "USA",
+     "rating": 2712,
+     "fideId": 2093596,
+     "pts": 14.5,
+     "games": 18,
+     "w": 12,
+     "d": 5,
+     "l": 1,
+     "rank": 1
+    },
     {
      "name": "Carlsen, Magnus",
      "title": "GM",
@@ -776,20 +789,7 @@
      "w": 11,
      "d": 5,
      "l": 2,
-     "rank": 1
-    },
-    {
-     "name": "Niemann, Hans Moke",
-     "title": "GM",
-     "fed": "USA",
-     "rating": 2712,
-     "fideId": 2093596,
-     "pts": 13.5,
-     "games": 17,
-     "w": 11,
-     "d": 5,
-     "l": 1,
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "Gurel, Ediz",
@@ -816,6 +816,19 @@
      "d": 4,
      "l": 3,
      "rank": 3
+    },
+    {
+     "name": "Yu, Yangyi",
+     "title": "GM",
+     "fed": "CHN",
+     "rating": 2722,
+     "fideId": 8603820,
+     "pts": 12.5,
+     "games": 18,
+     "w": 10,
+     "d": 5,
+     "l": 3,
+     "rank": 5
     },
     {
      "name": "Xiong, Jeffery",
@@ -854,7 +867,7 @@
      "w": 9,
      "d": 6,
      "l": 3,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Duda, Jan-Krzysztof",
@@ -867,7 +880,7 @@
      "w": 11,
      "d": 2,
      "l": 5,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Praggnanandhaa, R",
@@ -880,20 +893,7 @@
      "w": 10,
      "d": 4,
      "l": 4,
-     "rank": 7
-    },
-    {
-     "name": "Sarana, Alexey",
-     "title": "GM",
-     "fed": "SRB",
-     "rating": 2669,
-     "fideId": 24133795,
-     "pts": 12,
-     "games": 18,
-     "w": 8,
-     "d": 8,
-     "l": 2,
-     "rank": 7
+     "rank": 8
     }
    ],
    "indians": [
@@ -908,7 +908,7 @@
      "w": 9,
      "d": 6,
      "l": 3,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Praggnanandhaa, R",
@@ -921,7 +921,7 @@
      "w": 10,
      "d": 4,
      "l": 4,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Pranav, V",
@@ -934,7 +934,7 @@
      "w": 9,
      "d": 6,
      "l": 3,
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "Nihal, Sarin",
@@ -943,11 +943,11 @@
      "rating": 2721,
      "fideId": 25092340,
      "pts": 11.5,
-     "games": 17,
+     "games": 18,
      "w": 8,
      "d": 7,
-     "l": 2,
-     "rank": 12
+     "l": 3,
+     "rank": 13
     },
     {
      "name": "Pranesh M",
@@ -960,7 +960,7 @@
      "w": 9,
      "d": 5,
      "l": 4,
-     "rank": 12
+     "rank": 13
     },
     {
      "name": "Sadhwani, Raunak",
@@ -973,7 +973,7 @@
      "w": 10,
      "d": 2,
      "l": 6,
-     "rank": 25
+     "rank": 26
     },
     {
      "name": "Pranav Anand",
@@ -986,7 +986,7 @@
      "w": 9,
      "d": 3,
      "l": 6,
-     "rank": 42
+     "rank": 46
     },
     {
      "name": "Goutham Krishna H",
@@ -999,78 +999,28 @@
      "w": 6,
      "d": 8,
      "l": 4,
-     "rank": 62
+     "rank": 63
     }
    ],
    "race": {
-    "left": 2,
-    "lead": 13.5,
+    "left": 1,
+    "lead": 14.5,
     "fourth": 13,
-    "leaders": 2,
+    "leaders": 1,
     "inRace": [
+     {
+      "name": "Niemann, Hans Moke",
+      "pts": 14.5,
+      "fed": "USA"
+     },
      {
       "name": "Carlsen, Magnus",
       "pts": 13.5,
       "fed": "NOR"
-     },
-     {
-      "name": "Niemann, Hans Moke",
-      "pts": 13.5,
-      "fed": "USA"
-     },
-     {
-      "name": "Gurel, Ediz",
-      "pts": 13,
-      "fed": "TUR"
-     },
-     {
-      "name": "Movahed, Sina",
-      "pts": 13,
-      "fed": "IRI"
-     },
-     {
-      "name": "Xiong, Jeffery",
-      "pts": 12.5,
-      "fed": "USA"
-     },
-     {
-      "name": "Jobava, Baadur",
-      "pts": 12.5,
-      "fed": "GEO"
-     },
-     {
-      "name": "Erigaisi, Arjun",
-      "pts": 12,
-      "fed": "IND"
-     },
-     {
-      "name": "Duda, Jan-Krzysztof",
-      "pts": 12,
-      "fed": "POL"
-     },
-     {
-      "name": "Praggnanandhaa, R",
-      "pts": 12,
-      "fed": "IND"
-     },
-     {
-      "name": "Sarana, Alexey",
-      "pts": 12,
-      "fed": "SRB"
-     },
-     {
-      "name": "Pranav, V",
-      "pts": 12,
-      "fed": "IND"
-     },
-     {
-      "name": "Nepomniachtchi, Ian",
-      "pts": 11.5,
-      "fed": "RUS"
      }
     ],
-    "inRaceCount": 24,
-    "inTop4": 41
+    "inRaceCount": 2,
+    "inTop4": 12
    },
    "day": "2026-12-30",
    "upset": {
@@ -1135,8 +1085,8 @@
    },
    "opening": {
     "name": "Sicilian Defense",
-    "games": 118,
-    "of": 561
+    "games": 119,
+    "of": 567
    },
    "recap": {
     "day": "2026-12-30",
@@ -1219,8 +1169,8 @@
   "blitz-women": {
    "label": "Blitz · Women",
    "rounds": 15,
-   "complete": 14,
-   "inPlay": 15,
+   "complete": 15,
+   "inPlay": null,
    "players": 152,
    "top": [
     {
@@ -1461,7 +1411,7 @@
     }
    ],
    "race": {
-    "left": 1,
+    "left": 0,
     "lead": 12,
     "fourth": 11,
     "leaders": 1,
@@ -1470,30 +1420,10 @@
       "name": "Zhu, Jiner",
       "pts": 12,
       "fed": "CHN"
-     },
-     {
-      "name": "Sivanandan, Bodhana",
-      "pts": 11.5,
-      "fed": "ENG"
-     },
-     {
-      "name": "Lu, Miaoyi",
-      "pts": 11.5,
-      "fed": "CHN"
-     },
-     {
-      "name": "Tan, Zhongyi",
-      "pts": 11,
-      "fed": "CHN"
-     },
-     {
-      "name": "Tsolakidou, Stavroula",
-      "pts": 11,
-      "fed": "GRE"
      }
     ],
-    "inRaceCount": 5,
-    "inTop4": 15
+    "inRaceCount": 1,
+    "inTop4": 5
    },
    "day": "2026-12-30",
    "upset": {
@@ -1589,7 +1519,7 @@
    "opening": {
     "name": "Sicilian Defense",
     "games": 80,
-    "of": 377
+    "of": 378
    },
    "recap": {
     "day": "2026-12-30",
@@ -1672,5 +1602,5 @@
    "knockout": []
   }
  },
- "updated": "2026-12-30T13:18:55.091Z"
+ "updated": "2026-12-30T13:29:35.316Z"
 }
