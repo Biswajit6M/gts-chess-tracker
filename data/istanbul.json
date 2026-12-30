@@ -1171,7 +1171,28 @@
      }
     ]
    },
-   "knockout": []
+   "knockout": [
+    {
+     "stage": "Semi-final",
+     "a": "Carlsen, Magnus",
+     "b": "Yu, Yangyi",
+     "pa": 0,
+     "pb": 0,
+     "games": 0,
+     "live": true,
+     "first": 20
+    },
+    {
+     "stage": "Semi-final",
+     "a": "Gurel, Ediz",
+     "b": "Niemann, Hans Moke",
+     "pa": 0,
+     "pb": 0,
+     "games": 0,
+     "live": true,
+     "first": 20
+    }
+   ]
   },
   "blitz-women": {
    "label": "Blitz · Women",
@@ -1630,5 +1651,5 @@
    ]
   }
  },
- "updated": "2026-12-30T14:04:30.783Z"
+ "updated": "2026-12-30T14:20:08.959Z"
 }
