@@ -1632,9 +1632,9 @@
      "stage": "Semi-final",
      "a": "Tan, Zhongyi",
      "b": "Zhu, Jiner",
-     "pa": 0,
-     "pb": 0,
-     "games": 0,
+     "pa": 0.5,
+     "pb": 0.5,
+     "games": 1,
      "live": true,
      "first": 16
     },
@@ -1651,5 +1651,5 @@
    ]
   }
  },
- "updated": "2026-12-30T14:20:08.959Z"
+ "updated": "2026-12-30T14:36:40.066Z"
 }
