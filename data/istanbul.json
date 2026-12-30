@@ -1196,9 +1196,9 @@
      "stage": "Final",
      "a": "Carlsen, Magnus",
      "b": "Gurel, Ediz",
-     "pa": 2,
-     "pb": 0,
-     "games": 2,
+     "pa": 2.5,
+     "pb": 0.5,
+     "games": 3,
      "live": true,
      "first": 25
     }
@@ -1671,5 +1671,5 @@
    ]
   }
  },
- "updated": "2026-12-30T17:33:55.767Z"
+ "updated": "2026-12-30T17:48:13.507Z"
 }
