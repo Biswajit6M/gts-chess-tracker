@@ -1196,9 +1196,9 @@
      "stage": "Final",
      "a": "Carlsen, Magnus",
      "b": "Gurel, Ediz",
-     "pa": 1,
+     "pa": 2,
      "pb": 0,
-     "games": 1,
+     "games": 2,
      "live": true,
      "first": 25
     }
@@ -1662,14 +1662,14 @@
      "stage": "Final",
      "a": "Sivanandan, Bodhana",
      "b": "Zhu, Jiner",
-     "pa": 1.5,
+     "pa": 0.5,
      "pb": 1.5,
-     "games": 3,
+     "games": 2,
      "live": true,
      "first": 20
     }
    ]
   }
  },
- "updated": "2026-12-30T17:01:53.270Z"
+ "updated": "2026-12-30T17:12:34.977Z"
 }
