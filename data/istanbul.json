@@ -1176,10 +1176,10 @@
      "stage": "Semi-final",
      "a": "Carlsen, Magnus",
      "b": "Yu, Yangyi",
-     "pa": 2,
+     "pa": 3,
      "pb": 2,
-     "games": 4,
-     "live": true,
+     "games": 5,
+     "live": false,
      "first": 20
     },
     {
@@ -1649,9 +1649,9 @@
      "first": 16
     },
     {
-     "stage": "Semi-final",
+     "stage": "Final",
      "a": "Sivanandan, Bodhana",
-     "b": "Zhu, Chen",
+     "b": "Zhu, Jiner",
      "pa": 0,
      "pb": 0,
      "games": 0,
@@ -1661,5 +1661,5 @@
    ]
   }
  },
- "updated": "2026-12-30T16:09:37.787Z"
+ "updated": "2026-12-30T16:14:41.000Z"
 }
