@@ -1186,9 +1186,9 @@
      "stage": "Semi-final",
      "a": "Gurel, Ediz",
      "b": "Niemann, Hans Moke",
-     "pa": 1.5,
+     "pa": 2.5,
      "pb": 0.5,
-     "games": 2,
+     "games": 3,
      "live": true,
      "first": 20
     }
@@ -1651,5 +1651,5 @@
    ]
   }
  },
- "updated": "2026-12-30T15:32:06.719Z"
+ "updated": "2026-12-30T15:42:58.654Z"
 }
