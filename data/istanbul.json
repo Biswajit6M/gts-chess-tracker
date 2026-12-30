@@ -1632,10 +1632,10 @@
      "stage": "Semi-final",
      "a": "Tan, Zhongyi",
      "b": "Zhu, Jiner",
-     "pa": 0.5,
+     "pa": 1.5,
      "pb": 0.5,
-     "games": 1,
-     "live": true,
+     "games": 2,
+     "live": false,
      "first": 16
     },
     {
@@ -1643,13 +1643,13 @@
      "a": "Lu, Miaoyi",
      "b": "Sivanandan, Bodhana",
      "pa": 0,
-     "pb": 0,
-     "games": 0,
-     "live": true,
+     "pb": 2,
+     "games": 2,
+     "live": false,
      "first": 16
     }
    ]
   }
  },
- "updated": "2026-12-30T14:36:40.066Z"
+ "updated": "2026-12-30T14:43:55.955Z"
 }
